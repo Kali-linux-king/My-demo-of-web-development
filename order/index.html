@@ -124,7 +124,8 @@ footer{text-align:center;color:var(--muted);padding:30px 22px 44px;font-size:.92
       <div class="ref" id="refCode"></div>
       <p id="successText">Now complete your $249 payment securely with Polar. Keep your reference code — mention it if you email me.</p>
       <a class="btn amber" id="payBtn" href="#" rel="noopener">Pay $249 with Polar →</a>
-      <p style="margin-top:16px;font-size:.9rem">Questions? Email Muhammad at <a href="mailto:muhammadkhuhroedu@gmail.com" style="color:#1d4ed8;font-weight:700">muhammadkhuhroedu@gmail.com</a> and include your reference code.</p>
+      <p style="margin-top:16px;font-size:.95rem">After paying, follow the simple <a id="nextStepsLink" href="/next-steps/" style="color:#1d4ed8;font-weight:800">next-steps guide</a> — free GitHub &amp; Cloudflare accounts, your domain, and your logo/photos.</p>
+      <p style="margin-top:10px;font-size:.9rem">Questions? Email Muhammad at <a href="mailto:muhammadkhuhroedu@gmail.com" style="color:#1d4ed8;font-weight:700">muhammadkhuhroedu@gmail.com</a> and include your reference code.</p>
     </div>
   </main>
 </div>
@@ -143,6 +144,8 @@ footer{text-align:center;color:var(--muted);padding:30px 22px 44px;font-size:.92
       var data=await res.json().catch(function(){return{}});
       if(!res.ok||!data.ok)throw new Error(data.error||'Something went wrong. Please try again.');
       document.getElementById('refCode').textContent=data.reference;
+      var emailVal=(new FormData(form)).get('email')||'';
+      document.getElementById('nextStepsLink').href='/next-steps/?ref='+encodeURIComponent(data.reference)+'&email='+encodeURIComponent(emailVal);
       var pay=document.getElementById('payBtn');
       if(data.checkout_url){pay.href=data.checkout_url;}
       else{pay.style.display='none';document.getElementById('successText').textContent='Your order is saved. Muhammad will email you the secure Polar payment link shortly. Keep your reference code.';}

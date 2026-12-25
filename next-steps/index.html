@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Steps — Let's Get Your Website Live | Website Portfolio by Muhammad</title>
+<meta name="description" content="You ordered your website. Here are the simple next steps: free GitHub and Cloudflare accounts, your domain, and your logo and photos.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<meta name="theme-color" content="#06182e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b1220;--muted:#5b6b82;--bg:#f4f7fb;--card:#fff;--line:#dbe5f1;--blue:#1d4ed8;--sky:#0ea5e9;--amber:#f59e0b;--radius:20px;--shadow:0 18px 45px -18px rgba(11,25,55,.28)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--blue);font-weight:600}
+.hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:64px 24px 56px;background:radial-gradient(720px 420px at 12% -10%,rgba(56,189,248,.55),transparent 60%),radial-gradient(720px 460px at 88% 0%,rgba(251,191,36,.38),transparent 60%),linear-gradient(150deg,#06182e,#0a2a52 55%,#0b3a6e)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 16px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.08)}
+h1{font-family:Sora,Inter,sans-serif;font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.1;margin:22px auto 12px;max-width:780px}
+h1 .grad{background:linear-gradient(92deg,#7dd3fc,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:640px;margin:0 auto;color:#c9d9ee}
+.wrap{max-width:920px;margin:0 auto;padding:44px 20px 64px;display:grid;gap:26px}
+.panel{background:var(--card);border:1px solid #e2eaf5;border-radius:var(--radius);box-shadow:var(--shadow);padding:30px}
+.panel h2{font-family:Sora,sans-serif;font-size:1.35rem;margin-bottom:8px}
+.panel .sub{color:var(--muted);margin-bottom:20px}
+.step{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:22px 0;border-top:1px solid #e8eff8}
+.step:first-of-type{border-top:0;padding-top:4px}
+.num{width:46px;height:46px;border-radius:50%;background:linear-gradient(92deg,var(--blue),var(--sky));color:#fff;font-family:Sora,sans-serif;font-weight:800;font-size:1.15rem;display:grid;place-items:center}
+.step h3{font-family:Sora,sans-serif;font-size:1.08rem;margin-bottom:6px}
+.step p,.step li{color:#334155;font-size:.97rem}
+.step ul{margin:8px 0 0 18px;display:grid;gap:5px}
+.ext{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:800;padding:11px 18px;border-radius:12px;color:#fff;background:linear-gradient(92deg,var(--blue),var(--sky));text-decoration:none}
+.ext:hover{filter:brightness(1.08)}
+.note{margin-top:14px;background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:14px 16px;font-size:.92rem;color:#92400e}
+.note.blue{background:#eef4fc;border-color:#bfdbfe;color:#1e3a5f}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:6px}
+@media(max-width:700px){.timeline{grid-template-columns:1fr}}
+.timeline div{background:#f8fbff;border:1px solid #e2eaf5;border-radius:16px;padding:18px}
+.timeline b{font-family:Sora,sans-serif;display:block;margin-bottom:4px}
+.timeline span{color:var(--muted);font-size:.93rem}
+form{display:grid;gap:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}}
+label{font-weight:600;font-size:.92rem;display:grid;gap:7px}
+label small{font-weight:400;color:var(--muted)}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:#fbfdff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sky);border-color:transparent}
+textarea{resize:vertical;min-height:88px}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:1.02rem;padding:16px 26px;border-radius:14px;border:0;cursor:pointer;color:#fff;background:linear-gradient(92deg,var(--blue),var(--sky));width:100%}
+.btn:hover{filter:brightness(1.08)}
+.btn:disabled{opacity:.6;cursor:wait}
+.error{display:none;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:12px;padding:13px 16px;font-size:.93rem}
+.success{display:none;text-align:center;padding:10px 0}
+.success p{color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:30px 22px 44px;font-size:.92rem}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="eyebrow">Next steps</span>
+  <h1>Payment received —<br>let's get your website <span class="grad">live.</span></h1>
+  <p>Thank you for ordering! Four simple steps below, then fill in the short form at the bottom. Everything is set up in <b>your</b> name, so you own your website, domain, and accounts — no lock-in.</p>
+</header>
+
+<div class="wrap">
+  <section class="panel">
+    <h2>What I need from you</h2>
+    <p class="sub">Each account is free and takes about 2 minutes. You never need to share a password with anyone — including me.</p>
+
+    <div class="step">
+      <div class="num">1</div>
+      <div>
+        <h3>Create a free GitHub account</h3>
+        <p>GitHub is where your website's code will live, under your own account. I will push/transfer the finished site into a repository there, so the code is yours forever.</p>
+        <ul>
+          <li>Sign up with your business email and pick a username (e.g. your business name).</li>
+          <li>Already have a GitHub account? Perfect — just use that one.</li>
+          <li>Send me only your <b>username</b> in the form below. Never your password.</li>
+        </ul>
+        <a class="ext" href="https://github.com/signup" target="_blank" rel="noopener">Create free GitHub account →</a>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">2</div>
+      <div>
+        <h3>Create a free Cloudflare account</h3>
+        <p>Your website will be hosted on Cloudflare Pages inside <b>your</b> Cloudflare account — fast, secure, and <b>$0 hosting cost</b>, with no monthly website-builder fees.</p>
+        <ul>
+          <li>Sign up free with your business email.</li>
+          <li>To let me set it up, you can invite me as a member of your account (I'll email you the exact clicks), or I can guide you through connecting the GitHub repository yourself in a few clicks.</li>
+          <li>Never share your password — member invites exist exactly so you don't have to.</li>
+        </ul>
+        <a class="ext" href="https://dash.cloudflare.com/sign-up" target="_blank" rel="noopener">Create free Cloudflare account →</a>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">3</div>
+      <div>
+        <h3>Your domain name</h3>
+        <p>Your domain (e.g. <i>smithplumbing.com</i>) is registered <b>in your name</b> and belongs to you. It costs about <b>$10–15 per year</b> — the only yearly cost of your website.</p>
+        <ul>
+          <li>Already own a domain? Great — tell me the name in the form and we'll point it at your new site.</li>
+          <li>Need one? I recommend buying it through Cloudflare Registrar (at-cost pricing, no upsells) inside the Cloudflare account from Step 2. Tell me the name you want and I'll confirm it's available before you buy.</li>
+          <li>Don't transfer your domain to anyone else — it should always stay in your account.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">4</div>
+      <div>
+        <h3>Logo, photos &amp; content</h3>
+        <p>Send whatever you have — I'll handle the rest:</p>
+        <ul>
+          <li>Your logo (any format) and a few photos of your work, team, or vehicles.</li>
+          <li>Your services list and the cities/areas you serve.</li>
+          <li>Opening hours, phone number, and any reviews you'd like shown.</li>
+          <li>No logo or photos? No problem — I'll design a clean look without them.</li>
+        </ul>
+        <p style="margin-top:8px">Upload your logo in the form below, and email extra photos to <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a> with your order reference.</p>
+      </div>
+    </div>
+
+    <div class="note"><b>🔒 Security:</b> Never send anyone your GitHub or Cloudflare password. All I ever need is your GitHub username, your Cloudflare account email, and (only if you want me to set hosting up for you) a member invite. You stay in full control and can remove access at any time.</div>
+  </section>
+
+  <section class="panel">
+    <h2>What happens next</h2>
+    <p class="sub">A simple timeline once I have the items above:</p>
+    <div class="timeline">
+      <div><b>Days 1–3 · Build</b><span>I build your complete website and send you a private preview link to review.</span></div>
+      <div><b>Revisions</b><span>Two revision rounds are included — wording, colors, photos, layout.</span></div>
+      <div><b>Launch 🚀</b><span>Your site goes live on your domain, hosted free on your Cloudflare account. Normally live within 3–5 business days in total.</span></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Send me your details</h2>
+    <p class="sub">Fill in what you have now — you can submit again later with the rest. Use the order reference and email from your order.</p>
+    <div class="error" id="error" role="alert"></div>
+    <form id="onboardForm" enctype="multipart/form-data" novalidate>
+      <div class="grid2">
+        <label>Order reference *<input name="reference" required placeholder="MW-XXXX-XXXX" autocomplete="off"></label>
+        <label>Email you ordered with *<input name="email" type="email" required autocomplete="email" placeholder="you@business.com"></label>
+        <label>GitHub username <small>(Step 1 — username only, never password)</small><input name="github_username" placeholder="e.g. smithplumbing" autocomplete="off"></label>
+        <label>Cloudflare account email <small>(Step 2)</small><input name="cloudflare_email" type="email" placeholder="you@business.com" autocomplete="off"></label>
+        <label>Domain name <small>(if you have or want one)</small><input name="domain_name" placeholder="e.g. smithplumbing.com" autocomplete="off"></label>
+        <label>Domain status
+          <select name="domain_status">
+            <option value="">— Choose one —</option>
+            <option value="have">I already own this domain</option>
+            <option value="need-help">I need help buying a domain</option>
+            <option value="not-sure">Not sure yet</option>
+          </select>
+        </label>
+      </div>
+      <label>Logo or photo <small>(optional — PNG/JPG/SVG, max 5 MB; email larger files)</small>
+        <input name="logo" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml">
+      </label>
+      <label>Anything else? <small>(services, service area, hours, colors, questions…)</small>
+        <textarea name="notes" placeholder="Tell me anything that will help build your site…"></textarea>
+      </label>
+      <div class="hp" aria-hidden="true"><label>Company website<input name="company_website_hp" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn" id="submitBtn" type="submit">Send my details →</button>
+    </form>
+    <div class="success" id="success">
+      <h2>Details received ✓</h2>
+      <p>Thank you! Muhammad now has your onboarding details and will email you the next update. If anything is still missing (GitHub username, domain, photos), just submit this form again or email <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a> with your reference code.</p>
+    </div>
+    <div class="note blue">Stuck on any step? Email <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a> with your order reference and I'll walk you through it personally.</div>
+  </section>
+</div>
+
+<footer>Website portfolio by Muhammad · Contact: <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a><br><a href="/">Portfolio</a> · <a href="/order/">Order</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms &amp; Refunds</a></footer>
+
+<script>
+(function(){
+  var params=new URLSearchParams(location.search);
+  var form=document.getElementById('onboardForm'),err=document.getElementById('error'),btn=document.getElementById('submitBtn');
+  if(params.get('ref'))form.elements.reference.value=params.get('ref');
+  if(params.get('email'))form.elements.email.value=params.get('email');
+  form.addEventListener('submit',async function(e){
+    e.preventDefault();err.style.display='none';
+    if(!form.checkValidity()){form.reportValidity();return;}
+    btn.disabled=true;btn.textContent='Sending…';
+    try{
+      var res=await fetch('/api/onboarding',{method:'POST',body:new FormData(form)});
+      var data=await res.json().catch(function(){return{}});
+      if(!res.ok||!data.ok)throw new Error(data.error||'Something went wrong. Please try again.');
+      form.style.display='none';document.getElementById('success').style.display='block';
+      window.scrollTo({top:0,behavior:'smooth'});
+    }catch(ex){
+      err.textContent=ex.message;err.style.display='block';
+      btn.disabled=false;btn.textContent='Send my details →';
+    }
+  });
+})();
+</script>
+</body>
+</html>
