@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cool Solutions of Central Florida — HVAC in Sanford, FL</title>
+<meta name="description" content="Demo concept for Cool Solutions of Central Florida in Sanford, FL. Owner-led HVAC since 2007, BBB A+. One number for heating and cooling: (407) 416-8148.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07332f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;0,9..144,800;1,9..144,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+--pine:#07332f;--pine2:#0b4a43;--teal:#0e7c72;--teal-d:#0a5f57;--ice:#dff3ef;--ice2:#eef8f5;--cream:#fbf7ee;--sand:#f3ead9;--sun:#f2a93b;--sun-d:#c97f14;--coral:#e4572e;--ink:#16302c;--mut:#4d6660;--line:#d9e6e1;
+--radius:22px;--shadow:0 28px 64px rgba(7,51,47,.16);--shadow-sm:0 12px 32px rgba(7,51,47,.10);
+--font:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+--serif:"Fraunces",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--sun);color:var(--pine)}
+a{color:inherit}svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--sun);color:var(--pine);padding:.7rem 1.1rem;font-weight:800;z-index:200;border-radius:0 0 14px 0}
+.skip:focus{left:0}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+.eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--teal-d);display:inline-flex;align-items:center;gap:.6rem}
+.eyebrow::before{content:"";width:30px;height:2px;background:var(--sun);border-radius:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:650;line-height:1.04;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2.3rem,4.6vw,3.7rem)}
+h2 em{font-style:italic;color:var(--teal)}
+.lede{font-size:1.1rem;color:var(--mut);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-weight:800;text-decoration:none;border-radius:999px;padding:1rem 1.8rem;font-size:1rem;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease,color .18s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(0)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 16px 34px rgba(14,124,114,.32)}
+.btn-teal:hover{background:var(--teal-d);box-shadow:0 20px 40px rgba(14,124,114,.4)}
+.btn-sun{background:var(--sun);color:var(--pine);box-shadow:0 16px 34px rgba(242,169,59,.38)}
+.btn-sun:hover{background:#ffb84d}
+.btn-ghost{background:rgba(255,255,255,.7);color:var(--pine);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal-d)}
+.btn-pine{background:var(--pine);color:#fff}.btn-pine:hover{background:var(--pine2)}
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(251,247,238,.84);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);border-bottom:1px solid rgba(7,51,47,.09)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;padding:.9rem 0}
+.brand{display:flex;align-items:center;gap:.85rem;text-decoration:none;min-width:0}
+.brand-mark{flex:0 0 auto;width:54px;height:54px;border-radius:50%;background:conic-gradient(from 210deg,var(--teal),#35b5a6,var(--ice),var(--sun),var(--teal));display:grid;place-items:center;box-shadow:var(--shadow-sm)}
+.brand-mark span{width:42px;height:42px;border-radius:50%;background:var(--cream);display:grid;place-items:center}
+.brand-name{font-family:var(--serif);font-weight:800;font-size:1.5rem;line-height:1}
+.brand-name em{color:var(--teal);font-style:italic}
+.brand-sub{font-size:.66rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-top:.3rem}
+nav.links{display:flex;gap:2rem;font-weight:600;font-size:.96rem}
+nav.links a{text-decoration:none;position:relative;padding:.3rem 0}
+nav.links a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;border-radius:3px;background:var(--sun);transition:width .22s ease}
+nav.links a:hover{color:var(--teal-d)}nav.links a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:1.1rem}
+.nav-phone{text-align:right;line-height:1.2;text-decoration:none}
+.nav-phone small{display:block;font-size:.64rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--sun-d)}
+.nav-phone strong{font-size:1.18rem;letter-spacing:.01em}
+.nav-phone:hover strong{color:var(--teal-d)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(860px 520px at 92% -12%,rgba(53,181,166,.32),transparent 62%),radial-gradient(720px 520px at -12% 108%,rgba(242,169,59,.28),transparent 58%),linear-gradient(180deg,#f3fbf8,var(--cream) 78%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3.6rem;align-items:center;padding:4.6rem 0 5.4rem}
+.pill{display:inline-flex;align-items:center;gap:.55rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1.05rem .5rem .6rem;font-size:.85rem;font-weight:700;box-shadow:var(--shadow-sm)}
+.pill .bbb{background:var(--pine);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.06em;border-radius:999px;padding:.28rem .65rem}
+.hero h1{font-size:clamp(3rem,6.4vw,5.4rem);font-weight:650;margin:1.4rem 0 1.2rem}
+.hero h1 em{font-style:italic;color:var(--teal)}
+.hero h1 .sun{position:relative;white-space:nowrap}
+.hero h1 .sun svg{position:absolute;left:0;right:0;bottom:-.12em;width:100%}
+.hero p.sub{font-size:1.17rem;color:var(--mut);max-width:55ch;margin:0 0 2.1rem}
+.hero p.sub b{color:var(--pine)}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.hero-proof{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2.4rem;padding-top:1.8rem;border-top:1px solid var(--line)}
+.proof b{font-family:var(--serif);font-size:1.65rem;display:block;line-height:1;color:var(--pine)}
+.proof span{font-size:.85rem;color:var(--mut);font-weight:600}
+/* thermostat visual */
+.arch{position:relative;background:linear-gradient(170deg,var(--pine2),var(--pine) 62%);border-radius:230px 230px 30px 30px;padding:2.6rem 2.2rem 2.2rem;color:#fff;box-shadow:var(--shadow);overflow:hidden}
+.arch::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 300px at 82% 0%,rgba(53,181,166,.5),transparent 65%),radial-gradient(360px 300px at 0% 100%,rgba(242,169,59,.28),transparent 60%)}
+.arch>*{position:relative}
+.dial-wrap{display:grid;place-items:center;padding:.4rem 0 .6rem}
+.dial{width:min(300px,78vw);aspect-ratio:1;border-radius:50%;background:conic-gradient(from -210deg,#35b5a6 0deg,#7fd8cb 120deg,var(--sun) 240deg,#e4572e 300deg,rgba(255,255,255,.14) 300deg 360deg);display:grid;place-items:center;box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 10px rgba(255,255,255,.08);position:relative}
+.dial::after{content:"";position:absolute;inset:16px;border-radius:50%;background:linear-gradient(160deg,#0d4f47,var(--pine));box-shadow:inset 0 10px 30px rgba(0,0,0,.4)}
+.dial-core{position:relative;z-index:2;text-align:center}
+.dial-core small{display:block;font-size:.68rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#9fd8cf}
+.dial-core .temp{font-family:var(--serif);font-size:4.6rem;font-weight:650;line-height:1.02}
+.dial-core .temp sup{font-size:1.8rem;color:var(--sun)}
+.dial-core span{font-size:.88rem;color:#c8e6e0;font-weight:600}
+.arch h2{font-size:1.9rem;text-align:center;margin-top:1.1rem}
+.arch h2 em{color:var(--sun)}
+.arch p{text-align:center;color:#b9d9d3;font-size:.97rem;max-width:40ch;margin:.7rem auto 1.5rem}
+.arch-rows{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.arch-row{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:.95rem 1.05rem;transition:background .2s,transform .2s}
+.arch-row:hover{background:rgba(255,255,255,.14);transform:translateY(-3px)}
+.arch-row b{display:block;font-size:.96rem}
+.arch-row span{font-size:.83rem;color:#a9cdc6}
+.float-card{position:absolute;background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:.95rem 1.2rem;display:flex;gap:.8rem;align-items:center;z-index:3}
+.float-card b{font-size:.95rem;line-height:1.25;display:block;color:var(--pine)}
+.float-card span{font-size:.8rem;color:var(--mut);font-weight:600}
+.fc-owner{left:-1.4rem;bottom:5.2rem}
+.fc-bbb{right:-1rem;top:2.2rem}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(145deg,var(--sun),#ffcf7d);display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:1.35rem;color:var(--pine);flex:0 0 auto}
+.bbb-badge{width:48px;height:48px;border-radius:14px;background:var(--pine);color:#fff;display:grid;place-items:center;text-align:center;flex:0 0 auto;line-height:1}
+.bbb-badge b{color:#fff;font-size:.62rem;letter-spacing:.08em}
+.bbb-badge span{color:var(--sun);font-family:var(--serif);font-size:1.05rem;font-weight:800}
+.hero-visual{position:relative;padding:0 .6rem}
+/* marquee strip */
+.strip{background:var(--pine);color:#d7ece8;padding:1.05rem 0;overflow:hidden}
+.strip-track{display:flex;gap:3rem;width:max-content;animation:slide 34s linear infinite;font-family:var(--serif);font-size:1.15rem;font-style:italic;white-space:nowrap}
+.strip-track span{display:inline-flex;gap:3rem;align-items:center}
+.strip-track i{font-style:normal;color:var(--sun);font-size:.8rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:5.6rem 0}
+.sec-head{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:end;margin-bottom:3rem}
+.sec-head .eyebrow{margin-bottom:1rem}
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.35rem}
+.svc{background:#fff;border:1px solid var(--line);border-radius:26px;padding:2rem;transition:transform .22s ease,box-shadow .22s ease;position:relative}
+.svc:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.svc-ico{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;margin-bottom:1.3rem;background:var(--ice)}
+.svc:nth-child(2) .svc-ico{background:#fdf0d8}.svc:nth-child(3) .svc-ico{background:#fde8e0}
+.svc:nth-child(5) .svc-ico{background:#fdf0d8}.svc:nth-child(6) .svc-ico{background:#fde8e0}
+.svc h3{font-size:1.55rem;margin-bottom:.55rem}
+.svc p{color:var(--mut);margin:0 0 1.15rem;font-size:.97rem}
+.svc ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.91rem;font-weight:600}
+.svc li{display:flex;gap:.55rem;align-items:center}
+.svc li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sun);flex:0 0 auto}
+.svc a.more{display:inline-flex;gap:.4rem;margin-top:1.3rem;font-weight:800;text-decoration:none;color:var(--teal-d);transition:gap .2s}
+.svc a.more:hover{gap:.75rem;color:var(--pine)}
+/* one number band */
+.one{background:radial-gradient(700px 380px at 88% -30%,rgba(242,169,59,.4),transparent 60%),linear-gradient(130deg,var(--pine2),var(--pine));color:#fff;border-radius:34px;padding:3.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.one h2{font-size:clamp(2.2rem,4.2vw,3.5rem)}
+.one h2 em{color:var(--sun)}
+.one p{color:#b9d9d3;max-width:56ch;margin:1rem 0 0}
+.one-call{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:1.8rem;text-align:center;backdrop-filter:blur(6px)}
+.one-call small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#9fd8cf;margin-bottom:.5rem}
+.one-call a.num{font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800;color:#fff;text-decoration:none;display:block;line-height:1.1;transition:color .2s}
+.one-call a.num:hover{color:var(--sun)}
+.one-call p{font-size:.9rem;margin:.7rem 0 1.3rem;color:#a9cdc6}
+.one-call .btn{width:100%}
+/* how */
+.how{background:var(--ice2);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.35rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:26px;padding:2rem 1.7rem;position:relative;transition:transform .22s,box-shadow .22s}
+.step:hover{transform:translateY(-6px);box-shadow:var(--shadow-sm)}
+.step-n{width:52px;height:52px;border-radius:50%;background:var(--pine);color:var(--sun);font-family:var(--serif);font-weight:800;font-size:1.4rem;display:grid;place-items:center}
+.step h3{font-size:1.45rem;margin:1.1rem 0 .5rem}
+.step p{color:var(--mut);font-size:.95rem;margin:0}
+.step p a{color:var(--teal-d);font-weight:800;text-decoration:none}
+.step p a:hover{text-decoration:underline}
+/* owner / why */
+.why-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:3.6rem;align-items:center}
+.owner-card{background:#fff;border:1px solid var(--line);border-radius:32px;padding:2.4rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.owner-card::before{content:"";position:absolute;top:0;left:0;right:0;height:10px;background:linear-gradient(90deg,var(--teal),#35b5a6,var(--sun))}
+.owner-top{display:flex;gap:1.3rem;align-items:center;margin-bottom:1.4rem}
+.owner-ava{width:88px;height:88px;border-radius:50%;background:linear-gradient(145deg,var(--sun),#ffcf7d);display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:2.5rem;color:var(--pine);flex:0 0 auto;box-shadow:0 16px 34px rgba(242,169,59,.4)}
+.owner-top h3{font-size:2rem}
+.owner-top p{margin:.25rem 0 0;color:var(--mut);font-weight:600;font-size:.93rem}
+.owner-card blockquote{margin:0 0 1.6rem;font-family:var(--serif);font-size:1.35rem;font-style:italic;line-height:1.45;color:var(--pine)}
+.owner-facts{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.ofact{background:var(--ice2);border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem}
+.ofact b{font-family:var(--serif);font-size:1.25rem;display:block;color:var(--pine);line-height:1.15}
+.ofact span{font-size:.83rem;color:var(--mut);font-weight:600}
+.checks{display:grid;gap:1.2rem;margin-top:2rem}
+.check{display:flex;gap:1rem;align-items:flex-start}
+.check-ico{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--ice);display:grid;place-items:center}
+.check h3{font-size:1.35rem}
+.check p{margin:.2rem 0 0;color:var(--mut);font-size:.96rem}
+/* trust */
+.trust{background:var(--pine);color:#fff;position:relative;overflow:hidden}
+.trust::before{content:"";position:absolute;inset:0;background:radial-gradient(760px 400px at 100% 0%,rgba(53,181,166,.35),transparent 60%),radial-gradient(600px 380px at 0% 110%,rgba(242,169,59,.22),transparent 60%)}
+.trust .wrap{position:relative}
+.trust .lede{color:#a9cdc6}.trust .eyebrow{color:var(--sun)}
+.trust h2 em{color:var(--sun)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.35rem}
+.trust-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:26px;padding:1.9rem;transition:background .25s,transform .25s}
+.trust-card:hover{background:rgba(255,255,255,.11);transform:translateY(-5px)}
+.t-ico{width:56px;height:56px;border-radius:50%;background:rgba(242,169,59,.18);display:grid;place-items:center;margin-bottom:1.1rem}
+.trust-card h3{font-size:1.45rem;margin-bottom:.45rem}
+.trust-card p{color:#a9cdc6;font-size:.93rem;margin:0}
+.trust-card a{color:var(--sun);font-weight:800;text-decoration:none}
+.trust-card a:hover{text-decoration:underline}
+.trust-note{margin-top:1.7rem;font-size:.89rem;color:#a9cdc6;background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.3);border-radius:16px;padding:1.05rem 1.35rem}
+/* area */
+.area-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3.4rem;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.chip{font-weight:700;font-size:.95rem;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.65rem 1.3rem;transition:all .2s}
+.chip:hover{border-color:var(--teal);color:var(--teal-d);transform:translateY(-2px)}
+.chip.hot{background:var(--teal);color:#fff;border-color:var(--teal)}
+.chip.hot:hover{background:var(--pine);border-color:var(--pine);color:#fff}
+.map-card{background:linear-gradient(160deg,#e6f5f1,#fdf3dd);border:1px solid var(--line);border-radius:30px;padding:1.6rem;box-shadow:var(--shadow-sm)}
+/* faq + form */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:3.6rem;align-items:start}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:20px;margin-bottom:.85rem;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:var(--teal);box-shadow:var(--shadow-sm)}
+.faq-q{width:100%;background:none;border:0;font:inherit;font-weight:700;text-align:left;padding:1.3rem 1.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;color:var(--pine)}
+.faq-q:hover{color:var(--teal-d)}
+.faq-icon{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:var(--ice);display:grid;place-items:center;font-size:1.25rem;font-weight:800;color:var(--teal-d);transition:transform .3s,background .3s,color .3s}
+.faq-item.open .faq-icon{transform:rotate(45deg);background:var(--teal);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{margin:0;padding:0 1.5rem 1.4rem;color:var(--mut);font-size:.96rem}
+.faq-a a{color:var(--teal-d);font-weight:800}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:30px;padding:2.4rem;box-shadow:var(--shadow);position:sticky;top:110px;overflow:hidden}
+.form-card::before{content:"";position:absolute;top:0;left:0;right:0;height:10px;background:linear-gradient(90deg,var(--teal),#35b5a6,var(--sun))}
+.form-card h2{font-size:2.2rem;margin:.5rem 0 .5rem}
+.form-card>p{color:var(--mut);font-size:.96rem;margin:0 0 1.7rem}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.field{display:grid;gap:.4rem}.field.full{grid-column:1/-1}
+label{font-size:.83rem;font-weight:800;color:var(--pine)}
+input,select,textarea{font:inherit;font-size:.98rem;width:100%;border-radius:14px;border:1.5px solid var(--line);background:var(--ice2);color:var(--ink);padding:.88rem 1.05rem;transition:border-color .2s,background .2s,box-shadow .2s}
+input::placeholder,textarea::placeholder{color:#8aa39c}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal);background:#fff;box-shadow:0 0 0 4px rgba(14,124,114,.14)}
+textarea{resize:vertical;min-height:96px}
+.form-card .btn{width:100%;margin-top:1.25rem}
+.form-note{font-size:.83rem;color:var(--mut);text-align:center;margin:1rem 0 0}
+.form-success{display:none;background:#e9f8ee;border:1px solid #9fd8b4;color:#14532d;border-radius:16px;padding:1.05rem 1.25rem;margin-top:1.15rem;font-size:.93rem}
+.form-success.show{display:block}
+.form-success a{font-weight:800;color:#14532d}
+/* final */
+.final{background:radial-gradient(780px 400px at 50% -25%,rgba(53,181,166,.5),transparent 62%),linear-gradient(160deg,var(--pine2),var(--pine));color:#fff;text-align:center;border-radius:36px;padding:4.6rem 2rem;position:relative;overflow:hidden}
+.final h2{font-size:clamp(2.6rem,5.6vw,4.6rem)}
+.final h2 em{color:var(--sun)}
+.final p{color:#b9d9d3;max-width:58ch;margin:1.15rem auto 2.3rem;font-size:1.08rem}
+.final-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-ghost-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12);border-color:#fff}
+/* footer */
+footer{background:#052622;color:#93b8b1;padding:4.2rem 0 7.5rem;margin-top:5.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2.6rem}
+footer h3{color:#fff;font-size:1.35rem;margin-bottom:1.05rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.94rem}
+footer a{text-decoration:none}footer a:hover{color:var(--sun)}
+.foot-brand .brand-name{color:#fff}
+.foot-brand p{font-size:.94rem;max-width:36ch}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;padding-top:1.6rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.86rem}
+.demo-note{color:#d7ece8;background:rgba(242,169,59,.12);border:1px solid rgba(242,169,59,.4);border-radius:14px;padding:.85rem 1.15rem;margin-top:2.1rem;font-size:.88rem}
+/* call bar */
+.callbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:80;gap:.7rem}
+.callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:.55rem;font-weight:800;text-decoration:none;border-radius:18px;padding:1.02rem;font-size:1rem;box-shadow:0 18px 40px rgba(5,38,34,.42)}
+.callbar .cb-call{background:var(--teal);color:#fff}
+.callbar .cb-quote{background:#fff;color:var(--pine);border:1.5px solid var(--line)}
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+@media(max-width:1020px){
+nav.links{display:none}
+.hero-grid{grid-template-columns:1fr;padding:3.4rem 0 4.4rem}
+.hero-visual{max-width:560px;margin-inline:auto;width:100%}
+.svc-grid{grid-template-columns:1fr 1fr}
+.steps{grid-template-columns:1fr 1fr}
+.trust-grid{grid-template-columns:1fr 1fr}
+.why-grid,.area-grid,.split{grid-template-columns:1fr}
+.form-card{position:static}
+.one{grid-template-columns:1fr}
+.foot-grid{grid-template-columns:1fr 1fr}
+.sec-head{grid-template-columns:1fr}
+.fc-owner{left:.2rem}.fc-bbb{right:.2rem}
+}
+@media(max-width:640px){
+.nav-phone{display:none}
+.brand-name{font-size:1.22rem}.brand-mark{width:46px;height:46px}.brand-mark span{width:36px;height:36px}
+.nav .btn{padding:.75rem 1.2rem}
+section{padding:3.8rem 0}
+.svc-grid,.steps,.trust-grid,.f-grid,.owner-facts,.arch-rows{grid-template-columns:1fr}
+.hero h1{font-size:2.85rem}
+.hero-actions .btn{width:100%}
+.hero-proof{gap:1.3rem}
+.float-card{display:none}
+.one{padding:2.1rem 1.5rem}
+.final{padding:3.2rem 1.3rem}.final-actions .btn{width:100%}
+.foot-grid{grid-template-columns:1fr}
+.callbar{display:flex}
+footer{padding-bottom:8.5rem}
+.arch{border-radius:150px 150px 26px 26px;padding:2.2rem 1.4rem 1.6rem}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+.reveal{opacity:1;transform:none}
+.strip-track{animation:none;flex-wrap:wrap;width:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Cool Solutions of Central Florida — home">
+<span class="brand-mark" aria-hidden="true"><span><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M4 6l16 12M20 6L4 18" stroke="#0e7c72" stroke-width="2" stroke-linecap="round"/><path d="M12 2l-2.4 2.6M12 2l2.4 2.6M12 22l-2.4-2.6M12 22l2.4-2.6" stroke="#f2a93b" stroke-width="2" stroke-linecap="round"/></svg></span></span>
+<span><span class="brand-name">Cool <em>Solutions</em></span><span class="brand-sub" style="display:block">of Central Florida · Sanford, FL</span></span>
+</a>
+<nav class="links" aria-label="Primary">
+<a href="#services">Services</a><a href="#how">How It Works</a><a href="#owner">Meet Todd</a><a href="#area">Service Area</a><a href="#faq">FAQ</a>
+</nav>
+<div class="nav-cta">
+<a class="nav-phone" href="tel:+14074168148"><small>One number for HVAC</small><strong>(407) 416-8148</strong></a>
+<a class="btn btn-teal" href="#quote">Get a Quote</a>
+</div>
+</div></header>
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" style="padding:0"><div class="wrap hero-grid">
+<div>
+<span class="pill"><span class="bbb">BBB A+</span> Owner-led in Sanford since 2007</span>
+<h1>Florida heat,<br><em>handled</em> by<br>someone you<br><span class="sun">can call.<svg viewBox="0 0 220 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C60 3 160 3 217 8" stroke="#f2a93b" stroke-width="6" stroke-linecap="round" fill="none"/></svg></span></h1>
+<p class="sub">No call centers. No getting passed around. <b>Cool Solutions of Central Florida</b> is owner-led by <b>Todd</b>, serving Sanford homes <b>since 2007</b> — with <b>one number</b> for every heating and cooling need: <b>(407) 416-8148</b>.</p>
+<div class="hero-actions">
+<a class="btn btn-teal" href="tel:+14074168148"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="currentColor"/></svg> Call (407) 416-8148</a>
+<a class="btn btn-ghost" href="#services">Explore Services</a>
+</div>
+<div class="hero-proof">
+<div class="proof"><b>Since 2007</b><span>Owner-led in Central Florida</span></div>
+<div class="proof"><b>BBB A+</b><span>Better Business Bureau rating</span></div>
+<div class="proof"><b>1 number</b><span>For repair, install &amp; upkeep</span></div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="float-card fc-bbb" aria-hidden="true"><span class="bbb-badge"><span><b>BBB</b><br><span>A+</span></span></span><span><b>BBB A+ rated</b><span>Trust you can verify</span></span></div>
+<div class="arch">
+<div class="dial-wrap"><div class="dial" role="img" aria-label="Thermostat dial set to a comfortable 72 degrees"><div class="dial-core"><small>Comfort, dialed in</small><div class="temp">72<sup>°F</sup></div><span>Cool in July · Cozy in January</span></div></div></div>
+<h2>One home. One system.<br><em>One number.</em></h2>
+<p>AC repair in August, heat on the coldest January night, a new system when the old one gives up — it all starts with the same call.</p>
+<div class="arch-rows">
+<div class="arch-row"><b>❄ Cooling</b><span>AC repair, replacement &amp; tune-ups</span></div>
+<div class="arch-row"><b>☀ Heating</b><span>Heat pumps &amp; heating service</span></div>
+<div class="arch-row"><b>🌬 Air quality</b><span>Filters, airflow &amp; humidity</span></div>
+<div class="arch-row"><b>🔧 Maintenance</b><span>Seasonal care that prevents breakdowns</span></div>
+</div>
+</div>
+<div class="float-card fc-owner" aria-hidden="true"><span class="avatar">T</span><span><b>Owner-led by Todd</b><span>Serving Sanford since 2007</span></span></div>
+</div>
+</div></section>
+<div class="strip" aria-hidden="true"><div class="strip-track">
+<span>AC Repair <i>✦</i> New Systems <i>✦</i> Heat Pumps <i>✦</i> Tune-Ups <i>✦</i> Ductwork <i>✦</i> Indoor Air Quality <i>✦</i> Sanford, FL <i>✦</i> BBB A+ <i>✦</i></span>
+<span>AC Repair <i>✦</i> New Systems <i>✦</i> Heat Pumps <i>✦</i> Tune-Ups <i>✦</i> Ductwork <i>✦</i> Indoor Air Quality <i>✦</i> Sanford, FL <i>✦</i> BBB A+ <i>✦</i></span>
+</div></div>
+<!-- SERVICES -->
+<section id="services"><div class="wrap">
+<div class="sec-head reveal"><div><span class="eyebrow">What we do</span><h2>Heating &amp; cooling,<br><em>without the runaround.</em></h2></div>
+<p class="lede">Six services cover the full life of your system — from the first strange noise to a brand-new install. Whatever stage you&rsquo;re at, the number is the same: <a href="tel:+14074168148" style="font-weight:800;color:var(--teal-d)">(407) 416-8148</a>.</p></div>
+<div class="svc-grid">
+<article class="svc reveal"><div class="svc-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v20M4 6l16 12M20 6L4 18" stroke="#0e7c72" stroke-width="2.1" stroke-linecap="round"/><path d="M12 2l-2.4 2.6M12 2l2.4 2.6M12 22l-2.4-2.6M12 22l2.4-2.6" stroke="#0e7c72" stroke-width="2.1" stroke-linecap="round"/></svg></div>
+<h3>AC Repair</h3><p>Warm air, weak airflow, strange noises, a system that just quit — diagnosed properly and explained plainly before any repair begins.</p>
+<ul><li>Not cooling / blowing warm</li><li>Short-cycling &amp; shutdowns</li><li>Leaks, noise &amp; odors</li></ul>
+<a class="more" href="tel:+14074168148">Call for AC repair →</a></article>
+<article class="svc reveal d1"><div class="svc-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3" stroke="#c97f14" stroke-width="2.2"/><circle cx="12" cy="12" r="3.4" stroke="#c97f14" stroke-width="2.2"/><path d="M12 8.6v6.8M8.6 12h6.8" stroke="#f2a93b" stroke-width="2" stroke-linecap="round"/></svg></div>
+<h3>New System Installs</h3><p>When repair stops making sense, get honest guidance on sizing and options for your home — no pressure, no upsell script.</p>
+<ul><li>Full system replacement</li><li>Right-sized recommendations</li><li>Old system removal</li></ul>
+<a class="more" href="#quote">Discuss a new system →</a></article>
+<article class="svc reveal d2"><div class="svc-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c-4.5-2.6-7-6-7-9.6C5 7.6 7.6 5 10.4 5c.6 0 1.1.1 1.6.4C12.5 5.1 13 5 13.6 5 16.4 5 19 7.6 19 11.4c0 3.6-2.5 7-7 9.6Z" fill="#f2a93b" opacity=".35"/><path d="M12 8.2c1.7 1.9 2.6 3.3 2.6 4.9a2.6 2.6 0 1 1-5.2 0c0-1.6.9-3 2.6-4.9Z" fill="#e4572e"/></svg></div>
+<h3>Heating &amp; Heat Pumps</h3><p>Florida winters are short but cold nights are real. Heat pump service and heating repair so January doesn&rsquo;t catch you off guard.</p>
+<ul><li>Heat pump repair</li><li>Heating troubleshooting</li><li>Seasonal changeover checks</li></ul>
+<a class="more" href="#quote">Ask about heating →</a></article>
+<article class="svc reveal"><div class="svc-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20a8 8 0 1 1 16 0" stroke="#0e7c72" stroke-width="2.2" stroke-linecap="round"/><path d="M12 20 16.5 11" stroke="#f2a93b" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="20" r="1.8" fill="#07332f"/></svg></div>
+<h3>Tune-Ups &amp; Maintenance</h3><p>Seasonal care that catches small problems while they&rsquo;re still small — and keeps efficiency (and your power bill) where they belong.</p>
+<ul><li>Pre-summer AC check</li><li>Pre-winter heating check</li><li>Filter &amp; coil care</li></ul>
+<a class="more" href="#quote">Schedule a tune-up →</a></article>
+<article class="svc reveal d1"><div class="svc-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3M3 13h15a3 3 0 1 1-3 3M3 18h7" stroke="#c97f14" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+<h3>Ductwork &amp; Airflow</h3><p>Hot rooms, cold rooms, dust that never settles — airflow problems often live in the ducts, not the unit. We find and fix the imbalance.</p>
+<ul><li>Uneven room temperatures</li><li>Duct leaks &amp; repairs</li><li>Airflow balancing</li></ul>
+<a class="more" href="#quote">Fix my airflow →</a></article>
+<article class="svc reveal d2"><div class="svc-ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c3.5 2.2 6 3 9 3-1 6.5-4 11.5-9 15C7 17.5 4 12.5 3 6c3 0 5.5-.8 9-3Z" stroke="#e4572e" stroke-width="2.1" stroke-linejoin="round"/><path d="m8.5 12 2.4 2.4L15.6 9.6" stroke="#0e7c72" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<h3>Indoor Air Quality</h3><p>Humidity, filtration, and fresh-air options tailored to Florida homes — because comfort is more than the number on the thermostat.</p>
+<ul><li>Humidity control</li><li>Filtration upgrades</li><li>Allergy-conscious options</li></ul>
+<a class="more" href="#quote">Breathe easier →</a></article>
+</div>
+<div style="height:2.8rem"></div>
+<div class="one reveal">
+<div><span class="eyebrow" style="color:var(--sun)">The one-number promise</span>
+<h2 style="margin-top:1rem">Save one number.<br><em>We&rsquo;ll handle the rest.</em></h2>
+<p>Repair, replacement, tune-up, or just a question about a noise your system started making — you never need to figure out who to call. It&rsquo;s the same number it&rsquo;s been since 2007.</p></div>
+<div class="one-call"><small>Cool Solutions · Sanford, FL</small>
+<a class="num" href="tel:+14074168148">(407) 416-8148</a>
+<p>Owner-led by Todd · BBB A+</p>
+<a class="btn btn-sun" href="tel:+14074168148">☎ Tap to Call</a></div>
+</div>
+</div></section>
+<!-- HOW -->
+<section class="how" id="how"><div class="wrap">
+<div class="sec-head reveal"><div><span class="eyebrow">How it works</span><h2>Simple, the way<br><em>local service</em> should be.</h2></div>
+<p class="lede">No dispatch maze, no mystery pricing, no stranger reading a script. Four steps, start to finish — the same way it&rsquo;s worked since 2007.</p></div>
+<div class="steps">
+<div class="step reveal"><div class="step-n">1</div><h3>Call the one number</h3><p><a href="tel:+14074168148">(407) 416-8148</a> — tell us what your system is (or isn&rsquo;t) doing. You&rsquo;ll talk with the owner-led team, not a call center.</p></div>
+<div class="step reveal d1"><div class="step-n">2</div><h3>Get a real diagnosis</h3><p>We inspect the system, find the actual cause, and explain it in plain language — including what happens if you wait.</p></div>
+<div class="step reveal d2"><div class="step-n">3</div><h3>Approve the plan</h3><p>Options and pricing up front, repair versus replace laid out honestly. Nothing starts until you say go.</p></div>
+<div class="step reveal d3"><div class="step-n">4</div><h3>Enjoy the comfort</h3><p>Work completed, system tested, thermostat set where you like it — and the same number saved for next time.</p></div>
+</div>
+</div></section>
+<!-- OWNER -->
+<section id="owner"><div class="wrap why-grid">
+<div class="owner-card reveal">
+<div class="owner-top"><span class="owner-ava" aria-hidden="true">T</span>
+<div><h3>Meet Todd</h3><p>Owner, Cool Solutions of Central Florida</p></div></div>
+<blockquote>Owner-led since 2007 — so when you call, the owner&rsquo;s name and reputation are on the work, not a franchise script.</blockquote>
+<div class="owner-facts">
+<div class="ofact"><b>Since 2007</b><span>Owner-led in Central Florida</span></div>
+<div class="ofact"><b>BBB A+</b><span>Better Business Bureau rating</span></div>
+<div class="ofact"><b>Sanford, FL</b><span>Home base &amp; local focus</span></div>
+<div class="ofact"><b>1 number</b><span>(407) 416-8148 for everything</span></div>
+</div>
+<div style="margin-top:1.7rem"><a class="btn btn-teal" href="tel:+14074168148" style="width:100%">☎ Call Todd&rsquo;s Team — (407) 416-8148</a></div>
+</div>
+<div class="reveal d1">
+<span class="eyebrow">Why homeowners stay</span>
+<h2 style="margin:1rem 0 1rem">Owner-led means<br><em>accountable.</em></h2>
+<p class="lede">Big companies send whoever&rsquo;s available. An owner-led company sends its reputation with every visit — and that changes how the work gets done.</p>
+<div class="checks">
+<div class="check"><span class="check-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0e7c72" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>You know who&rsquo;s responsible</h3><p>Todd&rsquo;s name is on the business. Questions, concerns, follow-ups — there&rsquo;s a person accountable for the answer.</p></div></div>
+<div class="check"><span class="check-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0e7c72" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Honest repair-vs-replace advice</h3><p>Sometimes a repair buys you years. Sometimes it doesn&rsquo;t. You&rsquo;ll hear which one it is — and why — before you spend.</p></div></div>
+<div class="check"><span class="check-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0e7c72" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>A BBB A+ track record</h3><p>An A+ rating with the Better Business Bureau reflects how a business treats its customers over time — not a one-week promotion.</p></div></div>
+<div class="check"><span class="check-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0e7c72" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Continuity since 2007</h3><p>The same owner-led company, the same number, year after year. Your system&rsquo;s history isn&rsquo;t lost between visits.</p></div></div>
+</div>
+</div>
+</div></section>
+<!-- TRUST -->
+<section class="trust" id="trust"><div class="wrap">
+<div class="sec-head reveal" style="margin-bottom:2.6rem"><div><span class="eyebrow">The facts</span><h2>Trust you can<br><em>actually check.</em></h2></div>
+<p class="lede">No borrowed badges or inflated claims. Four verifiable facts about who you&rsquo;re calling — and the one number that reaches them.</p></div>
+<div class="trust-grid">
+<div class="trust-card reveal"><div class="t-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l2.5 5.3 5.8.7-4.3 4 1.2 5.7L12 16l-5.2 2.7L8 13 3.7 9l5.8-.7L12 3Z" fill="#f2a93b"/></svg></div><h3>BBB A+</h3><p>Cool Solutions of Central Florida holds an A+ rating with the Better Business Bureau.</p></div>
+<div class="trust-card reveal d1"><div class="t-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="4" stroke="#f2a93b" stroke-width="2.2"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0" stroke="#f2a93b" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>Owner-led by Todd</h3><p>Not a franchise, not a call center — the owner&rsquo;s reputation rides on every job.</p></div>
+<div class="trust-card reveal d2"><div class="t-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" stroke="#f2a93b" stroke-width="2.2"/><path d="M3 10h18M8 3v4m8-4v4" stroke="#f2a93b" stroke-width="2.2" stroke-linecap="round"/></svg></div><h3>Serving since 2007</h3><p>Nearly two decades of heating and cooling work for Central Florida homes.</p></div>
+<div class="trust-card reveal d3"><div class="t-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="#f2a93b"/></svg></div><h3>One number</h3><p>Based in Sanford, FL. Every HVAC need starts at <a href="tel:+14074168148">(407) 416-8148</a>.</p></div>
+</div>
+<p class="trust-note reveal">Questions about licensing, insurance, warranties, or pricing for your specific system? Ask when you call — you&rsquo;ll get a direct answer for your home rather than fine print on a website.</p>
+</div></section>
+<!-- AREA -->
+<section id="area"><div class="wrap area-grid">
+<div class="map-card reveal" role="img" aria-label="Illustrated map centered on Sanford, Florida">
+<svg viewBox="0 0 560 340" width="100%" aria-hidden="true">
+<rect width="560" height="340" rx="18" fill="#eaf6f2"/>
+<path d="M0 60 C130 90 220 30 340 62 S510 100 560 84 L560 0 L0 0Z" fill="#cdeee6"/>
+<path d="M0 270 C140 235 260 300 400 262 S530 232 560 244" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M150 340 C170 230 140 130 200 30" stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M560 150 C440 180 350 140 240 190" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/>
+<path d="M0 270 C140 235 260 300 400 262 S530 232 560 244" stroke="#f2a93b" stroke-width="3" stroke-dasharray="10 9" fill="none"/>
+<circle cx="288" cy="172" r="76" fill="rgba(14,124,114,.10)"/><circle cx="288" cy="172" r="47" fill="rgba(14,124,114,.15)"/>
+<path d="M288 122a30 30 0 0 1 30 30c0 22-30 46-30 46s-30-24-30-46a30 30 0 0 1 30-30Z" fill="#0e7c72"/>
+<circle cx="288" cy="152" r="11" fill="#fff"/>
+<text x="288" y="238" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="31" fill="#07332f">Sanford, FL</text>
+<text x="288" y="262" text-anchor="middle" font-family="Public Sans,sans-serif" font-size="13" fill="#4d6660">Home base since 2007 · nearby Central Florida</text>
+</svg>
+</div>
+<div class="reveal d1">
+<span class="eyebrow">Service area</span>
+<h2 style="margin:1rem 0 1rem">Sanford is home.<br><em>Central Florida</em> is the neighborhood.</h2>
+<p class="lede">Based in Sanford, Florida, Cool Solutions serves local homeowners and nearby Central Florida communities. Wondering if your home is in range? One call to <a href="tel:+14074168148" style="font-weight:800;color:var(--teal-d)">(407) 416-8148</a> settles it.</p>
+<div class="chips">
+<span class="chip hot">📍 Sanford, FL</span><span class="chip">Nearby Central Florida</span><span class="chip">Single-family homes</span><span class="chip">AC &amp; heating</span><span class="chip">New installs</span><span class="chip">Call to confirm coverage</span>
+</div>
+<div style="margin-top:2rem"><a class="btn btn-pine" href="tel:+14074168148">Check your address by phone</a></div>
+</div>
+</div></section>
+<!-- FAQ + QUOTE -->
+<section id="faq" style="background:var(--ice2);border-top:1px solid var(--line)"><div class="wrap split">
+<div class="reveal">
+<span class="eyebrow">Common questions</span>
+<h2 style="margin:1rem 0 1rem">Before you<br><em>call Todd.</em></h2>
+<p class="lede" style="margin-bottom:2.2rem">Quick answers to what Sanford homeowners ask most. Anything else — just ask at <a href="tel:+14074168148" style="font-weight:800;color:var(--teal-d)">(407) 416-8148</a>.</p>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-q" aria-expanded="false">My AC is running but not cooling. What now?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Check the thermostat setting and your air filter first — a clogged filter is a common culprit. If it&rsquo;s still blowing warm, call <a href="tel:+14074168148">(407) 416-8148</a> and describe what you see and hear; that helps us arrive prepared.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Should I repair my system or replace it?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>It depends on the system&rsquo;s age, condition, repair cost, and how often it&rsquo;s been breaking down. We&rsquo;ll lay out both options honestly — including the case for repairing — so you can decide with real numbers.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How is pricing handled?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Pricing depends on your specific system and the actual problem, so we diagnose first and explain options and pricing before work begins. Nothing starts until you approve the plan.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Do you handle heating too, or just AC?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Both. Cooling, heating, and heat pumps are all covered — that&rsquo;s the point of one number for your whole system, in every season.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Which areas do you serve?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>The company is based in Sanford, Florida and serves nearby Central Florida communities. Coverage can depend on the job and the day, so call to confirm your address.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Who am I actually dealing with?<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a"><p>Cool Solutions of Central Florida is owner-led by Todd and has served the area since 2007, with a BBB A+ rating. When you call, you&rsquo;re dealing with a local, accountable business — not a franchise call center.</p></div></div>
+</div>
+</div>
+<div class="form-card reveal d1" id="quote">
+<span class="eyebrow">Request a quote</span>
+<h2>Tell us what your<br>system is <em>doing.</em></h2>
+<p>Prefer typing to talking? Describe the problem and the best way to reach you. For a home that&rsquo;s heating up fast, calling <a href="tel:+14074168148" style="font-weight:800;color:var(--teal-d)">(407) 416-8148</a> is always faster.</p>
+<form id="quote-form" novalidate>
+<div class="f-grid">
+<div class="field"><label for="q-name">Your name</label><input id="q-name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required></div>
+<div class="field"><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" placeholder="(407) 555-0123" required></div>
+<div class="field full"><label for="q-service">What do you need?</label>
+<select id="q-service" name="service" required>
+<option value="">Choose a service…</option>
+<option>AC repair</option><option>New system install</option><option>Heating / heat pump</option>
+<option>Tune-up / maintenance</option><option>Ductwork &amp; airflow</option><option>Indoor air quality</option><option>Not sure — help me figure it out</option>
+</select></div>
+<div class="field"><label for="q-urgency">How urgent?</label>
+<select id="q-urgency" name="urgency"><option>Urgent — no cooling/heating</option><option>This week</option><option>Planning ahead</option></select></div>
+<div class="field"><label for="q-area">Area / ZIP</label><input id="q-area" name="area" type="text" autocomplete="postal-code" placeholder="Sanford, FL"></div>
+<div class="field full"><label for="q-msg">Describe the problem</label><textarea id="q-msg" name="message" placeholder="e.g. AC runs all afternoon but the house never gets below 80…"></textarea></div>
+</div>
+<button class="btn btn-teal" type="submit">Request My Quote →</button>
+<p class="form-note">Demo form — this preview does not submit or store your information. To reach the team, call (407) 416-8148.</p>
+<div class="form-success" id="form-success" role="status">Thanks — in the live version, this is where your request would be sent. This demo form doesn&rsquo;t submit anything, so please call <a href="tel:+14074168148">(407) 416-8148</a> to reach Cool Solutions of Central Florida.</div>
+</form>
+</div>
+</div></section>
+<!-- FINAL CTA -->
+<section style="padding-top:0;background:var(--ice2)"><div class="wrap">
+<div class="final reveal">
+<span class="eyebrow" style="color:var(--sun);justify-content:center">Sanford, FL · BBB A+ · Since 2007</span>
+<h2 style="margin-top:1rem">Comfort is one call<br><em>away.</em></h2>
+<p>Save the number now, before the next heat wave does the deciding for you. Owner-led, BBB A+, and based right here in Sanford since 2007.</p>
+<div class="final-actions">
+<a class="btn btn-sun" href="tel:+14074168148">☎ Call (407) 416-8148</a>
+<a class="btn btn-ghost-light" href="/order/">Like this demo? Order yours →</a>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand">
+<a class="brand" href="#top" style="text-decoration:none"><span class="brand-mark" aria-hidden="true"><span style="background:#07332f"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M4 6l16 12M20 6L4 18" stroke="#7fd8cb" stroke-width="2" stroke-linecap="round"/></svg></span></span><span><span class="brand-name">Cool <em style="color:#7fd8cb">Solutions</em></span><span class="brand-sub" style="display:block;color:#7ba79f">of Central Florida · Sanford, FL</span></span></a>
+<p>Owner-led heating and cooling for Sanford, Florida homes — BBB A+, serving Central Florida since 2007.</p>
+<p><a href="tel:+14074168148" style="font-family:var(--serif);font-size:1.65rem;color:#fff;font-weight:800">(407) 416-8148</a></p>
+</div>
+<nav aria-label="Services"><h3>Services</h3><ul>
+<li><a href="#services">AC Repair</a></li><li><a href="#services">New System Installs</a></li><li><a href="#services">Heating &amp; Heat Pumps</a></li>
+<li><a href="#services">Tune-Ups &amp; Maintenance</a></li><li><a href="#services">Ductwork &amp; Airflow</a></li><li><a href="#services">Indoor Air Quality</a></li></ul></nav>
+<nav aria-label="Company"><h3>Company</h3><ul>
+<li><a href="#how">How It Works</a></li><li><a href="#owner">Meet Todd</a></li><li><a href="#trust">The Facts</a></li>
+<li><a href="#area">Service Area</a></li><li><a href="#faq">FAQ</a></li><li><a href="#quote">Request a Quote</a></li></ul></nav>
+<div><h3>Get Comfortable</h3><ul>
+<li>📍 Sanford, Florida</li>
+<li>☎ <a href="tel:+14074168148">(407) 416-8148</a></li>
+<li>⭐ BBB A+ rated</li>
+<li>🗓 Owner-led since 2007</li>
+</ul></div>
+</div>
+<p class="demo-note">Demo concept — not the official website. Prepared by Muhammad as a design preview.</p>
+<div class="foot-bottom"><span>© <span id="year">2026</span> Cool Solutions of Central Florida — demo concept.</span><span>Sanford, FL · <a href="tel:+14074168148">(407) 416-8148</a></span></div>
+</div></footer>
+<div class="callbar" role="region" aria-label="Quick actions">
+<a class="cb-call" href="tel:+14074168148">☎ Call Now</a>
+<a class="cb-quote" href="#quote">Get a Quote</a>
+</div>
+<script>
+(function(){
+"use strict";
+document.getElementById("year").textContent=new Date().getFullYear();
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var els=document.querySelectorAll(".reveal:not(.in)");
+if(reduced||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});}
+else{
+var io=new IntersectionObserver(function(entries){
+entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}});
+},{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+els.forEach(function(e){io.observe(e)});
+}
+document.querySelectorAll(".faq-item").forEach(function(item){
+var btn=item.querySelector(".faq-q"),panel=item.querySelector(".faq-a");
+btn.addEventListener("click",function(){
+var open=item.classList.contains("open");
+document.querySelectorAll(".faq-item.open").forEach(function(o){
+o.classList.remove("open");o.querySelector(".faq-a").style.maxHeight="0px";
+o.querySelector(".faq-q").setAttribute("aria-expanded","false");});
+if(!open){item.classList.add("open");panel.style.maxHeight=panel.scrollHeight+"px";
+btn.setAttribute("aria-expanded","true");}
+});
+});
+var form=document.getElementById("quote-form");
+form.addEventListener("submit",function(ev){
+ev.preventDefault();
+var name=document.getElementById("q-name"),phone=document.getElementById("q-phone"),svc=document.getElementById("q-service");
+var firstBad=null;
+[name,phone,svc].forEach(function(f){
+if(!f.value.trim()){f.style.borderColor="#e4572e";if(!firstBad)firstBad=f;}
+else{f.style.borderColor="";}
+});
+if(firstBad){firstBad.focus();return;}
+var box=document.getElementById("form-success");
+box.classList.add("show");
+box.scrollIntoView({behavior:reduced?"auto":"smooth",block:"nearest"});
+});
+form.querySelectorAll("input,select,textarea").forEach(function(f){
+f.addEventListener("input",function(){f.style.borderColor="";});
+});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpha Comfort Design, Inc. — HVAC &amp; Home Comfort in Altamonte Springs, FL</title>
+<meta name="description" content="Demo concept homepage for Alpha Comfort Design, Inc. in Altamonte Springs, Florida — HVAC designed around how your home feels. Serving Altamonte Springs and Lake Mary. Call (407) 234-2048.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1e2420">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1e2420; --ink2:#2c3530; --sage:#5f7161; --sage-deep:#43564a; --brass:#a67c3d; --brass-dark:#7d5a24;
+  --ivory:#faf6ef; --paper:#fffdf9; --linen:#f1e9db; --mist:#e6ebe2; --muted:#55635a; --line:#ddd3c0;
+  --radius:26px; --shadow:0 30px 70px rgba(30,36,32,.16); --shadow-sm:0 14px 36px rgba(30,36,32,.1);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,'Times New Roman',serif;line-height:1.08;letter-spacing:-.01em;margin:0;font-weight:560}
+p{margin:0} a{color:inherit} svg{display:block;max-width:100%}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:.7rem;font-size:.76rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-dark)}
+.eyebrow::before,.eyebrow.center::after{content:"";width:38px;height:1px;background:var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 1.7rem;border-radius:999px;font-weight:800;text-decoration:none;border:1.5px solid transparent;transition:transform .22s,box-shadow .22s,background .22s,color .22s,border-color .22s;cursor:pointer;font-size:1rem;font-family:Manrope,sans-serif}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.btn-ink{background:var(--ink);color:#fdf9f0;box-shadow:0 16px 34px rgba(30,36,32,.28)} .btn-ink:hover{background:var(--sage-deep)}
+.btn-brass{background:linear-gradient(135deg,#c49a58,var(--brass));color:#241a08;box-shadow:0 16px 34px rgba(166,124,61,.35)} .btn-brass:hover{filter:brightness(1.06)}
+.btn-outline{background:transparent;color:var(--ink);border-color:#b9ac93} .btn-outline:hover{border-color:var(--ink);background:rgba(255,255,255,.55)}
+.btn-ivory{background:var(--ivory);color:var(--ink)} .btn-ivory:hover{background:#fff}
+.btn-ghostlight{background:rgba(250,246,239,.08);color:#fdf9f0;border-color:rgba(250,246,239,.45)} .btn-ghostlight:hover{background:rgba(250,246,239,.18)}
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.84);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);border-bottom:1px solid rgba(30,36,32,.1)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.logo-mark{width:50px;height:50px;flex:none;border-radius:50% 50% 50% 14px;background:linear-gradient(150deg,var(--sage),var(--ink));display:grid;place-items:center;color:#f3e7cf;font-family:Fraunces,Georgia,serif;font-size:1.55rem;font-style:italic}
+.logo-text{line-height:1.08}.logo-text strong{font-family:Fraunces,Georgia,serif;font-size:1.22rem;font-weight:600;display:block}
+.logo-text small{color:var(--muted);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.64rem}
+.nav-links{display:flex;gap:1.7rem;font-weight:700;font-size:.95rem}
+.nav-links a{text-decoration:none;color:var(--ink2);padding:.3rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+.nav-links a:hover{border-color:var(--brass);color:var(--brass-dark)}
+.nav-cta{display:flex;align-items:center;gap:.8rem}
+.nav-phone{font-weight:800;text-decoration:none;white-space:nowrap}.nav-phone:hover{color:var(--brass-dark)}
+.nav .btn{padding:.72rem 1.25rem}
+/* Hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(880px 560px at 92% -12%,rgba(166,124,61,.22),transparent 60%),radial-gradient(760px 620px at -14% 108%,rgba(95,113,97,.3),transparent 58%),linear-gradient(165deg,#fdfaf3 0%,var(--ivory) 55%,#efe7d6 100%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:3.2rem;align-items:center;padding:4.6rem 0 5.4rem}
+.hero h1{font-size:clamp(2.8rem,6vw,5rem);margin:1.2rem 0 1.25rem}
+.hero h1 em{font-style:italic;color:var(--sage-deep)}
+.hero h1 .brass{color:var(--brass-dark);font-style:italic}
+.hero-lede{font-size:1.18rem;color:#42504a;max-width:33rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin:2.1rem 0 1.7rem}
+.hero-points{display:flex;flex-wrap:wrap;gap:.55rem 1.5rem;list-style:none;padding:0;margin:0;color:#42504a;font-weight:700;font-size:.95rem}
+.hero-points li{display:flex;gap:.5rem;align-items:center}.hero-points li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brass)}
+/* Hero visual: architectural arch + thermostat */
+.visual{position:relative;min-height:560px}
+.arch{position:absolute;right:4%;top:0;width:min(430px,86%);height:520px;border-radius:230px 230px 28px 28px;background:linear-gradient(175deg,#33413a 0%,var(--ink) 62%,#141a17 100%);box-shadow:var(--shadow);overflow:hidden}
+.arch::before{content:"";position:absolute;inset:16px;border:1px solid rgba(243,231,207,.35);border-radius:214px 214px 20px 20px}
+.arch-lines{position:absolute;inset:0;opacity:.5}
+.dial-wrap{position:absolute;left:50%;top:118px;transform:translateX(-50%);width:236px;height:236px}
+.dial{width:100%;height:100%;filter:drop-shadow(0 22px 34px rgba(0,0,0,.35))}
+.dial-center{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#fdf9f0}
+.dial-center .temp{font-family:Fraunces,Georgia,serif;font-size:3.4rem;line-height:1}
+.dial-center small{letter-spacing:.2em;text-transform:uppercase;font-size:.64rem;font-weight:800;color:#d9c9a3}
+.arch-caption{position:absolute;left:0;right:0;bottom:34px;text-align:center;color:#e9dfc9;padding:0 2.4rem}
+.arch-caption .serif{font-size:1.35rem;font-style:italic}
+.arch-caption p{font-size:.9rem;color:#bfc9bd;margin-top:.35rem}
+.float-card{position:absolute;z-index:3;background:rgba(255,253,249,.92);backdrop-filter:blur(10px);border:1px solid rgba(221,211,192,.9);border-radius:20px;padding:1.15rem 1.3rem;box-shadow:var(--shadow-sm);max-width:250px}
+.float-card h3{font-size:1.08rem;margin-bottom:.25rem}.float-card p{font-size:.9rem;color:var(--muted)}
+.fc-a{left:0;top:64px;transform:rotate(-2deg)}
+.fc-b{left:2%;bottom:44px;transform:rotate(1.4deg)}
+.float-card .tag{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-dark);margin-bottom:.45rem}
+.call-pill{position:absolute;right:0;bottom:8px;z-index:4;background:var(--brass);color:#241a08;border-radius:999px;padding:.95rem 1.4rem;box-shadow:0 18px 38px rgba(166,124,61,.42);text-decoration:none;font-weight:800;transition:transform .2s}
+.call-pill:hover{transform:translateY(-2px)}
+.call-pill small{display:block;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase}
+.call-pill span{font-family:Fraunces,Georgia,serif;font-size:1.3rem}
+/* Strip */
+.strip{border-block:1px solid var(--line);background:var(--paper)}
+.strip-inner{display:flex;flex-wrap:wrap;gap:.6rem 2.2rem;justify-content:center;padding:1.05rem 0;font-weight:700;color:var(--ink2);font-size:.95rem}
+.strip-inner span{display:flex;gap:.55rem;align-items:center}
+.strip-inner i{width:6px;height:6px;border-radius:50%;background:var(--brass);flex:none}
+/* Sections */
+section{padding:5.4rem 0}
+.sec-head{max-width:45rem;margin-bottom:2.9rem}.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head h2{font-size:clamp(2.1rem,4.4vw,3.3rem);margin:1rem 0 .95rem}
+.sec-head h2 em{font-style:italic;color:var(--sage-deep)}
+.sec-head p{color:var(--muted);font-size:1.09rem}
+/* Services */
+.services{background:var(--paper)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.svc{position:relative;background:var(--ivory);border:1px solid var(--line);border-radius:var(--radius);padding:2.1rem 1.9rem;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.svc::after{content:"";position:absolute;right:-46px;top:-46px;width:120px;height:120px;border-radius:50%;border:1px solid rgba(166,124,61,.4);transition:transform .4s}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow-sm);border-color:#c9b992}
+.svc:hover::after{transform:scale(1.35)}
+.svc .icon{width:58px;height:58px;border-radius:50% 50% 50% 16px;background:var(--mist);color:var(--sage-deep);display:grid;place-items:center;margin-bottom:1.25rem}
+.svc:nth-child(even) .icon{background:#f3e7cf;color:var(--brass-dark)}
+.svc .kicker{font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-dark)}
+.svc h3{font-size:1.42rem;margin:.45rem 0 .55rem;position:relative;z-index:1}
+.svc p{color:var(--muted);font-size:.99rem;position:relative;z-index:1}
+.svc ul{list-style:none;padding:0;margin:1.05rem 0 0;display:grid;gap:.42rem;font-weight:700;font-size:.92rem;color:var(--ink2);position:relative;z-index:1}
+.svc ul li{display:flex;gap:.55rem}.svc ul li::before{content:"—";color:var(--brass)}
+/* How */
+.how{background:linear-gradient(160deg,#232b26,var(--ink) 60%,#121713);color:#f4eee1;position:relative;overflow:hidden}
+.how::before{content:"";position:absolute;width:720px;height:720px;border-radius:50%;border:1px solid rgba(243,231,207,.16);right:-300px;top:-340px}
+.how::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:1px solid rgba(243,231,207,.12);right:-200px;top:-240px}
+.how .eyebrow{color:#d9c9a3}.how .sec-head p{color:#bfc9bd}.how .sec-head h2 em{color:#d9c9a3}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;position:relative;z-index:1}
+.step{border-top:1px solid rgba(243,231,207,.3);padding:1.7rem .4rem 0;transition:transform .25s}
+.step:hover{transform:translateY(-5px)}
+.step .n{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:2.7rem;color:#d9c9a3;line-height:1}
+.step h3{font-size:1.32rem;margin:1rem 0 .5rem}.step p{color:#bfc9bd;font-size:.97rem}
+/* Why / design split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.6rem;align-items:center}
+.design-visual{position:relative;border-radius:230px 230px 30px 30px;background:linear-gradient(180deg,var(--mist),#d7dfd2 55%,var(--sage));min-height:540px;padding:3.4rem 2.6rem 2.4rem;overflow:hidden;box-shadow:var(--shadow)}
+.design-visual::before{content:"";position:absolute;inset:16px;border:1px solid rgba(255,255,255,.55);border-radius:214px 214px 22px 22px;pointer-events:none}
+.design-visual h3{font-size:2rem;text-align:center;max-width:19rem;margin-inline:auto;position:relative}
+.design-visual h3 em{font-style:italic;color:var(--sage-deep)}
+.airflow{margin:2rem auto 0;max-width:340px;position:relative}
+.comfort-rows{display:grid;gap:.75rem;margin-top:2rem;position:relative}
+.comfort-row{display:flex;justify-content:space-between;gap:1rem;background:rgba(255,253,249,.78);backdrop-filter:blur(6px);border-radius:14px;padding:.85rem 1.1rem;font-weight:700;font-size:.94rem}
+.comfort-row span:last-child{color:var(--brass-dark);font-family:Fraunces,Georgia,serif;font-style:italic}
+.why-list{display:grid;gap:0;margin-top:1.6rem}
+.why-item{display:flex;gap:1.15rem;padding:1.3rem 0;border-bottom:1px solid var(--line);transition:padding-left .22s}
+.why-item:first-child{border-top:1px solid var(--line)}
+.why-item:hover{padding-left:.5rem}
+.why-item .mark{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--brass);color:var(--brass-dark);display:grid;place-items:center;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:1.1rem}
+.why-item h3{font-size:1.3rem;margin-bottom:.25rem}.why-item p{color:var(--muted);font-size:.98rem}
+/* Trust */
+.trust{background:var(--linen)}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.trust-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:2.1rem;transition:transform .25s,box-shadow .25s}
+.trust-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-sm)}
+.trust-card .icon{width:56px;height:56px;border-radius:50%;background:var(--ink);color:#d9c9a3;display:grid;place-items:center;margin-bottom:1.15rem}
+.trust-card h3{font-size:1.38rem;margin-bottom:.5rem}.trust-card p{color:var(--muted)}
+.trust-note{margin-top:1.6rem;background:var(--paper);border:1px dashed #bfae8c;border-radius:18px;padding:1.15rem 1.45rem;color:var(--muted);font-size:.96rem}
+/* Area */
+.area-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:3.2rem;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:.65rem}
+.chip{background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:.68rem 1.2rem;font-weight:800;color:var(--ink2);transition:all .2s}
+.chip:hover{border-color:var(--sage);color:var(--sage-deep);transform:translateY(-2px)}
+.chip.primary{background:var(--ink);color:#f4eee1;border-color:var(--ink)}
+.chip.accent{background:#f3e7cf;border-color:#dcc493;color:#5f4515}
+.area-card{background:linear-gradient(155deg,var(--paper),var(--mist));border:1px solid var(--line);border-radius:var(--radius);padding:2.1rem}
+.area-card h3{font-size:1.5rem;margin-bottom:.6rem}.area-card p{color:var(--muted)}
+/* FAQ + form */
+.faq-form{background:var(--paper);border-top:1px solid var(--line)}
+.ff-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3.6rem;align-items:start}
+.faq{display:grid}
+details{border-bottom:1px solid var(--line);padding:0 .2rem}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-family:Fraunces,Georgia,serif;font-size:1.22rem;font-weight:560;padding:1.25rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:Manrope,sans-serif;font-size:1.45rem;color:var(--brass-dark);transition:transform .25s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 1.3rem;color:var(--muted)}
+.form-card{background:linear-gradient(165deg,#2a332d,var(--ink));color:#f4eee1;border-radius:30px;padding:2.4rem;box-shadow:var(--shadow);position:sticky;top:96px}
+.form-card .eyebrow{color:#d9c9a3}
+.form-card h3{font-size:1.9rem;margin:.75rem 0 .55rem}.form-card h3 em{font-style:italic;color:#d9c9a3}
+.form-card>p{color:#bfc9bd;font-size:.99rem}
+form{display:grid;gap:.95rem;margin-top:1.6rem}
+label{font-weight:700;font-size:.9rem;display:grid;gap:.42rem}
+input,select,textarea{width:100%;padding:.92rem 1.05rem;border-radius:14px;border:1.5px solid rgba(244,238,225,.28);background:rgba(250,246,239,.07);color:#fdf9f0;font:inherit}
+input::placeholder,textarea::placeholder{color:#9fb0a2}
+select option{color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:#d9c9a3;background:rgba(250,246,239,.12)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.95rem}
+.form-note{font-size:.86rem;color:#bfc9bd;background:rgba(250,246,239,.06);border:1px dashed rgba(244,238,225,.35);border-radius:14px;padding:.85rem 1.05rem}
+.form-msg{display:none;background:#22392b;border:1px solid #6fae86;color:#e2f4e6;border-radius:14px;padding:.95rem 1.05rem;font-weight:700}
+.form-msg.show{display:block}
+/* Final CTA */
+.final{padding:0 0 5.6rem;background:var(--paper)}
+.final-inner{position:relative;overflow:hidden;border-radius:36px;background:radial-gradient(720px 400px at 92% -10%,rgba(166,124,61,.45),transparent 60%),linear-gradient(140deg,#2a332d,var(--ink) 65%);color:#f4eee1;padding:3.8rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2.6rem;align-items:center}
+.final-inner::before{content:"";position:absolute;width:460px;height:460px;border-radius:50%;border:1px solid rgba(243,231,207,.2);left:-220px;bottom:-280px}
+.final .eyebrow{color:#d9c9a3}
+.final h2{font-size:clamp(2.1rem,4vw,3.2rem);margin:.9rem 0 .85rem;position:relative}
+.final h2 em{font-style:italic;color:#d9c9a3}
+.final p{color:#cfd8cc;max-width:32rem;position:relative}
+.final-actions{display:grid;gap:.85rem;position:relative}
+.final-actions .btn{width:100%}
+/* Footer */
+footer{background:#141a17;color:#a9b6aa;padding:3.4rem 0 7.2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.6rem}
+footer h3{color:#f4eee1;font-size:1.3rem;margin-bottom:.85rem}
+footer a{text-decoration:none} footer a:hover{color:#d9c9a3}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.demo-note{margin-top:2.5rem;padding-top:1.6rem;border-top:1px solid rgba(244,238,225,.16);font-size:.9rem}
+/* Mobile call bar */
+.callbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:.6rem}
+.callbar a{flex:1;text-align:center;padding:1rem;border-radius:16px;font-weight:800;text-decoration:none;box-shadow:0 16px 36px rgba(20,26,23,.35)}
+.callbar .call{background:linear-gradient(135deg,#c49a58,var(--brass));color:#241a08}
+.callbar .quote{background:var(--ink);color:#f4eee1;border:1px solid rgba(244,238,225,.3)}
+/* Reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto} *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+@media (max-width:980px){
+  .nav-links{display:none}
+  .hero-grid,.split,.area-grid,.ff-grid,.final-inner{grid-template-columns:1fr}
+  .svc-grid,.trust-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .visual{min-height:560px;max-width:580px;margin-inline:auto;width:100%}
+  .form-card{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  section{padding:3.7rem 0}
+  .nav-phone{display:none}.nav .btn{padding:.65rem 1rem;font-size:.92rem}
+  .hero-grid{padding:3.2rem 0 4.4rem;gap:2.4rem}
+  .visual{min-height:540px}
+  .arch{right:0;width:88%}
+  .fc-a{top:26px}.fc-b{bottom:78px}
+  .svc-grid,.trust-grid,.steps,.form-row,.foot-grid{grid-template-columns:1fr}
+  .final-inner{padding:2.3rem 1.6rem}
+  .design-visual{padding:2.8rem 1.5rem 2rem}
+  .callbar{display:flex}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Alpha Comfort Design, Inc. — home">
+      <span class="logo-mark" aria-hidden="true">α</span>
+      <span class="logo-text"><strong>Alpha Comfort Design</strong><small>Inc. · Altamonte Springs, FL</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a><a href="#how">How it works</a><a href="#why">Why us</a><a href="#area">Service area</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+14072342048">(407) 234-2048</a>
+      <a class="btn btn-ink" href="#quote">Request a quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Altamonte Springs · Lake Mary, Florida</span>
+        <h1>Comfort isn&rsquo;t luck.<br>It&rsquo;s <em>designed.</em></h1>
+        <p class="hero-lede">Alpha Comfort Design, Inc. treats heating and cooling as part of how your home feels — even temperatures, quiet airflow, and air that stays fresh through long Central Florida summers.</p>
+        <div class="hero-actions">
+          <a class="btn btn-brass" href="tel:+14072342048">☎ Call (407) 234-2048</a>
+          <a class="btn btn-outline" href="#services">Explore comfort services</a>
+        </div>
+        <ul class="hero-points">
+          <li>HVAC with a design eye</li>
+          <li>Altamonte Springs &amp; Lake Mary</li>
+          <li>Repair, care &amp; replacement</li>
+        </ul>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="arch">
+          <svg class="arch-lines" viewBox="0 0 430 520" preserveAspectRatio="none" fill="none" stroke="rgba(243,231,207,.35)" stroke-width="1.2">
+            <path d="M-20 430 C110 380 180 470 300 420 C370 392 420 420 460 400"/>
+            <path d="M-20 468 C120 420 200 505 320 458 C390 432 430 455 460 438"/>
+            <path d="M-20 392 C100 345 170 432 290 385 C360 358 415 385 460 364"/>
+          </svg>
+          <div class="dial-wrap">
+            <svg class="dial" viewBox="0 0 236 236" fill="none">
+              <circle cx="118" cy="118" r="112" fill="#f7f1e2"/>
+              <circle cx="118" cy="118" r="112" stroke="#a67c3d" stroke-width="2"/>
+              <circle cx="118" cy="118" r="88" stroke="#ddd3c0" stroke-width="1.5"/>
+              <path d="M48 168 A88 88 0 1 1 188 168" stroke="#5f7161" stroke-width="7" stroke-linecap="round"/>
+              <path d="M48 168 A88 88 0 0 1 92 42" stroke="#a67c3d" stroke-width="7" stroke-linecap="round"/>
+              <g stroke="#8a7a58" stroke-width="2.4" stroke-linecap="round">
+                <path d="M118 22v12"/><path d="M176 40l-7 10"/><path d="M212 92l-12 4"/><path d="M60 40l7 10"/><path d="M24 92l12 4"/>
+              </g>
+              <circle cx="92" cy="42" r="9" fill="#a67c3d" stroke="#f7f1e2" stroke-width="3"/>
+            </svg>
+            <div class="dial-center"><small>Set for comfort</small><span class="temp">72°</span><small>Cool · Quiet · Even</small></div>
+          </div>
+          <div class="arch-caption">
+            <p class="serif">“The room feels right — everywhere.”</p>
+            <p>That&rsquo;s the goal behind every Alpha Comfort Design visit.</p>
+          </div>
+        </div>
+        <div class="float-card fc-a">
+          <span class="tag">Design-first HVAC</span>
+          <h3>Airflow, considered</h3>
+          <p>Hot spots and stuffy rooms are design problems — and design problems can be solved.</p>
+        </div>
+        <div class="float-card fc-b">
+          <span class="tag">Central Florida homes</span>
+          <h3>Built for the humidity</h3>
+          <p>Cooling that also keeps indoor air feeling dry, fresh, and calm.</p>
+        </div>
+        <a class="call-pill" href="tel:+14072342048" tabindex="-1"><small>Talk comfort</small><span>(407) 234-2048</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip" aria-label="At a glance">
+    <div class="wrap strip-inner">
+      <span><i></i>HVAC designed around your home</span>
+      <span><i></i>Altamonte Springs &amp; Lake Mary</span>
+      <span><i></i>Repair · Maintenance · Replacement</span>
+      <span><i></i><a href="tel:+14072342048" style="text-decoration:none">(407) 234-2048</a></span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Comfort services</span>
+        <h2>Heating &amp; cooling, <em>considered</em> from every angle.</h2>
+        <p>From a system that won&rsquo;t cool to a home that never quite feels even, Alpha Comfort Design starts with how you live in the space — then works back to the equipment.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal"><div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3v18M5 6l14 12M19 6L5 18M12 3l-2.2 3M12 3l2.2 3M12 21l-2.2-3M12 21l2.2-3"/></svg></div>
+          <span class="kicker">Repair</span><h3>AC Repair &amp; Diagnosis</h3>
+          <p>Warm air, weak airflow, or a system that cycles on and off — careful diagnosis first, then a clear repair plan.</p>
+          <ul><li>Cooling problems</li><li>Airflow &amp; controls</li><li>Strange noises &amp; odors</li></ul>
+        </article>
+        <article class="svc reveal"><div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c5-1 13-6 15-15-9 2-14 10-15 15z"/><path d="M4 20C7 14 11 10 16 7"/></svg></div>
+          <span class="kicker">Design</span><h3>Comfort Design &amp; Sizing</h3>
+          <p>New system or stubborn hot spots? Sizing and layout guidance shaped around your floor plan, windows, and how rooms are used.</p>
+          <ul><li>System sizing guidance</li><li>Room-by-room comfort</li><li>Replacement planning</li></ul>
+        </article>
+        <article class="svc reveal"><div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 8h9.5a3 3 0 1 0-3-3"/><path d="M2 12h14a3 3 0 1 1-3 3"/><path d="M3 16.5h6.5a2.5 2.5 0 1 1-2.5 2.5"/></svg></div>
+          <span class="kicker">Airflow</span><h3>Ductwork &amp; Airflow</h3>
+          <p>Uneven temperatures often start in the ducts. Airflow checks help every room arrive at the same comfortable place.</p>
+          <ul><li>Hot &amp; cold spots</li><li>Weak vents</li><li>Duct condition review</li></ul>
+        </article>
+        <article class="svc reveal"><div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 2"/></svg></div>
+          <span class="kicker">Care</span><h3>Maintenance &amp; Tune-Ups</h3>
+          <p>Seasonal care that keeps your system efficient, quiet, and ready before the hottest weeks arrive.</p>
+          <ul><li>System checkups</li><li>Filter guidance</li><li>Efficiency review</li></ul>
+        </article>
+        <article class="svc reveal"><div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2.5"/><path d="M7 21h10M7 9.5h6M7 13h10"/></svg></div>
+          <span class="kicker">Replacement</span><h3>System Replacement</h3>
+          <p>When repair stops making sense, honest guidance on options that fit your home — not just the equipment pad outside.</p>
+          <ul><li>Replacement options</li><li>Efficiency choices</li><li>Thermostat setup</li></ul>
+        </article>
+        <article class="svc reveal"><div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.6 6 10.5a6 6 0 1 1-12 0C6 10.6 8.5 7.2 12 3z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
+          <span class="kicker">Indoor air</span><h3>Humidity &amp; Air Quality</h3>
+          <p>Florida comfort is as much about moisture as temperature. Ask about keeping indoor air dry, fresh, and healthy-feeling.</p>
+          <ul><li>Humidity concerns</li><li>Filtration options</li><li>Fresh-air guidance</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>A calmer path to a <em>comfortable</em> home.</h2>
+        <p>No pressure and no guesswork — a considered process from the first conversation to the final walkthrough.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal"><div class="n">No. 1</div><h3>Start the conversation</h3><p>Call <a href="tel:+14072342048" style="color:#f4eee1;font-weight:800">(407) 234-2048</a> and describe how your home feels — room by room, if you like.</p></article>
+        <article class="step reveal"><div class="n">No. 2</div><h3>Look at the whole picture</h3><p>Equipment, airflow, and layout are considered together, so the fix addresses the cause — not just the symptom.</p></article>
+        <article class="step reveal"><div class="n">No. 3</div><h3>Choose with clarity</h3><p>Options are explained in plain language, with the trade-offs spelled out, before any work begins.</p></article>
+        <article class="step reveal"><div class="n">No. 4</div><h3>Feel the difference</h3><p>Work is completed carefully, settings are dialed in with you, and you know what was done and why.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why">
+    <div class="wrap split">
+      <div class="design-visual reveal" aria-hidden="true">
+        <h3>Comfort you can <em>feel</em> in every room</h3>
+        <svg class="airflow" viewBox="0 0 340 120" fill="none" stroke="#43564a" stroke-width="2" stroke-linecap="round">
+          <path d="M8 30 C90 5 170 55 250 30 C290 18 318 26 332 20" opacity=".9"/>
+          <path d="M8 62 C90 38 170 88 250 62 C290 50 318 58 332 52" opacity=".6"/>
+          <path d="M8 94 C90 70 170 118 250 94 C290 82 318 90 332 84" opacity=".35"/>
+          <circle cx="250" cy="30" r="4" fill="#a67c3d" stroke="none"/>
+          <circle cx="170" cy="70" r="4" fill="#a67c3d" stroke="none"/>
+        </svg>
+        <div class="comfort-rows">
+          <div class="comfort-row"><span>Even temperatures</span><span>room to room</span></div>
+          <div class="comfort-row"><span>Quiet airflow</span><span>barely noticed</span></div>
+          <div class="comfort-row"><span>Humidity in check</span><span>dry &amp; fresh</span></div>
+          <div class="comfort-row"><span>Thoughtful sizing</span><span>fit to the home</span></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Why Alpha Comfort Design</span>
+        <h2 class="serif" style="font-size:clamp(2.1rem,4vw,3.2rem);margin:1rem 0 .7rem">The name says it: comfort, <em style="color:var(--sage-deep)">by design.</em></h2>
+        <p style="color:var(--muted);font-size:1.09rem">Plenty of companies can swap a box. Alpha Comfort Design, Inc. starts with the experience inside your Altamonte Springs or Lake Mary home — then designs the system to deliver it.</p>
+        <div class="why-list">
+          <div class="why-item"><span class="mark">a</span><div><h3>Design before equipment</h3><p>Sizing, airflow, and layout come first, so the system fits the home instead of fighting it.</p></div></div>
+          <div class="why-item"><span class="mark">b</span><div><h3>Whole-home thinking</h3><p>A cold living room and a warm bedroom is one problem, not two — and it gets treated that way.</p></div></div>
+          <div class="why-item"><span class="mark">c</span><div><h3>Plain-language guidance</h3><p>Options and trade-offs explained clearly, so decisions feel calm rather than rushed.</p></div></div>
+          <div class="why-item"><span class="mark">d</span><div><h3>Respect for your space</h3><p>Careful work in finished homes, with settings and next steps reviewed before the visit ends.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust" id="trust">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow center">Trust, plainly stated</span>
+        <h2>What this preview <em>can</em> tell you.</h2>
+        <p>Honest essentials only — the company, the focus, and how to reach them. Anything more, ask directly.</p>
+      </div>
+      <div class="trust-grid">
+        <article class="trust-card reveal">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+          <h3>Altamonte Springs based</h3><p>Alpha Comfort Design, Inc. is an HVAC company in Altamonte Springs, Florida, with a comfort-design focus for nearby Lake Mary homes too.</p>
+        </article>
+        <article class="trust-card reveal">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c5-1 13-6 15-15-9 2-14 10-15 15z"/><path d="M4 20C7 14 11 10 16 7"/></svg></div>
+          <h3>Comfort by design</h3><p>The name reflects the approach: heating and cooling planned around how your home actually feels, room by room.</p>
+        </article>
+        <article class="trust-card reveal">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div>
+          <h3>Easy to reach</h3><p>One number for questions, quotes, and service: <a href="tel:+14072342048" style="font-weight:800">(407) 234-2048</a>. Call and talk through your home.</p>
+        </article>
+      </div>
+      <p class="trust-note reveal"><strong>Please note:</strong> this page is a design preview. For current availability, coverage, and service details, please call <a href="tel:+14072342048" style="font-weight:800">(407) 234-2048</a> and confirm directly with Alpha Comfort Design, Inc.</p>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA -->
+  <section id="area">
+    <div class="wrap area-grid">
+      <div class="reveal">
+        <span class="eyebrow">Service area</span>
+        <h2 class="serif" style="font-size:clamp(2.1rem,4vw,3.2rem);margin:1rem 0 .85rem">At home in Altamonte Springs &amp; <em style="color:var(--sage-deep)">Lake Mary.</em></h2>
+        <p style="color:var(--muted);font-size:1.09rem">Coverage can vary by job type and schedule, so the fastest way to confirm service at your address is a quick call.</p>
+        <p style="margin-top:1.5rem"><a class="btn btn-ink" href="tel:+14072342048">☎ Confirm coverage — (407) 234-2048</a></p>
+      </div>
+      <div class="area-card reveal">
+        <h3>Where we work</h3>
+        <p style="margin-bottom:1.25rem">Home base, neighboring Lake Mary, and surrounding Seminole County communities — call to confirm your neighborhood.</p>
+        <div class="chips">
+          <span class="chip primary">Altamonte Springs</span>
+          <span class="chip accent">Lake Mary</span>
+          <span class="chip">Seminole County</span>
+          <span class="chip">Nearby communities</span>
+          <span class="chip">Call to confirm coverage</span>
+        </div>
+        <p style="margin-top:1.35rem;font-size:.96rem">Not sure if you&rsquo;re in range? Describe the job when you call — if Alpha Comfort Design can&rsquo;t help, you&rsquo;ll hear that honestly and early.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + QUOTE -->
+  <section class="faq-form" id="faq">
+    <div class="wrap ff-grid">
+      <div class="reveal">
+        <span class="eyebrow">Common questions</span>
+        <h2 class="serif" style="font-size:clamp(2.1rem,4vw,3.2rem);margin:1rem 0 1.7rem">Before you call, <em style="color:var(--sage-deep)">good to know.</em></h2>
+        <div class="faq">
+          <details>
+            <summary>What does “comfort design” actually mean?</summary>
+            <p>It means looking beyond the equipment: system sizing, ductwork and airflow, room layout, and humidity all shape how your home feels. Alpha Comfort Design considers them together instead of treating each in isolation.</p>
+          </details>
+          <details>
+            <summary>One room is always warmer than the rest. Can that be fixed?</summary>
+            <p>Often, yes. Uneven temperatures can come from airflow, duct condition, sizing, or sun exposure. Call <a href="tel:+14072342048">(407) 234-2048</a> and describe which rooms struggle and when — that pattern helps pinpoint the cause.</p>
+          </details>
+          <details>
+            <summary>My AC runs constantly but the house still feels humid. Why?</summary>
+            <p>In Central Florida, cooling and dehumidifying go hand in hand. A system that&rsquo;s oversized, short-cycling, or moving air poorly can cool the temperature while leaving moisture behind. A proper check can sort out which is happening.</p>
+          </details>
+          <details>
+            <summary>How do I get a quote?</summary>
+            <p>Call <a href="tel:+14072342048">(407) 234-2048</a> and describe your home and what you&rsquo;re experiencing, or outline it in the form on this page. (The form on this demo page is a preview only — calling is the way to reach the team.)</p>
+          </details>
+          <details>
+            <summary>Which areas do you serve?</summary>
+            <p>Alpha Comfort Design, Inc. is based in Altamonte Springs, Florida, serving Lake Mary and nearby Seminole County communities. Call to confirm coverage for your address and job type.</p>
+          </details>
+          <details>
+            <summary>Repair or replace — how do I decide?</summary>
+            <p>It depends on the system&rsquo;s age, condition, efficiency, and repair cost — plus how well it was sized for your home in the first place. Ask for both paths explained side by side before deciding.</p>
+          </details>
+        </div>
+      </div>
+      <div class="form-card reveal" id="quote">
+        <span class="eyebrow">Request a quote</span>
+        <h3>Tell us how your home <em>feels.</em></h3>
+        <p>Outline the job below — or skip the form and call <a href="tel:+14072342048" style="color:#f4eee1;font-weight:800">(407) 234-2048</a>.</p>
+        <form id="quote-form" novalidate>
+          <div class="form-row">
+            <label>Your name<input type="text" name="name" autocomplete="name" placeholder="Full name" required></label>
+            <label>Phone<input type="tel" name="phone" autocomplete="tel" placeholder="(407) 555-0100" required></label>
+          </div>
+          <label>Service needed
+            <select name="service" required>
+              <option value="">Choose a service…</option>
+              <option>AC repair / diagnosis</option>
+              <option>Comfort design / system sizing</option>
+              <option>Ductwork &amp; airflow</option>
+              <option>Maintenance / tune-up</option>
+              <option>System replacement</option>
+              <option>Humidity &amp; air quality</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>City / neighborhood<input type="text" name="city" autocomplete="address-level2" placeholder="Altamonte Springs or Lake Mary"></label>
+          <label>What&rsquo;s happening at home?<textarea name="details" rows="4" placeholder="e.g. Upstairs bedrooms stay warm while downstairs is freezing…"></textarea></label>
+          <button class="btn btn-brass" type="submit" style="width:100%">Request my quote →</button>
+          <p class="form-note">Demo form — this preview form doesn&rsquo;t submit or send anything. To reach Alpha Comfort Design, Inc., please call <a href="tel:+14072342048" style="color:#f4eee1;font-weight:800">(407) 234-2048</a>.</p>
+          <p class="form-msg" id="form-msg" role="status">Thanks for trying the demo form! Nothing was sent — please call (407) 234-2048 to reach Alpha Comfort Design.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <div class="final">
+    <div class="wrap">
+      <div class="final-inner reveal">
+        <div>
+          <span class="eyebrow">Ready when you are</span>
+          <h2>Your home could feel <em>this</em> good, every room.</h2>
+          <p>Talk to Alpha Comfort Design, Inc. in Altamonte Springs about repair, care, or a system designed around the way you live.</p>
+        </div>
+        <div class="final-actions">
+          <a class="btn btn-brass" href="tel:+14072342048">☎ Call (407) 234-2048</a>
+          <a class="btn btn-ghostlight" href="/order/">Like this demo? Order a website like this →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="margin-bottom:1.05rem">
+          <span class="logo-mark" aria-hidden="true">α</span>
+          <span class="logo-text"><strong style="color:#f4eee1">Alpha Comfort Design</strong><small style="color:#8fa093">Inc. · Altamonte Springs, FL</small></span>
+        </a>
+        <p>HVAC designed around how your home feels — for Altamonte Springs and Lake Mary, Florida.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Explore</h3>
+        <ul class="foot-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#why">Why us</a></li>
+          <li><a href="#area">Service area</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <ul class="foot-links">
+          <li><a href="tel:+14072342048" style="font-weight:800;color:#f4eee1">(407) 234-2048</a></li>
+          <li>Altamonte Springs, Florida</li>
+          <li>Heating · Cooling · Comfort design</li>
+          <li><a href="/order/">Order a website like this</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="demo-note">Demo concept — not the official website. Prepared by Muhammad as a design preview.</p>
+  </div>
+</footer>
+
+<nav class="callbar" aria-label="Quick actions">
+  <a class="call" href="tel:+14072342048">☎ Call now</a>
+  <a class="quote" href="#quote">Get a quote</a>
+</nav>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  }
+  // FAQ: keep one open at a time
+  var faqs = document.querySelectorAll('.faq details');
+  faqs.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open) faqs.forEach(function(o){ if (o !== d) o.open = false; });
+    });
+  });
+  // Demo form: front-end only, never submits
+  var form = document.getElementById('quote-form');
+  var msg = document.getElementById('form-msg');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    msg.classList.add('show');
+    msg.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
+  });
+})();
+</script>
+</body>
+</html>

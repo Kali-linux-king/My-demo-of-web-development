@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Fine-Air Cooling and Heating Services — air conditioning and heating service in Fort Myers, Florida. Demo concept homepage.">
+<meta name="theme-color" content="#062a3a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<title>Fine-Air Cooling and Heating Services | Fort Myers, FL — Demo Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--ink:#0a2533;--ink2:#12384a;--deep:#062a3a;--deep2:#041c28;
+--teal:#0e7c86;--cyan:#35c4d6;--ice:#e8f6f8;--mist:#f2f9fa;
+--amber:#f5a623;--amber2:#ffbe4a;--line:#d7e8ec;--muted:#4d6a76;
+--white:#fff;--radius:20px;--shadow:0 24px 60px rgba(6,42,58,.16);
+--shadow-sm:0 10px 30px rgba(6,42,58,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--mist);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Sora',system-ui,sans-serif;line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--amber);border-radius:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-weight:700;font-size:1rem;padding:1rem 1.7rem;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-amber{background:linear-gradient(135deg,var(--amber2),var(--amber));color:#2a1a00;box-shadow:0 14px 32px rgba(245,166,35,.35)}
+.btn-amber:hover{box-shadow:0 20px 40px rgba(245,166,35,.45)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35);backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 14px 32px rgba(14,124,134,.30)}
+.btn-teal:hover{background:#0a6670}
+.btn-outline{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-outline:hover{border-color:var(--teal);color:var(--teal)}
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(215,232,236,.9)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.8rem}
+.logo-mark{width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:linear-gradient(140deg,var(--teal),var(--deep));display:grid;place-items:center;box-shadow:var(--shadow-sm)}
+.logo-text{line-height:1.15}
+.logo-text strong{font-family:'Sora',sans-serif;font-size:1.22rem;font-weight:800;letter-spacing:-.02em;display:block}
+.logo-text strong em{font-style:normal;color:var(--teal)}
+.logo-text span{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.nav-links{display:flex;gap:2rem;font-weight:600;font-size:.95rem}
+.nav-links a{position:relative;padding:.3rem 0;color:var(--ink2)}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--amber);transition:width .3s ease}
+.nav-links a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:1rem}
+.nav-phone{font-family:'Sora',sans-serif;font-weight:700;font-size:1.02rem;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.nav-phone:hover{color:var(--teal)}
+.nav .btn{padding:.72rem 1.35rem;font-size:.93rem}
+/* ---------- hero ---------- */
+.hero{position:relative;background:radial-gradient(900px 520px at 88% -10%,rgba(53,196,214,.35),transparent 60%),radial-gradient(700px 480px at -10% 110%,rgba(14,124,134,.45),transparent 60%),linear-gradient(155deg,var(--deep) 0%,#08384d 55%,#0a4a5c 100%);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(80% 70% at 50% 30%,#000,transparent)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center;padding:5.2rem 0 5.6rem}
+.hero-badge{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.45rem 1rem .45rem .55rem;font-size:.85rem;font-weight:600}
+.hero-badge .bbb{background:var(--amber);color:#2a1a00;font-family:'Sora',sans-serif;font-weight:800;border-radius:999px;padding:.18rem .7rem;font-size:.82rem}
+.hero h1{color:#fff;font-size:clamp(2.5rem,5.2vw,4.1rem);font-weight:800;margin:1.4rem 0 1.2rem}
+.hero h1 .grad{background:linear-gradient(90deg,var(--cyan),#9be8f2 55%,var(--amber2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.16rem;color:#cfe7ec;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin:2.1rem 0 2.3rem}
+.hero-points{display:flex;flex-wrap:wrap;gap:.7rem 1.8rem;font-size:.94rem;font-weight:600;color:#e6f3f6}
+.hero-points li{list-style:none;display:flex;align-items:center;gap:.55rem}
+.hero-points svg{flex:0 0 auto}
+/* hero visual */
+.hero-visual{position:relative;min-height:480px}
+.glass-card{position:absolute;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:26px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.thermo{inset:0 auto auto 6%;width:min(400px,88%);padding:2rem}
+.thermo-top{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#a9d6de}
+.thermo-top .dot{display:inline-flex;align-items:center;gap:.45rem;color:#7de8c3}
+.thermo-top .dot::before{content:"";width:9px;height:9px;border-radius:50%;background:#2ee6a8;box-shadow:0 0 0 5px rgba(46,230,168,.22)}
+.dial{margin:1.2rem auto .4rem;width:230px;height:230px;position:relative}
+.dial .temp{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.dial .temp strong{font-family:'Sora',sans-serif;font-size:3.6rem;font-weight:800;line-height:1}
+.dial .temp span{font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#a9d6de;font-weight:700}
+.thermo-rows{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem}
+.thermo-rows div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:.8rem 1rem}
+.thermo-rows small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#a9d6de;font-weight:700}
+.thermo-rows b{font-family:'Sora',sans-serif;font-size:1.05rem}
+.float-card{right:0;bottom:6%;width:min(300px,80%);padding:1.4rem 1.5rem}
+.float-card .fc-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem}
+.float-card .fc-ico{width:44px;height:44px;border-radius:12px;background:linear-gradient(140deg,var(--amber2),var(--amber));display:grid;place-items:center;flex:0 0 44px}
+.float-card h3{color:#fff;font-size:1.05rem}
+.float-card p{font-size:.92rem;color:#cfe7ec}
+.airflow{position:absolute;right:-2%;top:-4%;width:340px;opacity:.9;pointer-events:none}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.float-card{animation:drift 6s ease-in-out infinite}
+@keyframes dash{to{stroke-dashoffset:-240}}
+.airflow path{stroke-dasharray:6 10;animation:dash 9s linear infinite}
+/* ---------- trust strip ---------- */
+.strip{background:#fff;border-bottom:1px solid var(--line)}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.strip-item{display:flex;gap:.9rem;align-items:flex-start;padding:.4rem .6rem}
+.strip-item+.strip-item{border-left:1px solid var(--line)}
+.strip-item .ico{width:46px;height:46px;flex:0 0 46px;border-radius:13px;background:var(--ice);display:grid;place-items:center}
+.strip-item b{font-family:'Sora',sans-serif;font-size:.98rem;display:block;line-height:1.3}
+.strip-item span{font-size:.86rem;color:var(--muted)}
+/* ---------- sections ---------- */
+section{padding:5.5rem 0}
+.sec-head{max-width:44rem;margin-bottom:3rem}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.center .eyebrow{justify-content:center}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:800;margin:.9rem 0 .9rem}
+.sec-head p{color:var(--muted);font-size:1.06rem}
+/* services */
+.services{background:var(--mist)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem;position:relative;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.svc::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--teal),var(--cyan));transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.svc:hover::before{transform:scaleX(1)}
+.svc .ico{width:58px;height:58px;border-radius:16px;background:linear-gradient(140deg,var(--ice),#d3edf1);display:grid;place-items:center;margin-bottom:1.3rem;transition:transform .3s ease}
+.svc:hover .ico{transform:scale(1.07) rotate(-3deg)}
+.svc h3{font-size:1.22rem;margin-bottom:.6rem}
+.svc p{color:var(--muted);font-size:.97rem;margin-bottom:1.2rem}
+.svc a.more{font-weight:700;color:var(--teal);display:inline-flex;gap:.45rem;align-items:center;font-size:.95rem}
+.svc a.more svg{transition:transform .25s ease}
+.svc a.more:hover svg{transform:translateX(4px)}
+.svc .tag{position:absolute;top:1.4rem;right:1.4rem;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#8a5a00;background:#fff3da;border:1px solid #ffe1a3;padding:.28rem .65rem;border-radius:999px}
+/* how it works */
+.how{background:linear-gradient(160deg,var(--deep2),var(--deep) 60%,#0a4256);color:#fff;position:relative;overflow:hidden}
+.how::before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(53,196,214,.28),transparent 65%);top:-280px;right:-180px}
+.how .sec-head h2{color:#fff}.how .sec-head p{color:#b9d6dd}.how .eyebrow{color:var(--cyan)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;position:relative}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:2rem 1.7rem;transition:transform .3s ease,background .3s ease}
+.step:hover{transform:translateY(-6px);background:rgba(255,255,255,.10)}
+.step .num{font-family:'Sora',sans-serif;font-size:2.6rem;font-weight:800;line-height:1;background:linear-gradient(120deg,var(--cyan),var(--amber2));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:1.1rem}
+.step h3{color:#fff;font-size:1.13rem;margin-bottom:.55rem}
+.step p{color:#b9d6dd;font-size:.95rem}
+/* why us */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.why-visual{position:relative}
+.why-panel{background:linear-gradient(150deg,#0b4a5c,var(--deep));border-radius:28px;padding:2.6rem;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.why-panel::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;border:60px solid rgba(53,196,214,.14);right:-170px;bottom:-190px}
+.why-panel .bbb-seal{display:flex;align-items:center;gap:1.2rem;margin-bottom:1.8rem;position:relative;z-index:1}
+.seal{width:96px;height:96px;flex:0 0 96px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd98a,var(--amber) 65%,#d98a06);display:grid;place-content:center;text-align:center;color:#2a1a00;box-shadow:0 18px 40px rgba(245,166,35,.4),inset 0 0 0 5px rgba(255,255,255,.45)}
+.seal b{font-family:'Sora',sans-serif;font-size:1.7rem;line-height:1;display:block}
+.seal span{font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.why-panel h3{color:#fff;font-size:1.5rem;margin-bottom:.4rem}
+.why-panel .sub{color:#b9d6dd;font-size:.96rem}
+.why-list{list-style:none;display:grid;gap:1rem;position:relative;z-index:1}
+.why-list li{display:flex;gap:.85rem;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:1rem 1.15rem}
+.why-list b{display:block;font-family:'Sora',sans-serif;font-size:.99rem}
+.why-list span{color:#b9d6dd;font-size:.92rem}
+.why-copy h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800;margin:.9rem 0 1rem}
+.why-copy>p{color:var(--muted);font-size:1.05rem;margin-bottom:1.6rem}
+.checks{list-style:none;display:grid;gap:1.05rem;margin-bottom:2.2rem}
+.checks li{display:flex;gap:.9rem;align-items:flex-start}
+.checks .ck{width:28px;height:28px;flex:0 0 28px;border-radius:50%;background:var(--ice);display:grid;place-items:center;margin-top:.1rem}
+.checks b{font-family:'Sora',sans-serif}
+.checks span{color:var(--muted)}
+/* trust */
+.trust{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.trust-card{border:1px solid var(--line);border-radius:var(--radius);padding:2rem;background:var(--mist);transition:transform .3s ease,box-shadow .3s ease}
+.trust-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-sm)}
+.trust-card .ico{width:54px;height:54px;border-radius:15px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;margin-bottom:1.2rem}
+.trust-card h3{font-size:1.14rem;margin-bottom:.55rem}
+.trust-card p{color:var(--muted);font-size:.96rem}
+.trust-note{margin-top:1.8rem;text-align:center;color:var(--muted);font-size:.93rem}
+/* area */
+.area{background:var(--mist)}
+.chips{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;max-width:56rem;margin:0 auto}
+.chip{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.68rem 1.25rem;font-weight:600;font-size:.95rem;transition:all .25s ease}
+.chip:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.chip.main{background:var(--deep);color:#fff;border-color:var(--deep)}
+.chip.main:hover{color:#fff}
+/* faq + form */
+.faq-form{background:#fff;border-top:1px solid var(--line)}
+.ff-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:start}
+.faq-item{border:1px solid var(--line);border-radius:16px;margin-bottom:.9rem;overflow:hidden;background:var(--mist);transition:border-color .25s ease}
+.faq-item.open{border-color:var(--teal);background:#fff}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;background:none;border:none;cursor:pointer;padding:1.25rem 1.4rem;font-family:'Sora',sans-serif;font-weight:700;font-size:1.02rem;color:var(--ink)}
+.faq-q .chev{width:32px;height:32px;flex:0 0 32px;border-radius:50%;background:var(--ice);display:grid;place-items:center;transition:transform .3s ease,background .3s ease}
+.faq-item.open .chev{transform:rotate(180deg);background:var(--teal)}
+.faq-item.open .chev svg path{stroke:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-a p{padding:0 1.4rem 1.35rem;color:var(--muted);font-size:.97rem}
+.form-card{background:linear-gradient(160deg,var(--deep),#0a4256);border-radius:26px;padding:2.5rem;color:#fff;box-shadow:var(--shadow);position:sticky;top:110px}
+.form-card h3{color:#fff;font-size:1.55rem;margin-bottom:.5rem}
+.form-card>p{color:#b9d6dd;font-size:.97rem;margin-bottom:1.7rem}
+.field{margin-bottom:1.05rem}
+.field label{display:block;font-size:.83rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#a9d6de;margin-bottom:.45rem}
+.field input,.field select,.field textarea{width:100%;padding:.92rem 1.05rem;border-radius:13px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-family:inherit;font-size:1rem;transition:border-color .25s ease,background .25s ease}
+.field select option{color:var(--ink)}
+.field textarea{resize:vertical;min-height:96px}
+.field input::placeholder,.field textarea::placeholder{color:#8fb6c0}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--cyan);background:rgba(255,255,255,.13)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-card .btn{width:100%;margin-top:.4rem}
+.form-note{font-size:.85rem;color:#a9d6de;text-align:center;margin-top:1rem}
+.form-success{display:none;background:rgba(46,230,168,.14);border:1px solid rgba(46,230,168,.45);color:#b9f4dd;border-radius:13px;padding:1rem 1.15rem;font-size:.95rem;margin-top:1rem}
+.form-success.show{display:block}
+/* final cta */
+.cta{padding:0 0 5.5rem;background:#fff}
+.cta-box{position:relative;overflow:hidden;border-radius:32px;background:radial-gradient(700px 380px at 85% 0%,rgba(53,196,214,.4),transparent 60%),linear-gradient(140deg,var(--deep),#0b4a5c);color:#fff;text-align:center;padding:4.2rem 2rem;box-shadow:var(--shadow)}
+.cta-box h2{color:#fff;font-size:clamp(2rem,4vw,3rem);font-weight:800;max-width:40rem;margin:0 auto 1rem}
+.cta-box p{color:#cfe7ec;max-width:34rem;margin:0 auto 2.2rem;font-size:1.07rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}
+.cta-box small{display:block;margin-top:1.6rem;color:#a9d6de;font-size:.88rem}
+/* footer */
+footer{background:var(--deep2);color:#a9c6ce;padding:4rem 0 7.5rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2.5rem;margin-bottom:3rem}
+.foot-grid h4{color:#fff;font-size:1rem;margin-bottom:1.1rem}
+.foot-grid ul{list-style:none;display:grid;gap:.6rem;font-size:.95rem}
+.foot-grid a:hover{color:var(--cyan)}
+.foot-brand p{font-size:.95rem;margin-top:1rem;max-width:19rem}
+footer .logo-text strong{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.6rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.88rem}
+.demo-note{background:rgba(245,166,35,.12);border:1px solid rgba(245,166,35,.4);color:#ffd98a;border-radius:12px;padding:.85rem 1.15rem;font-size:.9rem;margin-bottom:2rem}
+/* mobile call bar */
+.callbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;gap:.7rem}
+.callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:.55rem;font-family:'Sora',sans-serif;font-weight:700;padding:1rem;border-radius:16px;box-shadow:0 18px 40px rgba(4,28,40,.35)}
+.callbar .cb-call{background:linear-gradient(135deg,var(--amber2),var(--amber));color:#2a1a00}
+.callbar .cb-quote{background:var(--deep);color:#fff;border:1px solid rgba(255,255,255,.25)}
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+/* responsive */
+@media(max-width:1020px){
+.nav-links{display:none}
+.hero-grid{grid-template-columns:1fr;gap:3rem;padding:3.8rem 0 4.2rem}
+.hero-visual{min-height:460px;max-width:560px}
+.svc-grid{grid-template-columns:repeat(2,1fr)}
+.steps{grid-template-columns:repeat(2,1fr)}
+.why-grid,.ff-grid{grid-template-columns:1fr;gap:3rem}
+.form-card{position:static}
+.trust-grid{grid-template-columns:1fr}
+.strip-grid{grid-template-columns:repeat(2,1fr)}
+.strip-item+.strip-item{border-left:none}
+.foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+section{padding:3.8rem 0}
+.nav-phone{display:none}
+.nav .btn{display:none}
+.logo-text span{display:none}
+.hero h1{font-size:2.35rem}
+.hero-actions .btn{flex:1}
+.hero-visual{min-height:520px}
+.thermo{left:0;width:100%}
+.float-card{bottom:0;width:92%}
+.airflow{display:none}
+.svc-grid,.steps,.strip-grid,.form-row{grid-template-columns:1fr}
+.foot-grid{grid-template-columns:1fr}
+.callbar{display:flex}
+footer{padding-bottom:8.5rem}
+.cta{padding-bottom:3.8rem}
+.why-panel,.form-card{padding:1.9rem 1.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Fine-Air Cooling and Heating Services — home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 8h9.5a2.5 2.5 0 1 0-2.4-3.2M2 12.5h13.5a2.5 2.5 0 1 1-2.4 3.2M4 17h6" stroke="#7de3f0" stroke-width="2.1" stroke-linecap="round"/></svg>
+      </span>
+      <span class="logo-text"><strong>Fine<em>-Air</em></strong><span>Cooling &amp; Heating Services</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#how">How It Works</a>
+      <a href="#why">Why Fine-Air</a>
+      <a href="#areas">Service Area</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+12398787132">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        (239) 878-7132
+      </a>
+      <a class="btn btn-amber" href="#quote">Get a Quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge"><span class="bbb">BBB A+</span> Accredited business serving Fort Myers, FL</span>
+      <h1>Cool air, done right — <span class="grad">by a name Fort Myers can check.</span></h1>
+      <p class="lead">Fine-Air Cooling and Heating Services keeps Southwest Florida homes comfortable through long, humid summers and the occasional cold snap — with clear communication, careful workmanship, and credentials you can verify before you ever pick up the phone.</p>
+      <div class="hero-actions">
+        <a class="btn btn-amber" href="tel:+12398787132">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          Call (239) 878-7132
+        </a>
+        <a class="btn btn-ghost" href="#quote">Request a Quote</a>
+      </div>
+      <ul class="hero-points">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2ee6a8" opacity=".25"/><path d="m8 12.5 2.6 2.6L16 9.5" stroke="#2ee6a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> BBB A+ accredited</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2ee6a8" opacity=".25"/><path d="m8 12.5 2.6 2.6L16 9.5" stroke="#2ee6a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Cooling &amp; heating, one call</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#2ee6a8" opacity=".25"/><path d="m8 12.5 2.6 2.6L16 9.5" stroke="#2ee6a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Based in Fort Myers, FL</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <svg class="airflow" viewBox="0 0 340 200" fill="none">
+        <path d="M10 40 C110 10, 220 70, 330 35" stroke="#35c4d6" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M10 95 C110 65, 220 125, 330 90" stroke="#7de3f0" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M10 150 C110 120, 220 180, 330 145" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <div class="glass-card thermo">
+        <div class="thermo-top"><span>Home Comfort</span><span class="dot">Cooling</span></div>
+        <div class="dial">
+          <svg viewBox="0 0 230 230" width="230" height="230">
+            <circle cx="115" cy="115" r="98" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="14"/>
+            <circle cx="115" cy="115" r="98" fill="none" stroke="url(#dialGrad)" stroke-width="14" stroke-linecap="round" stroke-dasharray="430 616" transform="rotate(125 115 115)"/>
+            <defs><linearGradient id="dialGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35c4d6"/><stop offset="1" stop-color="#f5a623"/></linearGradient></defs>
+          </svg>
+          <div class="temp"><strong>72°</strong><span>Set Point · °F</span></div>
+        </div>
+        <div class="thermo-rows">
+          <div><small>Mode</small><b>Cool · Auto Fan</b></div>
+          <div><small>Humidity</small><b>Balanced</b></div>
+          <div><small>Airflow</small><b>Even, room to room</b></div>
+          <div><small>System</small><b>Running smooth</b></div>
+        </div>
+      </div>
+      <div class="glass-card float-card">
+        <div class="fc-head">
+          <span class="fc-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z" stroke="#2a1a00" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" stroke="#2a1a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>BBB A+ Accredited</h3>
+        </div>
+        <p>An A+ rating with the Better Business Bureau — a credential you can look up and verify for yourself.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="strip">
+  <div class="wrap strip-grid">
+    <div class="strip-item reveal">
+      <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z" stroke="#0e7c86" stroke-width="1.9" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" stroke="#0e7c86" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <div><b>BBB A+ Accredited</b><span>Verified credential, open to check</span></div>
+    </div>
+    <div class="strip-item reveal d1">
+      <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="#0e7c86" stroke-width="1.9"/><circle cx="12" cy="10" r="2.6" stroke="#0e7c86" stroke-width="1.9"/></svg></span>
+      <div><b>Fort Myers, Florida</b><span>Local service across the area</span></div>
+    </div>
+    <div class="strip-item reveal d2">
+      <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 14c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 6-2M12 3v4M8.5 5.5 12 9l3.5-3.5" stroke="#0e7c86" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 20h14" stroke="#0e7c86" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+      <div><b>Cooling &amp; Heating</b><span>Both sides of home comfort</span></div>
+    </div>
+    <div class="strip-item reveal d3">
+      <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="#0e7c86" stroke-width="1.9" stroke-linejoin="round"/></svg></span>
+      <div><b>One Call Away</b><span><a href="tel:+12398787132">(239) 878-7132</a></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">What We Do</span>
+      <h2>Cooling and heating services for Fort Myers homes</h2>
+      <p>From a system that quit on the hottest afternoon of the year to a planned upgrade you want done carefully, Fine-Air covers the full life of your home comfort system.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <span class="tag">Most Requested</span>
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18v3h3l5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7Z" stroke="#0e7c86" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+        <h3>AC Repair &amp; Diagnostics</h3>
+        <p>Warm air, weak airflow, strange noises, or a system that won't start — careful troubleshooting that finds the real cause before recommending a fix.</p>
+        <a class="more" href="#quote">Request repair <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc reveal d1">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="10" rx="2" stroke="#0e7c86" stroke-width="1.8"/><path d="M7 19c0-1.7 1.3-1.7 1.3-3.4M12 19c0-1.7 1.3-1.7 1.3-3.4M17 19c0-1.7 1.3-1.7 1.3-3.4" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <h3>AC Installation &amp; Replacement</h3>
+        <p>Right-sized systems matched to your home — not oversold, not undersized — installed cleanly and walked through with you before the job is called done.</p>
+        <a class="more" href="#quote">Plan an install <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc reveal d2">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M5 6.5 19 17.5M19 6.5 5 17.5M12 3l-2.5 2.5M12 3l2.5 2.5M12 21l-2.5-2.5M12 21l2.5-2.5" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h3>Heating Service</h3>
+        <p>Heat pumps and heating systems checked, repaired, and tuned so the first chilly night of the season is a non-event in your home.</p>
+        <a class="more" href="#quote">Book heating service <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc reveal">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2" stroke="#0e7c86" stroke-width="1.8"/><path d="m8.5 12.5 2.4 2.4L15.5 10" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 7h8" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <h3>Maintenance &amp; Tune-Ups</h3>
+        <p>Scheduled check-ups that catch small issues early, keep efficiency up, and help your system survive Florida summers without drama.</p>
+        <a class="more" href="#quote">Schedule a tune-up <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc reveal d1">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 8h9.5a2.5 2.5 0 1 0-2.4-3.2M2 12.5h13.5a2.5 2.5 0 1 1-2.4 3.2M4 17h6" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <h3>Airflow &amp; Duct Concerns</h3>
+        <p>Rooms that never cool evenly, dusty vents, or weak airflow — an honest look at whether the problem is the equipment, the ducts, or both.</p>
+        <a class="more" href="#quote">Check my airflow <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="svc reveal d2">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#0e7c86" stroke-width="1.8"/><path d="M12 7.5V12l3 2" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h3>Second Opinions</h3>
+        <p>Quoted a major repair or replacement somewhere else? Get a careful second look before you commit to the bigger bill.</p>
+        <a class="more" href="#quote">Ask for a second look <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">How It Works</span>
+      <h2>From first call to cool air, in four clear steps</h2>
+      <p>No phone trees, no vague promises. Here is exactly what working with Fine-Air looks like.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">01</div><h3>Call or request a quote</h3><p>Reach us at <a href="tel:+12398787132" style="text-decoration:underline">(239) 878-7132</a> or send the short form below. Tell us what the system is doing — or not doing.</p></div>
+      <div class="step reveal d1"><div class="num">02</div><h3>We diagnose first</h3><p>Your system gets a proper check before anyone talks about replacing parts. You hear what we found, in plain language.</p></div>
+      <div class="step reveal d2"><div class="num">03</div><h3>You approve the plan</h3><p>Options and pricing are explained up front. Nothing moves forward until you understand it and say go.</p></div>
+      <div class="step reveal d3"><div class="num">04</div><h3>Comfort, confirmed</h3><p>The work is finished cleanly, the system is tested with you, and you know who to call if anything feels off.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="wrap why-grid">
+    <div class="why-visual reveal">
+      <div class="why-panel">
+        <div class="bbb-seal">
+          <span class="seal"><span><b>A+</b><span>BBB Rating</span></span></span>
+          <div>
+            <h3>Credentials you can verify</h3>
+            <p class="sub">Fine-Air Cooling and Heating Services holds an A+ rating with the Better Business Bureau.</p>
+          </div>
+        </div>
+        <ul class="why-list">
+          <li>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:0 0 24px;margin-top:2px"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z" stroke="#7de3f0" stroke-width="1.9" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" stroke="#7de3f0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><b>BBB A+ accredited business</b><span>An A+ is the Bureau's highest grade — earned, reviewed, and open for anyone to check.</span></div>
+          </li>
+          <li>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:0 0 24px;margin-top:2px"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="#7de3f0" stroke-width="1.9"/><circle cx="12" cy="10" r="2.6" stroke="#7de3f0" stroke-width="1.9"/></svg>
+            <div><b>Rooted in Fort Myers</b><span>A local company serving its own community across Southwest Florida — not a distant call center.</span></div>
+          </li>
+          <li>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex:0 0 24px;margin-top:2px"><path d="M4 6h16M4 12h16M4 18h10" stroke="#7de3f0" stroke-width="1.9" stroke-linecap="round"/></svg>
+            <div><b>Cooling and heating under one roof</b><span>One number for the whole system, all year: <a href="tel:+12398787132" style="text-decoration:underline">(239) 878-7132</a>.</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="why-copy reveal d1">
+      <span class="eyebrow">Why Fine-Air</span>
+      <h2>A strong reputation deserves a website that shows it</h2>
+      <p>Plenty of HVAC companies claim to be trustworthy. Fine-Air can point to a credential that proves it — an A+ rating with the Better Business Bureau. That standard shapes how every job should feel:</p>
+      <ul class="checks">
+        <li><span class="ck"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0e7c86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Diagnose before selling.</b> <span>Find the actual fault first; recommend only what the system truly needs.</span></div></li>
+        <li><span class="ck"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0e7c86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Plain-language explanations.</b> <span>What failed, what it takes to fix, and what it costs — before work begins.</span></div></li>
+        <li><span class="ck"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0e7c86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Respect for your home.</b> <span>Clean work areas, careful handling, and a walkthrough when the job is done.</span></div></li>
+        <li><span class="ck"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0e7c86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Accountability after the visit.</b> <span>A local name and a real phone number, not a ticket queue in another state.</span></div></li>
+      </ul>
+      <a class="btn btn-teal" href="tel:+12398787132">Talk to Fine-Air — (239) 878-7132</a>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Trust, Verified</span>
+      <h2>What you can check before you call</h2>
+      <p>We would rather show you a credential you can look up than a slogan you have to take on faith.</p>
+    </div>
+    <div class="trust-grid">
+      <article class="trust-card reveal">
+        <span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="10" r="6.5" stroke="#0e7c86" stroke-width="1.8"/><path d="m8.8 15.5-1.6 5 4.8-2.6 4.8 2.6-1.6-5" stroke="#0e7c86" stroke-width="1.8" stroke-linejoin="round"/><path d="m9.5 10 1.8 1.8 3.2-3.3" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h3>BBB A+ Rating</h3>
+        <p>Fine-Air Cooling and Heating Services is a BBB-accredited business with an A+ rating — the highest grade the Better Business Bureau awards.</p>
+      </article>
+      <article class="trust-card reveal d1">
+        <span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="#0e7c86" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" stroke="#0e7c86" stroke-width="1.8"/></svg></span>
+        <h3>Local to Fort Myers</h3>
+        <p>Based in Fort Myers, Florida, and serving homeowners across the surrounding Southwest Florida communities.</p>
+      </article>
+      <article class="trust-card reveal d2">
+        <span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="#0e7c86" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+        <h3>Direct Phone Line</h3>
+        <p>One published number for cooling and heating help: <a href="tel:+12398787132" style="font-weight:700;color:var(--teal)">(239) 878-7132</a>. No portals, no runaround.</p>
+      </article>
+    </div>
+    <p class="trust-note reveal">BBB accreditation and A+ rating as listed with the Better Business Bureau. This page is a design preview — see the note in the footer.</p>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section class="area" id="areas">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Service Area</span>
+      <h2>Serving Fort Myers and nearby communities</h2>
+      <p>Fine-Air is based in Fort Myers and helps homeowners across the surrounding area. Don't see your neighborhood? Call <a href="tel:+12398787132" style="font-weight:700;color:var(--teal)">(239) 878-7132</a> and ask.</p>
+    </div>
+    <div class="chips reveal">
+      <span class="chip main"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="2"/></svg>Fort Myers</span>
+      <span class="chip">North Fort Myers</span>
+      <span class="chip">Cape Coral</span>
+      <span class="chip">Estero</span>
+      <span class="chip">Bonita Springs</span>
+      <span class="chip">Lehigh Acres</span>
+      <span class="chip">Fort Myers Beach</span>
+      <span class="chip">San Carlos Park</span>
+      <span class="chip">Iona</span>
+      <span class="chip">Gateway</span>
+      <span class="chip">Alva</span>
+      <span class="chip">Pine Island</span>
+      <span class="chip">Surrounding areas</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ + QUOTE FORM -->
+<section class="faq-form" id="faq">
+  <div class="wrap ff-grid">
+    <div>
+      <div class="sec-head reveal" style="margin-bottom:2.2rem">
+        <span class="eyebrow">Common Questions</span>
+        <h2>Before you call, quick answers</h2>
+        <p>The things Fort Myers homeowners ask most. Anything else, just call <a href="tel:+12398787132" style="font-weight:700;color:var(--teal)">(239) 878-7132</a>.</p>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">My AC is running but the house won't cool down. What could it be?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#0e7c86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="faq-a"><p>Common causes range from a clogged filter or frozen coil to refrigerant or airflow problems. Because several different faults produce the same symptom, a proper diagnostic visit is the fastest way to avoid paying for the wrong repair.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Should I repair my system or replace it?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#0e7c86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="faq-a"><p>It depends on the system's age, condition, repair history, and the cost of the fix versus a new system. A careful inspection lets you compare real numbers side by side instead of guessing — and the decision stays yours.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">How often should an AC system be serviced in Florida?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#0e7c86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="faq-a"><p>With Florida's long cooling season, regular professional maintenance is one of the simplest ways to protect efficiency and catch small problems before they become mid-summer breakdowns. Ask about a tune-up schedule that fits your system.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Do you handle heating as well as cooling?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#0e7c86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="faq-a"><p>Yes — Fine-Air Cooling and Heating Services covers both sides of home comfort, including heat pumps and heating systems, so one call handles your system all year.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">What does the BBB A+ rating mean?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#0e7c86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="faq-a"><p>It is the highest grade the Better Business Bureau awards an accredited business, reflecting its record with the Bureau. You can look up Fine-Air Cooling and Heating Services with the BBB to verify it yourself.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Which areas do you serve?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#0e7c86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="faq-a"><p>Fine-Air is based in Fort Myers, Florida, and serves the surrounding communities. If you're nearby and unsure, call <a href="tel:+12398787132" style="font-weight:700;color:var(--teal)">(239) 878-7132</a> and ask — it takes a minute.</p></div>
+      </div>
+    </div>
+
+    <div class="form-card reveal d1" id="quote">
+      <h3>Request a quote</h3>
+      <p>Tell us what's going on with your system and we'll take it from there. Prefer to talk? Call <a href="tel:+12398787132" style="font-weight:700;color:#fff;text-decoration:underline">(239) 878-7132</a>.</p>
+      <form id="quoteForm" novalidate>
+        <div class="form-row">
+          <div class="field"><label for="f-name">Your Name</label><input id="f-name" name="name" type="text" placeholder="Full name" autocomplete="name"></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" placeholder="(239) 000-0000" autocomplete="tel"></div>
+        </div>
+        <div class="field"><label for="f-service">Service Needed</label>
+          <select id="f-service" name="service">
+            <option>AC repair / diagnostics</option>
+            <option>AC installation / replacement</option>
+            <option>Heating service</option>
+            <option>Maintenance / tune-up</option>
+            <option>Airflow / duct concern</option>
+            <option>Second opinion</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-msg">What's happening?</label><textarea id="f-msg" name="message" placeholder="e.g. AC runs constantly but the house stays warm in the afternoon…"></textarea></div>
+        <button class="btn btn-amber" type="submit">Request My Quote</button>
+        <div class="form-success" id="formSuccess" role="status">This is a demo form — nothing was submitted. To reach Fine-Air, please call <a href="tel:+12398787132" style="font-weight:700;text-decoration:underline">(239) 878-7132</a>.</div>
+        <p class="form-note">Demo form — it doesn't submit anywhere. For real service, call (239) 878-7132.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta">
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <h2>Comfortable home. Verified name. One phone call.</h2>
+      <p>When the Fort Myers heat wins, call the BBB A+ accredited team at Fine-Air Cooling and Heating Services — or explore what a website like this could do for your business.</p>
+      <div class="cta-actions">
+        <a class="btn btn-amber" href="tel:+12398787132">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          Call (239) 878-7132
+        </a>
+        <a class="btn btn-ghost" href="/order/">Get a Website Like This</a>
+      </div>
+      <small>Fine-Air Cooling and Heating Services · Fort Myers, Florida</small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="demo-note">Demo concept — not the official website. Prepared by Muhammad as a design preview.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" aria-label="Fine-Air Cooling and Heating Services — back to top">
+          <span class="logo-mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 8h9.5a2.5 2.5 0 1 0-2.4-3.2M2 12.5h13.5a2.5 2.5 0 1 1-2.4 3.2M4 17h6" stroke="#7de3f0" stroke-width="2.1" stroke-linecap="round"/></svg></span>
+          <span class="logo-text"><strong>Fine<em>-Air</em></strong><span>Cooling &amp; Heating Services</span></span>
+        </a>
+        <p>Cooling and heating service for Fort Myers, Florida — from a BBB A+ accredited business.</p>
+      </div>
+      <nav aria-label="Services">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">AC Repair &amp; Diagnostics</a></li>
+          <li><a href="#services">AC Installation</a></li>
+          <li><a href="#services">Heating Service</a></li>
+          <li><a href="#services">Maintenance &amp; Tune-Ups</a></li>
+          <li><a href="#services">Second Opinions</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Company">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#why">Why Fine-Air</a></li>
+          <li><a href="#areas">Service Area</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="/order/">Get a Website Like This</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Fort Myers, Florida</li>
+          <li><a href="tel:+12398787132" style="font-family:'Sora',sans-serif;font-weight:700;color:#fff;font-size:1.1rem">(239) 878-7132</a></li>
+          <li>BBB A+ Accredited Business</li>
+          <li><a href="#quote">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© Fine-Air Cooling and Heating Services — demo concept homepage.</span>
+      <span>Design preview prepared by Muhammad.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="cb-call" href="tel:+12398787132">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    Call Now
+  </a>
+  <a class="cb-quote" href="#quote">Get a Quote</a>
+</div>
+
+<script>
+(function(){
+  // Scroll reveal
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+      });
+    },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el);});
+  }else{
+    els.forEach(function(el){el.classList.add('in');});
+  }
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var panel=item.querySelector('.faq-a');
+    btn.addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-a').style.maxHeight='0px';
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        panel.style.maxHeight=panel.scrollHeight+'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+  // Demo form (front-end only)
+  var form=document.getElementById('quoteForm');
+  if(form){
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      document.getElementById('formSuccess').classList.add('show');
+    });
+  }
+})();
+</script>
+</body>
+</html>

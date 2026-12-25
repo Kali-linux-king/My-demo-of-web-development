@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ServiceMax of Indian River Inc. — Plumbing &amp; HVAC in Vero Beach, FL</title>
+<meta name="description" content="Demo concept homepage for ServiceMax of Indian River Inc. in Vero Beach, Florida — plumbing and HVAC under one roof. Call 772-492-9590.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#062a3a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#062a3a; --ink2:#0a3d52; --teal:#0e7c86; --aqua:#35c4b5; --orange:#ff7a1a; --orange2:#e85d04;
+  --cream:#f7f2e9; --paper:#fffdf8; --sand:#efe6d8; --muted:#4d6572; --line:#d8e2e4;
+  --radius:22px; --shadow:0 24px 60px rgba(6,42,58,.18); --shadow-sm:0 10px 30px rgba(6,42,58,.12);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.display{font-family:Archivo,Inter,system-ui,sans-serif;line-height:1.02;letter-spacing:-.02em;margin:0}
+p{margin:0} a{color:inherit} img,svg{display:block;max-width:100%}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--orange);border-radius:99px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 1.5rem;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;cursor:pointer;font-size:1rem}
+.btn:hover{transform:translateY(-2px)} .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.btn-orange{background:var(--orange);color:#231000;box-shadow:0 14px 30px rgba(255,122,26,.35)} .btn-orange:hover{background:#ff8c3d}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.45);backdrop-filter:blur(8px)} .btn-ghost:hover{background:rgba(255,255,255,.18)}
+.btn-dark{background:var(--ink);color:#fff} .btn-dark:hover{background:var(--ink2)}
+.btn-light{background:#fff;color:var(--ink);border-color:var(--line)} .btn-light:hover{border-color:var(--teal);color:var(--teal)}
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(247,242,233,.82);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(6,42,58,.1)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.logo-mark{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--teal),var(--ink));display:grid;place-items:center;color:#fff;font-family:Archivo,sans-serif;font-weight:900;font-size:1.25rem;position:relative;overflow:hidden;flex:none}
+.logo-mark::after{content:"";position:absolute;right:-10px;bottom:-14px;width:34px;height:34px;border-radius:50%;background:var(--orange)}
+.logo-mark span{position:relative;z-index:1}
+.logo-text{line-height:1.05}.logo-text strong{font-family:Archivo,sans-serif;font-size:1.18rem;letter-spacing:-.02em;display:block}
+.logo-text small{color:var(--muted);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.66rem}
+.nav-links{display:flex;gap:1.6rem;font-weight:700;font-size:.95rem}
+.nav-links a{text-decoration:none;color:var(--ink2);position:relative;padding:.3rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--orange);border-radius:99px;transition:width .25s}
+.nav-links a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:.7rem}
+.nav-phone{font-weight:900;text-decoration:none;white-space:nowrap}.nav-phone:hover{color:var(--orange2)}
+.nav .btn{padding:.72rem 1.15rem}
+/* Hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 88% -10%,rgba(53,196,181,.45),transparent 60%),radial-gradient(700px 500px at -10% 110%,rgba(255,122,26,.28),transparent 55%),linear-gradient(145deg,#041e2b 0%,var(--ink) 48%,#0b4a5e 100%);color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 88%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.8rem 0 5.2rem}
+.hero .eyebrow{color:var(--aqua)}
+.hero h1{font-size:clamp(2.7rem,6vw,4.9rem);font-weight:900;margin:1.1rem 0 1.2rem}
+.hero h1 .hl{color:var(--aqua)} .hero h1 .hl2{color:var(--orange)}
+.hero-lede{font-size:1.18rem;color:#d7e8ec;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin:2rem 0 1.6rem}
+.hero-points{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;color:#cfe6ea;font-weight:600;font-size:.95rem;list-style:none;padding:0;margin:0}
+.hero-points li{display:flex;gap:.5rem;align-items:center}.hero-points li::before{content:"✓";color:var(--aqua);font-weight:900}
+/* Hero visual composition */
+.visual{position:relative;min-height:520px}
+.visual-card{position:absolute;border-radius:26px;padding:1.6rem;box-shadow:var(--shadow)}
+.card-plumb{left:0;top:8px;width:64%;background:linear-gradient(160deg,#ffffff,#e8f4f4);color:var(--ink);transform:rotate(-2deg);z-index:2}
+.card-hvac{right:0;bottom:34px;width:64%;background:linear-gradient(160deg,#123f55,#0a2e40);color:#fff;border:1px solid rgba(255,255,255,.18);transform:rotate(1.6deg);z-index:3}
+.visual-card h3{font-size:1.45rem;margin:.7rem 0 .45rem}.visual-card p{font-size:.95rem;opacity:.85}
+.vicon{width:58px;height:58px;border-radius:16px;display:grid;place-items:center}
+.card-plumb .vicon{background:#dff3f1;color:var(--teal)} .card-hvac .vicon{background:rgba(255,122,26,.18);color:var(--orange)}
+.vtags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+.vtags span{font-size:.78rem;font-weight:800;padding:.32rem .65rem;border-radius:999px;background:rgba(14,124,134,.12);color:var(--ink2)}
+.card-hvac .vtags span{background:rgba(255,255,255,.12);color:#e6f2f4}
+.badge-call{position:absolute;left:6%;bottom:6px;z-index:4;background:var(--orange);color:#231000;border-radius:18px;padding:1rem 1.25rem;box-shadow:0 18px 40px rgba(255,122,26,.4);transform:rotate(-1deg)}
+.badge-call small{display:block;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.68rem}
+.badge-call a{font-family:Archivo,sans-serif;font-weight:900;font-size:1.45rem;text-decoration:none;letter-spacing:-.02em}
+.ring{position:absolute;border:2px dashed rgba(53,196,181,.5);border-radius:50%;animation:spin 46s linear infinite}
+.ring-a{width:420px;height:420px;right:-70px;top:-90px}.ring-b{width:240px;height:240px;left:-60px;bottom:70px;border-color:rgba(255,122,26,.45);animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:70px;color:var(--cream)}
+/* Strip */
+.strip{background:var(--cream);padding:1.4rem 0 .4rem}
+.strip-inner{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+.strip-inner span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;font-weight:700;font-size:.9rem;color:var(--ink2)}
+.strip-inner b{color:var(--orange2)}
+/* Sections */
+section{padding:5.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.8rem}.sec-head.center{margin-inline:auto;text-align:center}.sec-head.center .eyebrow{justify-content:center}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:900;margin:.9rem 0 .9rem}
+.sec-head p{color:var(--muted);font-size:1.08rem}
+/* Services */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.svc{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.9rem;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.svc::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--teal),var(--aqua));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.svc.warm::before{background:linear-gradient(90deg,var(--orange),#ffb25e)}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow-sm);border-color:#bcd6d9}.svc:hover::before{transform:scaleX(1)}
+.svc .num{position:absolute;top:1.1rem;right:1.4rem;font-family:Archivo,sans-serif;font-weight:900;color:#e3ecec;font-size:2rem}
+.svc .icon{width:56px;height:56px;border-radius:16px;background:#e2f2f1;color:var(--teal);display:grid;place-items:center;margin-bottom:1.15rem}
+.svc.warm .icon{background:#ffe9d6;color:var(--orange2)}
+.svc h3{font-size:1.28rem;margin-bottom:.55rem}.svc p{color:var(--muted);font-size:.98rem}
+.svc ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.4rem;font-weight:600;font-size:.92rem;color:var(--ink2)}
+.svc ul li::before{content:"→ ";color:var(--orange2);font-weight:900}
+.trade-tag{display:inline-block;font-size:.7rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;padding:.28rem .6rem;border-radius:999px;background:#e2f2f1;color:#0a5c64;margin-bottom:.9rem}
+.svc.warm .trade-tag{background:#ffe9d6;color:#9a4300}
+/* How */
+.how{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.how::before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(53,196,181,.28),transparent 65%);right:-220px;top:-260px}
+.how .sec-head p{color:#bcd6dd}.how .eyebrow{color:var(--aqua)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;position:relative}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:1.8rem;backdrop-filter:blur(6px);transition:transform .25s,background .25s}
+.step:hover{transform:translateY(-5px);background:rgba(255,255,255,.1)}
+.step .n{font-family:Archivo,sans-serif;font-size:2.6rem;font-weight:900;color:transparent;-webkit-text-stroke:2px var(--aqua);line-height:1}
+.step:nth-child(even) .n{-webkit-text-stroke-color:var(--orange)}
+.step h3{font-size:1.18rem;margin:1rem 0 .5rem}.step p{color:#c4dbe1;font-size:.96rem}
+/* Why / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.why-visual{position:relative;background:linear-gradient(150deg,var(--teal),var(--ink));border-radius:30px;padding:2.4rem;color:#fff;min-height:460px;overflow:hidden;box-shadow:var(--shadow)}
+.why-visual::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;border:2px dashed rgba(255,255,255,.35);right:-140px;bottom:-140px;animation:spin 50s linear infinite}
+.why-visual h3{font-size:1.9rem;max-width:16rem;position:relative;z-index:1}
+.why-visual p{color:#d3e9ec;margin-top:.9rem;max-width:24rem;position:relative;z-index:1}
+.mini-cards{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:2rem;position:relative;z-index:1}
+.mini{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:1rem}
+.mini strong{font-family:Archivo,sans-serif;display:block;font-size:1.05rem}.mini span{font-size:.88rem;color:#cfe6ea}
+.why-list{display:grid;gap:1.1rem;margin-top:1.8rem}
+.why-item{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.25rem;transition:transform .2s,box-shadow .2s}
+.why-item:hover{transform:translateX(6px);box-shadow:var(--shadow-sm)}
+.why-item .check{flex:none;width:42px;height:42px;border-radius:12px;background:#e2f2f1;color:var(--teal);display:grid;place-items:center;font-weight:900}
+.why-item h3{font-size:1.08rem;margin-bottom:.25rem}.why-item p{color:var(--muted);font-size:.96rem}
+/* Trust */
+.trust{background:var(--sand)}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.trust-card{background:#fff;border-radius:var(--radius);padding:2rem;border:1px solid #e4d9c6;transition:transform .25s,box-shadow .25s}
+.trust-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-sm)}
+.trust-card .icon{width:54px;height:54px;border-radius:50%;background:var(--ink);color:var(--aqua);display:grid;place-items:center;margin-bottom:1.1rem}
+.trust-card h3{font-size:1.2rem;margin-bottom:.5rem}.trust-card p{color:var(--muted)}
+.trust-note{margin-top:1.6rem;background:#fff;border:1px dashed #c9b995;border-radius:16px;padding:1.1rem 1.4rem;color:var(--muted);font-size:.95rem}
+/* Area */
+.area-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:.65rem}
+.chip{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.65rem 1.15rem;font-weight:800;color:var(--ink2);transition:all .2s}
+.chip:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px)}
+.chip.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.area-card{background:linear-gradient(150deg,#fff,#eef6f5);border:1px solid var(--line);border-radius:var(--radius);padding:2rem}
+.area-card h3{font-size:1.3rem;margin-bottom:.6rem}.area-card p{color:var(--muted)}
+/* FAQ + form */
+.faq-form{background:#fff;border-top:1px solid var(--line)}
+.ff-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:start}
+.faq{display:grid;gap:.8rem}
+details{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:0 1.3rem;transition:border-color .2s}
+details[open]{border-color:var(--teal);background:#f2f8f7}
+summary{cursor:pointer;font-weight:800;padding:1.15rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:Archivo,sans-serif;font-size:1.5rem;color:var(--orange2);transition:transform .25s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 1.2rem;color:var(--muted)}
+.form-card{background:var(--ink);color:#fff;border-radius:28px;padding:2.3rem;box-shadow:var(--shadow);position:sticky;top:96px}
+.form-card h3{font-size:1.65rem;margin:.6rem 0 .5rem}.form-card>p{color:#bcd6dd;font-size:.98rem}
+.form-card .eyebrow{color:var(--aqua)}
+form{display:grid;gap:.9rem;margin-top:1.5rem}
+label{font-weight:700;font-size:.9rem;display:grid;gap:.4rem}
+input,select,textarea{width:100%;padding:.9rem 1rem;border-radius:12px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font:inherit}
+input::placeholder,textarea::placeholder{color:#9dbec7}
+select option{color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--aqua);background:rgba(255,255,255,.13)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.form-note{font-size:.85rem;color:#a9c6ce;background:rgba(255,255,255,.07);border:1px dashed rgba(255,255,255,.3);border-radius:12px;padding:.8rem 1rem}
+.form-msg{display:none;background:#123f2e;border:1px solid #35c48d;color:#d9f7ea;border-radius:12px;padding:.9rem 1rem;font-weight:700}
+.form-msg.show{display:block}
+/* Final CTA */
+.final{padding:0 0 5.5rem;background:#fff}
+.final-inner{position:relative;overflow:hidden;border-radius:34px;background:radial-gradient(700px 380px at 90% 0%,rgba(53,196,181,.5),transparent 60%),linear-gradient(135deg,var(--ink),#0b4a5e);color:#fff;padding:3.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center}
+.final h2{font-size:clamp(2rem,4vw,3rem);font-weight:900;margin:.8rem 0 .8rem}
+.final p{color:#cfe6ea;max-width:32rem}.final .eyebrow{color:var(--aqua)}
+.final-actions{display:grid;gap:.85rem;justify-items:stretch}
+.final-actions .btn{width:100%}
+/* Footer */
+footer{background:#041e2b;color:#a9c6ce;padding:3.2rem 0 7rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.5rem}
+footer h3{color:#fff;font-size:1.15rem;margin-bottom:.8rem}
+footer a{text-decoration:none} footer a:hover{color:var(--aqua)}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.demo-note{margin-top:2.4rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.14);font-size:.9rem}
+/* Mobile call bar */
+.callbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:.6rem}
+.callbar a{flex:1;text-align:center;padding:1rem;border-radius:16px;font-weight:900;text-decoration:none;box-shadow:0 16px 36px rgba(4,30,43,.35)}
+.callbar .call{background:var(--orange);color:#231000}.callbar .quote{background:var(--ink);color:#fff;border:1px solid rgba(255,255,255,.3)}
+/* Reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto} *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+@media (max-width:980px){
+  .nav-links{display:none}
+  .hero-grid,.split,.area-grid,.ff-grid,.final-inner{grid-template-columns:1fr}
+  .services-grid,.trust-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .visual{min-height:500px;max-width:560px}
+  .form-card{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  section{padding:3.6rem 0}
+  .nav-phone{display:none}.nav .btn{padding:.65rem .95rem;font-size:.92rem}
+  .hero-grid{padding:3.2rem 0 4.6rem;gap:2.2rem}
+  .visual{min-height:470px}.card-plumb,.card-hvac{width:78%}
+  .badge-call a{font-size:1.25rem}
+  .services-grid,.trust-grid,.steps,.form-row,.mini-cards,.foot-grid{grid-template-columns:1fr}
+  .final-inner{padding:2.2rem 1.6rem}
+  .callbar{display:flex}
+  body{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="ServiceMax of Indian River Inc. — home">
+      <span class="logo-mark" aria-hidden="true"><span>S</span></span>
+      <span class="logo-text"><strong>ServiceMax</strong><small>of Indian River Inc.</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a><a href="#how">How it works</a><a href="#why">Why us</a><a href="#area">Service area</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+17724929590">772-492-9590</a>
+      <a class="btn btn-orange" href="#quote">Get a quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Vero Beach, Florida · Plumbing + HVAC</span>
+        <h1>One call.<br><span class="hl">Water flowing.</span><br><span class="hl2">Air cooling.</span></h1>
+        <p class="hero-lede">ServiceMax of Indian River Inc. brings plumbing and heating &amp; cooling together for Vero Beach homes — so a leaking pipe and a struggling AC don&rsquo;t mean two different companies, two schedules, and two headaches.</p>
+        <div class="hero-actions">
+          <a class="btn btn-orange" href="tel:+17724929590">☎ Call 772-492-9590</a>
+          <a class="btn btn-ghost" href="#services">Explore services ↓</a>
+        </div>
+        <ul class="hero-points">
+          <li>Two trades, one team</li>
+          <li>Based in Vero Beach, FL</li>
+          <li>Clear next steps on every call</li>
+        </ul>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="ring ring-a"></div><div class="ring ring-b"></div>
+        <div class="visual-card card-plumb">
+          <div class="vicon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.6 6 10.5a6 6 0 1 1-12 0C6 10.6 8.5 7.2 12 3z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg>
+          </div>
+          <h3>Plumbing</h3>
+          <p>Leaks, drains, water heaters, and fixtures — diagnosed clearly, fixed properly.</p>
+          <div class="vtags"><span>Leak repair</span><span>Drains</span><span>Water heaters</span></div>
+        </div>
+        <div class="visual-card card-hvac">
+          <div class="vicon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8h9a3 3 0 1 0-3-3"/><path d="M2 12h13a3 3 0 1 1-3 3"/><path d="M3 16h6a2.5 2.5 0 1 1-2.5 2.5"/></svg>
+          </div>
+          <h3>Heating &amp; Cooling</h3>
+          <p>AC repair, tune-ups, and system guidance built for Florida heat and humidity.</p>
+          <div class="vtags"><span>AC repair</span><span>Tune-ups</span><span>New systems</span></div>
+        </div>
+        <div class="badge-call">
+          <small>Talk to ServiceMax</small>
+          <a href="tel:+17724929590" tabindex="-1">772-492-9590</a>
+        </div>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45 C240 5 480 70 720 42 C960 14 1200 62 1440 30 L1440 70 L0 70 Z" fill="currentColor"/></svg>
+  </div>
+
+  <div class="strip" aria-label="At a glance">
+    <div class="wrap strip-inner">
+      <span><b>◆</b> Plumbing &amp; HVAC in one call</span>
+      <span><b>◆</b> Serving Vero Beach, FL</span>
+      <span><b>◆</b> Repairs, maintenance &amp; installs</span>
+      <span><b>◆</b> <a href="tel:+17724929590" style="text-decoration:none">772-492-9590</a></span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">What we do</span>
+        <h2>Two trades. One standard of care.</h2>
+        <p>Whether it&rsquo;s water where it shouldn&rsquo;t be or air that won&rsquo;t cool, start with one conversation. Here&rsquo;s where ServiceMax can help around your Vero Beach home.</p>
+      </div>
+      <div class="services-grid">
+        <article class="svc reveal"><span class="num">01</span><span class="trade-tag">Plumbing</span>
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.6 6 10.5a6 6 0 1 1-12 0C6 10.6 8.5 7.2 12 3z"/></svg></div>
+          <h3>Leak Detection &amp; Repair</h3>
+          <p>Hidden drips, burst lines, and stubborn leaks traced to the source — then repaired with the least disruption to your home.</p>
+          <ul><li>Pipe &amp; fitting repair</li><li>Fixture leaks</li><li>Water-line issues</li></ul>
+        </article>
+        <article class="svc reveal"><span class="num">02</span><span class="trade-tag">Plumbing</span>
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3.5v5M12 15.5v5M3.5 12h5M15.5 12h5"/></svg></div>
+          <h3>Drains &amp; Sewer Lines</h3>
+          <p>Slow drains, recurring clogs, and backups cleared and checked so the problem doesn&rsquo;t keep coming back.</p>
+          <ul><li>Drain clearing</li><li>Clog diagnosis</li><li>Sewer-line guidance</li></ul>
+        </article>
+        <article class="svc reveal"><span class="num">03</span><span class="trade-tag">Plumbing</span>
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M8 6h8l1 4v9a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-9l1-4z"/><path d="M9.5 14.5c.8-1 1.7-1 2.5 0s1.7 1 2.5 0"/></svg></div>
+          <h3>Water Heaters &amp; Fixtures</h3>
+          <p>No hot water, or a bathroom that needs updating? Repair, replacement, and fixture work explained in plain language first.</p>
+          <ul><li>Water heater service</li><li>Faucets &amp; toilets</li><li>Fixture upgrades</li></ul>
+        </article>
+        <article class="svc warm reveal"><span class="num">04</span><span class="trade-tag">HVAC</span>
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v18M5 6l14 12M19 6L5 18M12 3l-2 3M12 3l2 3M12 21l-2-3M12 21l2-3"/></svg></div>
+          <h3>AC Repair</h3>
+          <p>Warm air, strange noises, short cycling, or a system that won&rsquo;t start — careful diagnosis before any repair decision.</p>
+          <ul><li>Cooling problems</li><li>Electrical &amp; controls</li><li>Airflow issues</li></ul>
+        </article>
+        <article class="svc warm reveal"><span class="num">05</span><span class="trade-tag">HVAC</span>
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 3v4h-4"/><path d="M12 8v4l3 2"/></svg></div>
+          <h3>Maintenance &amp; Tune-Ups</h3>
+          <p>Seasonal checkups that catch small issues early and help your system handle long Florida summers with confidence.</p>
+          <ul><li>System checkups</li><li>Filter guidance</li><li>Efficiency review</li></ul>
+        </article>
+        <article class="svc warm reveal"><span class="num">06</span><span class="trade-tag">HVAC</span>
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M7 21h10M7 9.5h6M7 13h10"/></svg></div>
+          <h3>System Replacement</h3>
+          <p>When repair stops making sense, get straightforward guidance on sizing and options for a new heating &amp; cooling system.</p>
+          <ul><li>Replacement options</li><li>Home comfort review</li><li>Thermostat setup</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>From first call to fixed — without the runaround.</h2>
+        <p>A simple, transparent process whether the problem is plumbing, cooling, or a bit of both.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal"><div class="n">1</div><h3>Call or request a quote</h3><p>Reach ServiceMax at <a href="tel:+17724929590" style="color:#fff;font-weight:800">772-492-9590</a> and describe what&rsquo;s happening at home.</p></article>
+        <article class="step reveal"><div class="n">2</div><h3>We pinpoint the problem</h3><p>The issue is checked properly first — no guessing, and no repair sold before the cause is understood.</p></article>
+        <article class="step reveal"><div class="n">3</div><h3>You approve the plan</h3><p>Options are explained in plain language so you can choose the fix that fits your home and budget.</p></article>
+        <article class="step reveal"><div class="n">4</div><h3>Work done, home respected</h3><p>The job is completed carefully, the area is left tidy, and you know what was done and why.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why">
+    <div class="wrap split">
+      <div class="why-visual reveal">
+        <span class="eyebrow" style="color:var(--aqua)">The ServiceMax idea</span>
+        <h3 style="margin-top:.8rem">Your home&rsquo;s two hardest-working systems, handled together.</h3>
+        <p>Plumbing and HVAC problems rarely arrive on a convenient schedule — and they often overlap. One team that understands both means fewer calls and a fuller picture of your home.</p>
+        <div class="mini-cards">
+          <div class="mini"><strong>Plumbing</strong><span>Water in, water out, water hot — handled.</span></div>
+          <div class="mini"><strong>HVAC</strong><span>Cool, dry, comfortable air for Florida days.</span></div>
+          <div class="mini"><strong>Vero Beach</strong><span>Local focus in Indian River County.</span></div>
+          <div class="mini"><strong>One number</strong><span><a href="tel:+17724929590" style="color:#fff;font-weight:800;text-decoration:none">772-492-9590</a> for both trades.</span></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Why homeowners call</span>
+        <h2 class="display" style="font-size:clamp(2rem,4vw,3rem);font-weight:900;margin:.9rem 0 .6rem">Straightforward service, start to finish.</h2>
+        <p style="color:var(--muted);font-size:1.08rem">No jargon, no pressure — just a clear diagnosis, honest options, and work done with care.</p>
+        <div class="why-list">
+          <div class="why-item"><span class="check">✓</span><div><h3>One call for two trades</h3><p>Save the number once. Plumbing today, AC tomorrow — same familiar team either way.</p></div></div>
+          <div class="why-item"><span class="check">✓</span><div><h3>Diagnosis before decisions</h3><p>You hear what&rsquo;s wrong and what your options are before any work begins.</p></div></div>
+          <div class="why-item"><span class="check">✓</span><div><h3>Respect for your home</h3><p>Careful work, tidy spaces, and clear communication while the job is underway.</p></div></div>
+          <div class="why-item"><span class="check">✓</span><div><h3>Built for Florida living</h3><p>Heat, humidity, and hard-working systems — service shaped around the Treasure Coast climate.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust" id="trust">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">Trust, plainly stated</span>
+        <h2>What you can count on here.</h2>
+        <p>This demo preview sticks to the essentials — no inflated claims, just the service and how to reach it.</p>
+      </div>
+      <div class="trust-grid">
+        <article class="trust-card reveal">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+          <h3>Vero Beach based</h3><p>ServiceMax of Indian River Inc. serves homeowners in Vero Beach, Florida — local knowledge, local accountability.</p>
+        </article>
+        <article class="trust-card reveal">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h8M12 8v8"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <h3>Plumbing + HVAC</h3><p>Two essential home trades under one roof, so related problems can be looked at together instead of in isolation.</p>
+        </article>
+        <article class="trust-card reveal">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div>
+          <h3>Easy to reach</h3><p>One number for questions, quotes, and service: <a href="tel:+17724929590" style="font-weight:800">772-492-9590</a>. Call and talk it through.</p>
+        </article>
+      </div>
+      <p class="trust-note reveal"><strong>Please note:</strong> this page is a design preview. For current availability, coverage, and service details, please call <a href="tel:+17724929590" style="font-weight:800">772-492-9590</a> and confirm directly with ServiceMax of Indian River Inc.</p>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA -->
+  <section id="area">
+    <div class="wrap area-grid">
+      <div class="reveal">
+        <span class="eyebrow">Service area</span>
+        <h2 class="display" style="font-size:clamp(2rem,4vw,3rem);font-weight:900;margin:.9rem 0 .8rem">Proudly focused on Vero Beach &amp; Indian River County.</h2>
+        <p style="color:var(--muted);font-size:1.08rem">Coverage can vary by job type and schedule, so the fastest way to confirm service at your address is a quick call.</p>
+        <p style="margin-top:1.4rem"><a class="btn btn-dark" href="tel:+17724929590">☎ Confirm coverage — 772-492-9590</a></p>
+      </div>
+      <div class="area-card reveal">
+        <h3>Where we work</h3>
+        <p style="margin-bottom:1.2rem">Home base and surrounding communities — call to confirm your neighborhood.</p>
+        <div class="chips">
+          <span class="chip primary">Vero Beach</span>
+          <span class="chip">Indian River County</span>
+          <span class="chip">Treasure Coast</span>
+          <span class="chip">Nearby communities</span>
+          <span class="chip">Call to confirm coverage</span>
+        </div>
+        <p style="margin-top:1.3rem;font-size:.95rem">Not sure if you&rsquo;re in range? Describe the job when you call — if ServiceMax can&rsquo;t help, you&rsquo;ll hear that honestly and early.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + QUOTE -->
+  <section class="faq-form" id="faq">
+    <div class="wrap ff-grid">
+      <div class="reveal">
+        <span class="eyebrow">Common questions</span>
+        <h2 class="display" style="font-size:clamp(2rem,4vw,3rem);font-weight:900;margin:.9rem 0 1.6rem">Before you call, good to know.</h2>
+        <div class="faq">
+          <details>
+            <summary>Do you handle both plumbing and air conditioning?</summary>
+            <p>Yes — ServiceMax of Indian River Inc. covers plumbing and HVAC, so you can start with one call to <a href="tel:+17724929590">772-492-9590</a> for either trade.</p>
+          </details>
+          <details>
+            <summary>What should I do about an active leak?</summary>
+            <p>If you can do so safely, shut off the water supply to the affected fixture or the home&rsquo;s main valve, move valuables away from the water, then call <a href="tel:+17724929590">772-492-9590</a> and describe where the leak is.</p>
+          </details>
+          <details>
+            <summary>My AC is running but not cooling. What&rsquo;s first?</summary>
+            <p>Check that the thermostat is set to cool, the filter isn&rsquo;t clogged, and vents are open. If it still isn&rsquo;t cooling, call for a proper diagnosis rather than letting it strain.</p>
+          </details>
+          <details>
+            <summary>How do I get a quote?</summary>
+            <p>Call <a href="tel:+17724929590">772-492-9590</a> and describe the job, or use the quote form on this page to outline what you need. (The form on this demo page is a preview only — calling is the way to reach the team.)</p>
+          </details>
+          <details>
+            <summary>Which areas do you serve?</summary>
+            <p>ServiceMax is based in Vero Beach, Florida, serving Indian River County and nearby Treasure Coast communities. Call to confirm coverage for your address and job type.</p>
+          </details>
+          <details>
+            <summary>Repair or replace — how do I decide?</summary>
+            <p>It depends on the system&rsquo;s age, condition, and repair cost. Ask for both options explained side by side so you can decide with the full picture.</p>
+          </details>
+        </div>
+      </div>
+      <div class="form-card reveal" id="quote">
+        <span class="eyebrow">Request a quote</span>
+        <h3>Tell us what&rsquo;s going on at home.</h3>
+        <p>Outline the job below — or skip the form and call <a href="tel:+17724929590" style="color:#fff;font-weight:800">772-492-9590</a>.</p>
+        <form id="quote-form" novalidate>
+          <div class="form-row">
+            <label>Your name<input type="text" name="name" autocomplete="name" placeholder="Full name" required></label>
+            <label>Phone<input type="tel" name="phone" autocomplete="tel" placeholder="(772) 555-0100" required></label>
+          </div>
+          <label>Service needed
+            <select name="service" required>
+              <option value="">Choose a service…</option>
+              <option>Plumbing — leak or repair</option>
+              <option>Plumbing — drain or sewer</option>
+              <option>Plumbing — water heater / fixtures</option>
+              <option>HVAC — AC repair</option>
+              <option>HVAC — maintenance / tune-up</option>
+              <option>HVAC — system replacement</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>City / neighborhood<input type="text" name="city" autocomplete="address-level2" placeholder="Vero Beach"></label>
+          <label>What&rsquo;s happening?<textarea name="details" rows="4" placeholder="e.g. Kitchen sink leaking under the cabinet since yesterday…"></textarea></label>
+          <button class="btn btn-orange" type="submit" style="width:100%">Request my quote →</button>
+          <p class="form-note">Demo form — this preview form doesn&rsquo;t submit or send anything. To reach ServiceMax of Indian River Inc., please call <a href="tel:+17724929590" style="color:#fff;font-weight:800">772-492-9590</a>.</p>
+          <p class="form-msg" id="form-msg" role="status">Thanks for trying the demo form! Nothing was sent — please call 772-492-9590 to reach ServiceMax.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <div class="final">
+    <div class="wrap">
+      <div class="final-inner reveal">
+        <div>
+          <span class="eyebrow">Ready when you are</span>
+          <h2>Leak, clog, or warm air? Start with one call.</h2>
+          <p>Talk to ServiceMax of Indian River Inc. in Vero Beach about your plumbing or HVAC job — and get a clear plan for what happens next.</p>
+        </div>
+        <div class="final-actions">
+          <a class="btn btn-orange" href="tel:+17724929590">☎ Call 772-492-9590</a>
+          <a class="btn btn-ghost" href="/order/">Like this demo? Order a website like this →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="margin-bottom:1rem">
+          <span class="logo-mark" aria-hidden="true"><span>S</span></span>
+          <span class="logo-text"><strong style="color:#fff">ServiceMax</strong><small style="color:#8fb4bf">of Indian River Inc.</small></span>
+        </a>
+        <p>Plumbing &amp; HVAC for Vero Beach, Florida homes — two trades, one number.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Explore</h3>
+        <ul class="foot-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#why">Why us</a></li>
+          <li><a href="#area">Service area</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <ul class="foot-links">
+          <li><a href="tel:+17724929590" style="font-weight:800;color:#fff">772-492-9590</a></li>
+          <li>Vero Beach, Florida</li>
+          <li>Plumbing · Heating · Cooling</li>
+          <li><a href="/order/">Order a website like this</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="demo-note">Demo concept — not the official website. Prepared by Muhammad as a design preview.</p>
+  </div>
+</footer>
+
+<nav class="callbar" aria-label="Quick actions">
+  <a class="call" href="tel:+17724929590">☎ Call now</a>
+  <a class="quote" href="#quote">Get a quote</a>
+</nav>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  }
+  // FAQ: keep one open at a time
+  var faqs = document.querySelectorAll('.faq details');
+  faqs.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open) faqs.forEach(function(o){ if (o !== d) o.open = false; });
+    });
+  });
+  // Demo form: front-end only, never submits
+  var form = document.getElementById('quote-form');
+  var msg = document.getElementById('form-msg');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    msg.classList.add('show');
+    msg.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
+  });
+})();
+</script>
+</body>
+</html>
