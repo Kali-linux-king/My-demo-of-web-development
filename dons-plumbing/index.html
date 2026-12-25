@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don's Plumbing — Lecanto, FL | Friendly Local Plumbing in Citrus County</title>
+<meta name="description" content="Don's Plumbing in Lecanto, FL — friendly local plumbing help across Citrus County. Rated 4.7 stars from 46 Angi reviews. Call 352-746-5807 or email donsplumbingofcitruscounty@gmail.com.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --terra:#c2410c; --terra-dark:#9a3412; --terra-deep:#7c2d12; --terra-soft:#ffedd5;
+  --amber:#f59e0b; --amber-soft:#fef3c7;
+  --slate:#1d3a4f; --slate-2:#274b63; --slate-deep:#122636;
+  --ink:#1f2937; --muted:#5b6b7a; --line:#f0ddcb;
+  --cream:#fffaf3; --paper:#ffffff;
+  --radius:22px;
+  --shadow:0 18px 45px rgba(124,45,18,.13);
+  --shadow-sm:0 8px 24px rgba(29,58,79,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.display{font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit}
+img,svg{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:8px}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(255,250,243,.82);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(240,221,203,.9)}
+.header-in{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
+.logo-mark{width:50px;height:50px;flex-shrink:0;filter:drop-shadow(0 8px 16px rgba(194,65,12,.35))}
+.logo-text{line-height:1.1}
+.logo-text strong{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.22rem;font-weight:800;color:var(--slate-deep)}
+.logo-text span{font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--terra)}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{text-decoration:none;font-weight:700;font-size:.95rem;color:var(--slate);padding:9px 13px;border-radius:999px;transition:background .2s,color .2s}
+nav a:hover{background:var(--terra-soft);color:var(--terra-dark)}
+.call-btn{margin-left:8px;display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--terra),var(--terra-dark));color:#fff;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:999px;box-shadow:0 10px 22px rgba(194,65,12,.35);transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.call-btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(194,65,12,.42)}
+.call-btn svg{width:17px;height:17px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 520px at 88% -10%,rgba(245,158,11,.34),transparent 60%),
+  radial-gradient(760px 560px at -12% 110%,rgba(39,75,99,.30),transparent 60%),
+  linear-gradient(150deg,#fff3e2 0%,#ffe7cf 42%,#fde8d7 70%,#eaf1f6 130%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(154,52,18,.13) 1.6px,transparent 1.7px);background-size:26px 26px;mask-image:linear-gradient(115deg,transparent 30%,#000 78%);-webkit-mask-image:linear-gradient(115deg,transparent 30%,#000 78%)}
+.blob{position:absolute;pointer-events:none}
+.blob-1{width:560px;height:560px;right:-190px;top:-230px;opacity:.55;animation:drift 14s ease-in-out infinite alternate}
+.blob-2{width:420px;height:420px;left:-180px;bottom:-220px;opacity:.4;animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0) rotate(0deg)}to{transform:translate(-26px,30px) rotate(7deg)}}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center;padding:72px 0 58px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.78);border:1px solid #f3d9bd;color:var(--terra-dark);font-weight:800;font-size:.84rem;padding:8px 15px 8px 10px;border-radius:999px;box-shadow:var(--shadow-sm)}
+.eyebrow .stars{color:var(--amber);letter-spacing:1px;font-size:.9rem}
+.eyebrow .dot{width:5px;height:5px;border-radius:50%;background:#e7c39c}
+h1{font-size:clamp(2.75rem,6.2vw,4.7rem);font-weight:800;color:var(--slate-deep);margin:22px 0 18px}
+h1 .hl{position:relative;color:var(--terra);white-space:nowrap}
+h1 .hl svg{position:absolute;left:0;right:0;bottom:-8px;width:100%;height:12px}
+.hero-sub{font-size:1.16rem;color:#43586a;max-width:560px;margin:0 0 30px}
+.hero-sub strong{color:var(--slate-deep)}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.02rem;padding:16px 26px;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn svg{width:19px;height:19px;flex-shrink:0}
+.btn-primary{background:linear-gradient(135deg,var(--terra),var(--terra-dark));color:#fff;box-shadow:0 14px 30px rgba(194,65,12,.38)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 20px 38px rgba(194,65,12,.45)}
+.btn-slate{background:var(--slate);color:#fff;box-shadow:0 14px 30px rgba(29,58,79,.30)}
+.btn-slate:hover{transform:translateY(-3px);background:var(--slate-2)}
+.btn-ghost{background:rgba(255,255,255,.85);color:var(--slate-deep);border:2px solid #ecd3b6}
+.btn-ghost:hover{transform:translateY(-3px);border-color:var(--terra);color:var(--terra-dark)}
+.hero-note{margin:18px 0 0;font-size:.94rem;color:var(--muted)}
+.hero-note a{font-weight:800;color:var(--terra-dark);text-decoration:none;border-bottom:2px solid #f3c79b}
+.hero-note a:hover{border-color:var(--terra)}
+
+/* hero visual panel */
+.hero-visual{position:relative;min-height:480px}
+.panel-main{position:absolute;inset:24px 8px 64px 30px;background:linear-gradient(160deg,var(--slate-2),var(--slate-deep) 78%);border-radius:34px;box-shadow:0 34px 70px rgba(18,38,54,.38);overflow:hidden}
+.panel-main::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 300px at 85% 0%,rgba(245,158,11,.38),transparent 62%),radial-gradient(380px 340px at 0% 105%,rgba(194,65,12,.5),transparent 62%)}
+.panel-art{position:absolute;inset:0}
+.float-card{position:absolute;background:rgba(255,255,255,.96);border-radius:20px;box-shadow:0 22px 44px rgba(18,38,54,.28);padding:18px 20px;animation:floaty 6s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.card-rating{top:0;left:0;width:250px}
+.card-rating .big{font-family:"Bricolage Grotesque",sans-serif;font-size:2.5rem;font-weight:800;color:var(--slate-deep);line-height:1}
+.card-rating .stars{color:var(--amber);font-size:1.15rem;letter-spacing:2px;margin:6px 0 2px}
+.card-rating p{margin:0;font-size:.88rem;color:var(--muted);font-weight:600}
+.card-contact{right:0;bottom:0;width:300px;animation-delay:-2s}
+.card-contact h3{margin:0 0 4px;font-size:1.12rem;color:var(--slate-deep)}
+.card-contact p{margin:0 0 12px;font-size:.9rem;color:var(--muted)}
+.contact-line{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;color:var(--terra-dark);padding:9px 0;border-top:1px dashed #f0ddcb;font-size:.94rem;word-break:break-all}
+.contact-line svg{width:18px;height:18px;flex-shrink:0}
+.contact-line:hover{color:var(--terra)}
+.card-chips{left:6px;bottom:38px;padding:14px 16px;animation-delay:-4s}
+.card-chips p{margin:0 0 9px;font-size:.74rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.chip-row{display:flex;flex-wrap:wrap;gap:7px;max-width:250px}
+.mini-chip{background:var(--terra-soft);color:var(--terra-dark);font-weight:700;font-size:.82rem;padding:5px 11px;border-radius:999px}
+.mini-chip.blue{background:#e3edf5;color:var(--slate)}
+
+/* trust strip */
+.trust{position:relative;z-index:1;padding:0 0 54px}
+.trust-in{display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.82);backdrop-filter:blur(10px);border:1px solid #f3dcc2;border-radius:24px;box-shadow:var(--shadow-sm);overflow:hidden}
+.trust-item{padding:22px 24px;text-align:center}
+.trust-item + .trust-item{border-left:1px dashed #eed7bd}
+.trust-item .num{font-family:"Bricolage Grotesque",sans-serif;font-size:1.85rem;font-weight:800;color:var(--terra-dark);line-height:1.1}
+.trust-item .lbl{font-size:.86rem;font-weight:700;color:var(--muted);margin-top:3px}
+
+/* ---------- Sections ---------- */
+section{padding:84px 0}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.kicker{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--terra);background:var(--terra-soft);padding:6px 14px;border-radius:999px;margin-bottom:16px}
+h2{font-size:clamp(2rem,4.4vw,3rem);font-weight:800;color:var(--slate-deep);margin:0 0 14px}
+h2 .accent{color:var(--terra)}
+.lead{font-size:1.1rem;color:var(--muted);margin:0}
+
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:var(--paper);border:1px solid #f4e3cf;border-radius:var(--radius);padding:30px 28px;box-shadow:0 6px 20px rgba(124,45,18,.05);transition:transform .28s,box-shadow .28s,border-color .28s;position:relative;overflow:hidden}
+.svc::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--amber),var(--terra));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.svc:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:#f0cfa8}
+.svc:hover::after{transform:scaleX(1)}
+.svc-icon{width:60px;height:60px;border-radius:19px;display:grid;place-items:center;margin-bottom:18px;background:linear-gradient(140deg,var(--terra-soft),#ffe2c4);transition:transform .3s}
+.svc:hover .svc-icon{transform:rotate(-6deg) scale(1.07)}
+.svc-icon svg{width:30px;height:30px}
+.svc:nth-child(even) .svc-icon{background:linear-gradient(140deg,#e3edf5,#d3e4f0)}
+.svc h3{font-size:1.28rem;color:var(--slate-deep);margin:0 0 8px}
+.svc p{margin:0 0 16px;color:var(--muted);font-size:.97rem}
+.svc a{font-weight:800;color:var(--terra-dark);text-decoration:none;font-size:.94rem}
+.svc a:hover{text-decoration:underline}
+
+/* how it works */
+.how{background:linear-gradient(165deg,var(--slate) 0%,var(--slate-deep) 90%);position:relative;overflow:hidden}
+.how::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 100% 0%,rgba(245,158,11,.22),transparent 60%),radial-gradient(600px 460px at 0% 110%,rgba(194,65,12,.32),transparent 60%)}
+.how .wrap{position:relative}
+.how h2{color:#fff}
+.how .lead{color:#b9cbd9}
+.how .kicker{background:rgba(245,158,11,.16);color:#fbbf24}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);padding:32px 28px;backdrop-filter:blur(6px);transition:transform .28s,background .28s}
+.step:hover{transform:translateY(-6px);background:rgba(255,255,255,.10)}
+.step-num{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-family:"Bricolage Grotesque",sans-serif;font-size:1.35rem;font-weight:800;color:#fff;background:linear-gradient(140deg,var(--amber),var(--terra));box-shadow:0 10px 22px rgba(194,65,12,.45);margin-bottom:18px}
+.step h3{color:#fff;font-size:1.3rem;margin:0 0 9px}
+.step p{margin:0;color:#c3d4e2;font-size:.98rem}
+.step p a{color:#fcd9a8;font-weight:800;text-decoration:none}
+.step p a:hover{text-decoration:underline}
+
+/* why us */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.why-visual{position:relative}
+.why-card{background:linear-gradient(155deg,#fff3e2,#ffe6cd);border:1px solid #f3d9bd;border-radius:32px;padding:38px;box-shadow:var(--shadow)}
+.avatar-row{display:flex;align-items:center;gap:18px;margin-bottom:26px}
+.avatar{width:92px;height:92px;flex-shrink:0;filter:drop-shadow(0 14px 24px rgba(194,65,12,.35))}
+.avatar-row h3{margin:0 0 3px;font-size:1.55rem;color:var(--slate-deep)}
+.avatar-row p{margin:0;color:var(--muted);font-weight:600;font-size:.95rem}
+.why-quote{background:rgba(255,255,255,.85);border-radius:18px;padding:20px 22px;font-size:1.04rem;color:var(--slate);border-left:5px solid var(--terra)}
+.why-quote strong{color:var(--terra-dark)}
+.why-badges{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.why-badge{background:#fff;border:1px solid #f0ddcb;color:var(--slate);font-weight:700;font-size:.87rem;padding:8px 15px;border-radius:999px;box-shadow:var(--shadow-sm)}
+.check-list{list-style:none;margin:26px 0 32px;padding:0;display:grid;gap:16px}
+.check-list li{display:flex;gap:14px;align-items:flex-start}
+.check-ico{width:30px;height:30px;flex-shrink:0;border-radius:50%;background:linear-gradient(140deg,var(--amber),var(--terra));display:grid;place-items:center;margin-top:1px}
+.check-ico svg{width:15px;height:15px}
+.check-list strong{display:block;color:var(--slate-deep);font-size:1.05rem}
+.check-list span{color:var(--muted);font-size:.97rem}
+
+/* reviews */
+.reviews{background:linear-gradient(180deg,#fff6ea,#fffaf3)}
+.review-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:stretch}
+.score-card{background:linear-gradient(160deg,var(--terra),var(--terra-deep));color:#fff;border-radius:30px;padding:42px 38px;box-shadow:0 28px 56px rgba(124,45,18,.35);position:relative;overflow:hidden}
+.score-card::before{content:"";position:absolute;inset:0;background:radial-gradient(380px 280px at 100% 0%,rgba(245,158,11,.45),transparent 62%)}
+.score-card > *{position:relative}
+.score-card .stars{color:#fcd34d;font-size:1.7rem;letter-spacing:4px}
+.score-num{font-family:"Bricolage Grotesque",sans-serif;font-size:5.2rem;font-weight:800;line-height:1;margin:14px 0 6px}
+.score-card p{margin:0;color:#ffe7d6;font-size:1.04rem;max-width:340px}
+.score-card .btn{margin-top:28px;background:#fff;color:var(--terra-dark)}
+.score-card .btn:hover{transform:translateY(-3px)}
+.review-notes{display:grid;gap:22px}
+.note-card{background:#fff;border:1px solid #f4e3cf;border-radius:var(--radius);padding:28px 30px;box-shadow:0 6px 20px rgba(124,45,18,.05);transition:transform .28s,box-shadow .28s}
+.note-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.note-card h3{margin:0 0 8px;font-size:1.22rem;color:var(--slate-deep)}
+.note-card p{margin:0;color:var(--muted)}
+.note-card .stars{color:var(--amber);letter-spacing:2px;margin-bottom:10px}
+
+/* service area */
+.area-chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:880px;margin:0 auto}
+.area-chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid #f0ddcb;color:var(--slate);font-weight:800;padding:12px 22px;border-radius:999px;box-shadow:var(--shadow-sm);transition:transform .22s,border-color .22s,color .22s}
+.area-chip svg{width:16px;height:16px}
+.area-chip:hover{transform:translateY(-3px) rotate(-1deg);border-color:var(--terra);color:var(--terra-dark)}
+.area-chip.home{background:linear-gradient(135deg,var(--terra),var(--terra-dark));border-color:transparent;color:#fff}
+.area-note{text-align:center;color:var(--muted);margin:28px auto 0;max-width:620px}
+.area-note a{font-weight:800;color:var(--terra-dark);text-decoration:none}
+.area-note a:hover{text-decoration:underline}
+
+/* FAQ */
+.faq-wrap{max-width:820px;margin:0 auto;display:grid;gap:14px}
+details{background:#fff;border:1px solid #f4e3cf;border-radius:18px;box-shadow:0 5px 16px rgba(124,45,18,.05);overflow:hidden;transition:border-color .25s}
+details[open]{border-color:#eec9a2}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-weight:800;color:var(--slate-deep);font-size:1.04rem}
+summary::-webkit-details-marker{display:none}
+summary .chev{width:30px;height:30px;flex-shrink:0;border-radius:50%;background:var(--terra-soft);display:grid;place-items:center;transition:transform .3s,background .3s}
+summary .chev svg{width:14px;height:14px}
+details[open] summary .chev{transform:rotate(180deg);background:var(--terra)}
+details[open] summary .chev svg path{stroke:#fff}
+details .faq-body{padding:0 24px 22px;color:var(--muted)}
+details .faq-body a{font-weight:800;color:var(--terra-dark);text-decoration:none}
+details .faq-body a:hover{text-decoration:underline}
+
+/* quote */
+.quote-sec{background:linear-gradient(180deg,var(--cream),#fff1df)}
+.quote-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:start}
+.quote-side .contact-card{background:var(--slate-deep);color:#fff;border-radius:26px;padding:32px;margin-top:30px;box-shadow:0 26px 50px rgba(18,38,54,.32)}
+.quote-side .contact-card h3{margin:0 0 6px;font-size:1.35rem}
+.quote-side .contact-card p{margin:0 0 18px;color:#b9cbd9;font-size:.97rem}
+.quote-side .contact-line{color:#fcd9a8;border-top-color:rgba(255,255,255,.16)}
+.quote-side .contact-line:hover{color:#fff}
+.form-card{background:#fff;border:1px solid #f4e3cf;border-radius:30px;padding:38px;box-shadow:var(--shadow)}
+.form-card h3{margin:0 0 6px;font-size:1.6rem;color:var(--slate-deep)}
+.form-card > p{margin:0 0 24px;color:var(--muted);font-size:.97rem}
+form{display:grid;gap:16px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-weight:700;font-size:.92rem;color:var(--slate-deep);display:grid;gap:7px}
+input,select,textarea{width:100%;padding:14px 16px;border:2px solid #ecd9c2;border-radius:14px;font:inherit;background:#fffdf9;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 4px rgba(245,158,11,.22);background:#fff}
+textarea{resize:vertical;min-height:104px}
+.submit-btn{border:0;cursor:pointer;justify-content:center;width:100%;font-family:inherit}
+.form-note{margin:0;font-size:.87rem;color:var(--muted);text-align:center}
+.form-note a{font-weight:800;color:var(--terra-dark)}
+.form-done{display:none;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;border-radius:14px;padding:16px 18px;font-weight:700;font-size:.95rem}
+.form-done.show{display:block}
+.form-done a{color:#065f46}
+
+/* final CTA */
+.final-cta{padding:0 0 84px}
+.cta-band{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--terra) 0%,var(--terra-deep) 62%,var(--slate-deep) 135%);border-radius:36px;padding:60px 48px;text-align:center;color:#fff;box-shadow:0 34px 68px rgba(124,45,18,.38)}
+.cta-band::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 1.6px,transparent 1.7px);background-size:26px 26px;mask-image:radial-gradient(620px 340px at 50% 0%,#000,transparent 75%);-webkit-mask-image:radial-gradient(620px 340px at 50% 0%,#000,transparent 75%)}
+.cta-band > *{position:relative}
+.cta-band h2{color:#fff;max-width:680px;margin:0 auto 14px}
+.cta-band p{color:#ffe7d6;max-width:560px;margin:0 auto 32px;font-size:1.08rem}
+.cta-band .cta-row{justify-content:center}
+.btn-white{background:#fff;color:var(--terra-dark);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.btn-white:hover{transform:translateY(-3px)}
+.btn-outline-w{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.75)}
+.btn-outline-w:hover{transform:translateY(-3px);border-color:#fff;background:rgba(255,255,255,.12)}
+
+/* footer */
+footer{background:var(--slate-deep);color:#c3d4e2;padding:64px 0 120px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px}
+footer .logo-text strong{color:#fff}
+footer p{font-size:.96rem;max-width:380px}
+footer h3{color:#fff;font-size:1.05rem;margin:4px 0 16px}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer nav a{padding:0}
+footer nav a:hover{background:none}
+.footer-links a{text-decoration:none;font-weight:600}
+.footer-links a:hover{color:#fcd9a8}
+.footer-contact a{display:flex;gap:10px;align-items:center;text-decoration:none;font-weight:700;color:#fff;padding:6px 0;word-break:break-all}
+.footer-contact svg{width:18px;height:18px;flex-shrink:0}
+.footer-contact a:hover{color:#fcd9a8}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:46px;padding-top:24px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:.88rem;color:#8fa6b8}
+
+/* mobile bar */
+.mobile-bar{display:none}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1020px){
+  nav{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:44px;padding:54px 0 46px}
+  .hero-visual{min-height:440px;max-width:560px;width:100%}
+  .grid-3,.steps{grid-template-columns:1fr 1fr}
+  .why-grid,.review-grid,.quote-grid{grid-template-columns:1fr;gap:40px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  section{padding:60px 0}
+  .call-btn{padding:11px 15px;font-size:.92rem}
+  .call-btn .call-num{display:none}
+  .logo-text strong{font-size:1.08rem}
+  .hero-visual{min-height:470px}
+  .panel-main{inset:86px 0 96px 0}
+  .card-rating{width:215px}
+  .card-contact{width:min(300px,88%)}
+  .card-chips{bottom:118px}
+  .trust-in{grid-template-columns:1fr 1fr}
+  .trust-item:nth-child(3){border-left:0}
+  .trust-item{border-top:1px dashed #eed7bd}
+  .trust-item:nth-child(-n+2){border-top:0}
+  .grid-3,.steps,.form-row{grid-template-columns:1fr}
+  .form-card{padding:28px 22px}
+  .cta-band{padding:44px 24px;border-radius:28px}
+  .footer-grid{grid-template-columns:1fr;gap:32px}
+  .btn{width:100%;justify-content:center}
+  .cta-band .btn,.score-card .btn{width:auto}
+  .mobile-bar{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:60}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;padding:16px 10px;border-radius:16px;font-size:.98rem}
+  .mobile-bar a svg{width:18px;height:18px}
+  .mobile-bar .m-call{background:linear-gradient(135deg,var(--terra),var(--terra-dark));color:#fff;box-shadow:0 14px 30px rgba(124,45,18,.45)}
+  .mobile-bar .m-mail{background:var(--slate);color:#fff;box-shadow:0 14px 30px rgba(18,38,54,.4)}
+  footer{padding-bottom:130px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="Don's Plumbing — home">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs>
+        <path d="M32 3c8 0 15 3.4 20 8.6C57.4 17 60 24 59.4 31.6 58.6 42 51 51 41.6 56.4 38.6 58.1 35.4 59 32 59s-6.6-.9-9.6-2.6C13 51 5.4 42 4.6 31.6 4 24 6.6 17 12 11.6 17 6.4 24 3 32 3z" fill="url(#lg1)"/>
+        <text x="32" y="43" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="30" font-weight="800" fill="#fff">D</text>
+        <path d="M47 12c2.6 3.4 4 5.8 4 8a4 4 0 1 1-8 0c0-2.2 1.4-4.6 4-8z" fill="#fff" opacity=".92"/>
+      </svg>
+      <span class="logo-text"><strong>Don's Plumbing</strong><span>Lecanto · Citrus County</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service Area</a>
+      <a href="#quote">Quote</a>
+    </nav>
+    <a class="call-btn" href="tel:+13527465807" aria-label="Call Don's Plumbing at 352-746-5807">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+      <span class="call-num">352-746-5807</span><span aria-hidden="true">Call Don's</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <svg class="blob blob-1" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 8c34 0 66 18 82 46 15 27 12 62-6 90-19 29-52 48-86 47C55 190 24 168 11 136-1 105 6 68 28 42 46 21 72 8 100 8z" fill="#f59e0b"/></svg>
+    <svg class="blob blob-2" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 8c34 0 66 18 82 46 15 27 12 62-6 90-19 29-52 48-86 47C55 190 24 168 11 136-1 105 6 68 28 42 46 21 72 8 100 8z" fill="#274b63"/></svg>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow reveal in"><span class="stars" aria-hidden="true">★★★★★</span> 4.7 stars <span class="dot" aria-hidden="true"></span> 46 Angi reviews <span class="dot" aria-hidden="true"></span> Lecanto, FL</span>
+          <h1>Plumbing trouble?<br>Just <span class="hl">call Don's.<svg viewBox="0 0 220 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9c50-6 140-7 214-3" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
+          <p class="hero-sub">Friendly, local plumbing help for homes across <strong>Lecanto and Citrus County</strong> — the kind of service where you talk to a real neighbor, get a straight answer, and know who to call next time something drips, clogs, or quits.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="tel:+13527465807">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+              Call 352-746-5807
+            </a>
+            <a class="btn btn-slate" href="#quote">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              Get a Quote
+            </a>
+          </div>
+          <p class="hero-note">Prefer email? Write to <a href="mailto:donsplumbingofcitruscounty@gmail.com">donsplumbingofcitruscounty@gmail.com</a> — tell us what's going on and how to reach you.</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="panel-main">
+            <svg class="panel-art" viewBox="0 0 460 420" preserveAspectRatio="xMidYMid slice">
+              <circle cx="360" cy="70" r="120" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="2"/>
+              <circle cx="360" cy="70" r="82" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="2"/>
+              <path d="M70 330c40-70 90-60 130-110s70-90 150-96" fill="none" stroke="rgba(252,211,77,.55)" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 14"/>
+              <path d="M230 96c26 34 40 56 40 78a40 40 0 1 1-80 0c0-22 14-44 40-78z" fill="rgba(255,255,255,.14)"/>
+              <path d="M230 122c15 20 23 33 23 47a23 23 0 1 1-46 0c0-14 8-27 23-47z" fill="rgba(252,211,77,.85)"/>
+              <g fill="rgba(255,255,255,.5)"><circle cx="96" cy="120" r="4"/><circle cx="130" cy="88" r="3"/><circle cx="70" cy="180" r="3"/><circle cx="392" cy="250" r="4"/><circle cx="350" cy="300" r="3"/></g>
+            </svg>
+          </div>
+          <div class="float-card card-rating">
+            <div class="big">4.7</div>
+            <div class="stars">★★★★★</div>
+            <p>from 46 Angi reviews</p>
+          </div>
+          <div class="float-card card-chips">
+            <p>Common calls</p>
+            <div class="chip-row">
+              <span class="mini-chip">Leaks</span><span class="mini-chip blue">Drains</span>
+              <span class="mini-chip">Water heaters</span><span class="mini-chip blue">Fixtures</span>
+            </div>
+          </div>
+          <div class="float-card card-contact">
+            <h3>Talk to Don's</h3>
+            <p>Call for the fastest answer, or send the details by email.</p>
+            <a class="contact-line" href="tel:+13527465807">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="#c2410c"/></svg>
+              352-746-5807
+            </a>
+            <a class="contact-line" href="mailto:donsplumbingofcitruscounty@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4z" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/></svg>
+              donsplumbingofcitruscounty@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust reveal">
+        <div class="trust-in">
+          <div class="trust-item"><div class="num">4.7 ★</div><div class="lbl">Angi rating</div></div>
+          <div class="trust-item"><div class="num">46</div><div class="lbl">Angi reviews</div></div>
+          <div class="trust-item"><div class="num">Lecanto</div><div class="lbl">Home base, Citrus County</div></div>
+          <div class="trust-item"><div class="num">1 call</div><div class="lbl">To a local plumber — 352-746-5807</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">What we do</span>
+        <h2>Everyday plumbing, <span class="accent">done right</span></h2>
+        <p class="lead">From a dripping faucet to a water heater that's given up — call Don's, describe what's happening, and we'll talk through the fix before any work begins.</p>
+      </div>
+      <div class="grid-3">
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.5 6.5a4.2 4.2 0 0 1 5.7-3.9L17 5.8l3.2 3.2 3.2-3.2a4.2 4.2 0 0 1-5.5 4.9L9.4 19.2a2.15 2.15 0 0 1-3-3l8.5-8.5a4.2 4.2 0 0 1-.4-1.2z" stroke="#c2410c" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <h3>Plumbing Repairs</h3>
+          <p>Leaks, running toilets, low pressure, mystery noises — the everyday problems that shouldn't wait, fixed with a clear explanation first.</p>
+          <a href="tel:+13527465807">Call about a repair →</a>
+        </article>
+        <article class="svc reveal d1">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c3.2 4.6 6 8 6 11.2a6 6 0 1 1-12 0C6 11 8.8 7.6 12 3z" stroke="#274b63" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.8" stroke="#274b63" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Water Heaters</h3>
+          <p>Lukewarm showers or a tank that's leaking? Ask Don's about repair and replacement options for your home.</p>
+          <a href="tel:+13527465807">Ask about water heaters →</a>
+        </article>
+        <article class="svc reveal d2">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5c5 0 5 4 10 4s5 4 6 7" stroke="#c2410c" stroke-width="1.8" stroke-linecap="round"/><path d="M4 12c4 0 4 3 8 3" stroke="#c2410c" stroke-width="1.8" stroke-linecap="round" opacity=".55"/><circle cx="5" cy="19" r="1.6" fill="#c2410c"/><circle cx="12" cy="19" r="1.6" fill="#c2410c" opacity=".55"/></svg></div>
+          <h3>Drain Cleaning</h3>
+          <p>Slow kitchen sink, gurgling tub, or a drain that's stopped completely — get water moving again.</p>
+          <a href="tel:+13527465807">Clear a drain →</a>
+        </article>
+        <article class="svc reveal">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 21v-6a4 4 0 0 1 4-4h2V7" stroke="#274b63" stroke-width="1.8" stroke-linecap="round"/><path d="M9 7h6M12 7V4" stroke="#274b63" stroke-width="1.8" stroke-linecap="round"/><path d="M15 11c1.6 2.2 2.5 3.7 2.5 5a2.5 2.5 0 1 1-5 0c0-1.3.9-2.8 2.5-5z" fill="#274b63" opacity=".25"/></svg></div>
+          <h3>Faucets &amp; Fixtures</h3>
+          <p>New faucets, toilets, sinks, and shower fixtures installed cleanly — a small upgrade that makes the whole room feel new.</p>
+          <a href="tel:+13527465807">Plan an install →</a>
+        </article>
+        <article class="svc reveal d1">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 9h9a3 3 0 0 1 3 3v9" stroke="#c2410c" stroke-width="1.8" stroke-linecap="round"/><path d="M3 15h6" stroke="#c2410c" stroke-width="1.8" stroke-linecap="round" opacity=".55"/><path d="M18.5 3.5 21 6l-2.5 2.5L16 6z" fill="#c2410c" opacity=".3"/></svg></div>
+          <h3>Pipe &amp; Leak Repair</h3>
+          <p>A small leak rarely stays small. Get it found and fixed before it turns into water damage and a much bigger bill.</p>
+          <a href="tel:+13527465807">Fix a leak →</a>
+        </article>
+        <article class="svc reveal d2">
+          <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m4 11 8-7 8 7v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z" stroke="#274b63" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <h3>Kitchen &amp; Bath Updates</h3>
+          <p>Updating a kitchen or bathroom? Talk to Don's about the plumbing side of your project, from rough-in to final hookup.</p>
+          <a href="mailto:donsplumbingofcitruscounty@gmail.com">Email your project →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">How it works</span>
+        <h2 id="how-title">Three easy steps to fixed</h2>
+        <p class="lead">No phone trees, no call centers. Just a local plumber, a straight conversation, and work you can feel good about.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step-num" aria-hidden="true">1</div>
+          <h3>Call or email Don's</h3>
+          <p>Ring <a href="tel:+13527465807">352-746-5807</a> or email <a href="mailto:donsplumbingofcitruscounty@gmail.com">donsplumbingofcitruscounty@gmail.com</a> and tell us what's going on at your place.</p>
+        </article>
+        <article class="step reveal d1">
+          <div class="step-num" aria-hidden="true">2</div>
+          <h3>Talk through the fix</h3>
+          <p>We'll ask a few questions, look at the problem, and explain your options in plain language — so you can decide with confidence.</p>
+        </article>
+        <article class="step reveal d2">
+          <div class="step-num" aria-hidden="true">3</div>
+          <h3>Relax, it's handled</h3>
+          <p>The work gets done, the area gets cleaned up, and you get your home back — water flowing the way it should.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why">
+    <div class="wrap why-grid">
+      <div class="why-visual reveal">
+        <div class="why-card">
+          <div class="avatar-row">
+            <svg class="avatar" viewBox="0 0 120 120" aria-hidden="true">
+              <defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs>
+              <circle cx="60" cy="60" r="56" fill="url(#lg2)"/>
+              <circle cx="60" cy="60" r="56" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 9" opacity=".7"/>
+              <circle cx="60" cy="47" r="17" fill="#fff"/>
+              <path d="M28 96c6-17 18-25 32-25s26 8 32 25c-9 6-20 9-32 9s-23-3-32-9z" fill="#fff"/>
+              <path d="M43 40a17 17 0 0 1 34 0l-4 2a13 13 0 0 0-26 0z" fill="#274b63"/>
+              <path d="M92 24c4 5.4 6.4 9.2 6.4 12.6a6.4 6.4 0 1 1-12.8 0C85.6 33.2 88 29.4 92 24z" fill="#274b63"/>
+            </svg>
+            <div>
+              <h3>Hi, we're Don's.</h3>
+              <p>Your Lecanto neighbors in plumbing</p>
+            </div>
+          </div>
+          <div class="why-quote">"When you call Don's, you're not calling a big out-of-town outfit — you're calling <strong>local folks who live and work right here in Citrus County</strong> and want to earn your next call, too."</div>
+          <div class="why-badges">
+            <span class="why-badge">★ 4.7 on Angi</span>
+            <span class="why-badge">46 Angi reviews</span>
+            <span class="why-badge">Based in Lecanto, FL</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <span class="kicker">Why homeowners call us</span>
+        <h2>A plumber who treats your home <span class="accent">like a neighbor's</span></h2>
+        <p class="lead">Good plumbing is only half the job. The other half is showing up friendly, explaining things clearly, and leaving your place tidy.</p>
+        <ul class="check-list">
+          <li>
+            <span class="check-ico"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span><strong>Easy to reach</strong><span>One tap to call from your phone, or send the details by email whenever it suits you.</span></span>
+          </li>
+          <li>
+            <span class="check-ico"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span><strong>Straight answers</strong><span>Your options explained in plain language before work starts — no pressure, no jargon.</span></span>
+          </li>
+          <li>
+            <span class="check-ico"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span><strong>Respect for your home</strong><span>Clean, careful work — because it's your kitchen, your bathroom, your home.</span></span>
+          </li>
+          <li>
+            <span class="check-ico"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span><strong>Truly local</strong><span>Based in Lecanto and serving communities across Citrus County.</span></span>
+          </li>
+        </ul>
+        <a class="btn btn-primary" href="tel:+13527465807">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+          Call Don's — 352-746-5807
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker">Reviews</span>
+        <h2>Rated <span class="accent">4.7 stars</span> by your neighbors</h2>
+        <p class="lead">Don's Plumbing holds a 4.7-star rating across 46 reviews on Angi — real feedback from real Citrus County homeowners.</p>
+      </div>
+      <div class="review-grid">
+        <div class="score-card reveal">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="score-num">4.7</div>
+          <p>Average rating from <strong>46 Angi reviews</strong> for Don's Plumbing of Citrus County.</p>
+          <a class="btn" href="tel:+13527465807">Experience it yourself — call Don's</a>
+        </div>
+        <div class="review-notes">
+          <article class="note-card reveal d1">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <h3>Why the rating matters</h3>
+            <p>Anyone can say they're great. A 4.7-star average across 46 Angi reviews means homeowners kept saying it for us — job after job, home after home.</p>
+          </article>
+          <article class="note-card reveal d2">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <h3>Choosing a plumber with confidence</h3>
+            <p>When something's leaking, you don't have time to gamble. Start with a local plumber your neighbors have already rated — then make one call and get it handled.</p>
+          </article>
+          <article class="note-card reveal d3">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <h3>Had Don's out recently?</h3>
+            <p>Happy with the work? A quick review on Angi helps the next Lecanto homeowner find a plumber they can trust. Thank you for supporting local.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA -->
+  <section id="area">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker">Service area</span>
+        <h2>Proudly serving <span class="accent">Citrus County</span></h2>
+        <p class="lead">Based in Lecanto, Don's Plumbing helps homeowners in communities all around the county.</p>
+      </div>
+      <div class="area-chips reveal">
+        <span class="area-chip home"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#c2410c"/></svg>Lecanto</span>
+        <span class="area-chip">Beverly Hills</span>
+        <span class="area-chip">Crystal River</span>
+        <span class="area-chip">Homosassa</span>
+        <span class="area-chip">Inverness</span>
+        <span class="area-chip">Citrus Springs</span>
+        <span class="area-chip">Hernando</span>
+        <span class="area-chip">Floral City</span>
+        <span class="area-chip">Pine Ridge</span>
+        <span class="area-chip">Sugarmill Woods</span>
+      </div>
+      <p class="area-note reveal">Don't see your town, or not sure if you're in range? <a href="tel:+13527465807">Call 352-746-5807</a> or <a href="mailto:donsplumbingofcitruscounty@gmail.com">email us</a> and ask — we're happy to help you figure it out.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section aria-labelledby="faq-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker">Good questions</span>
+        <h2 id="faq-title">Before you call</h2>
+      </div>
+      <div class="faq-wrap">
+        <details class="reveal">
+          <summary>What's the fastest way to reach Don's?<span class="chev"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#9a3412" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
+          <div class="faq-body">Calling is fastest: <a href="tel:+13527465807">352-746-5807</a>. If you'd rather write it out — or it's after hours — email <a href="mailto:donsplumbingofcitruscounty@gmail.com">donsplumbingofcitruscounty@gmail.com</a> with a description of the problem and the best number to reach you.</div>
+        </details>
+        <details class="reveal">
+          <summary>What should I tell you when I call?<span class="chev"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#9a3412" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
+          <div class="faq-body">Where the problem is (kitchen, bathroom, water heater…), what it's doing (leaking, clogged, no hot water), and when it started. Photos help too if you're emailing. The more we know up front, the better we can help.</div>
+        </details>
+        <details class="reveal">
+          <summary>Do you serve my town?<span class="chev"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#9a3412" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
+          <div class="faq-body">Don's is based in Lecanto and serves communities across Citrus County, including Beverly Hills, Crystal River, Homosassa, and Inverness. If you're nearby and unsure, just <a href="tel:+13527465807">call and ask</a>.</div>
+        </details>
+        <details class="reveal">
+          <summary>Can I get a quote before committing?<span class="chev"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#9a3412" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
+          <div class="faq-body">Yes — reach out by phone or email, describe the job, and we'll talk through what it involves. Some jobs need a look in person before a firm number, and we'll tell you that up front.</div>
+        </details>
+        <details class="reveal">
+          <summary>What if it's urgent — like water where it shouldn't be?<span class="chev"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="#9a3412" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
+          <div class="faq-body">If you can, shut off the water to the fixture — or the main shutoff — to limit damage, then <a href="tel:+13527465807">call Don's at 352-746-5807</a> right away and tell us what's happening.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-sec" id="quote">
+    <div class="wrap quote-grid">
+      <div class="quote-side reveal">
+        <span class="kicker">Request a quote</span>
+        <h2>Tell Don's what's <span class="accent">going on</span></h2>
+        <p class="lead">A drip, a clog, a cold shower, a bathroom refresh — share a few details and we'll take it from there. For anything urgent, calling is always fastest.</p>
+        <div class="contact-card">
+          <h3>Prefer to reach out directly?</h3>
+          <p>Call for the quickest answer, or email the details (photos welcome) and we'll get back to you.</p>
+          <a class="contact-line" href="tel:+13527465807">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+            352-746-5807
+          </a>
+          <a class="contact-line" href="mailto:donsplumbingofcitruscounty@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            donsplumbingofcitruscounty@gmail.com
+          </a>
+        </div>
+      </div>
+      <div class="form-card reveal d1">
+        <h3>Request my quote</h3>
+        <p>Takes about a minute. Fields marked with your contact details help us reply.</p>
+        <form id="quote-form" novalidate>
+          <div class="form-row">
+            <label>Your name
+              <input type="text" name="name" autocomplete="name" placeholder="e.g. Jamie Smith" required>
+            </label>
+            <label>Phone number
+              <input type="tel" name="phone" autocomplete="tel" placeholder="(352) 555-0123" required>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Email (optional)
+              <input type="email" name="email" autocomplete="email" placeholder="you@example.com">
+            </label>
+            <label>Your town
+              <select name="town">
+                <option>Lecanto</option><option>Beverly Hills</option><option>Crystal River</option>
+                <option>Homosassa</option><option>Inverness</option><option>Citrus Springs</option>
+                <option>Hernando</option><option>Floral City</option><option>Somewhere else in Citrus County</option>
+              </select>
+            </label>
+          </div>
+          <label>What do you need help with?
+            <select name="service">
+              <option>Plumbing repair</option><option>Water heater</option><option>Drain cleaning</option>
+              <option>Faucet / fixture installation</option><option>Pipe or leak repair</option>
+              <option>Kitchen / bath update</option><option>Something else</option>
+            </select>
+          </label>
+          <label>How can we help?
+            <textarea name="details" placeholder="Briefly describe the problem — where it is, what it's doing, and when it started."></textarea>
+          </label>
+          <div class="form-done" id="form-done" role="status"></div>
+          <button class="btn btn-primary submit-btn" type="submit">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m4 12 16-7-5 16-3.5-6.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Request My Quote
+          </button>
+          <p class="form-note">Demo form — it doesn't send anything yet. To reach Don's today, call <a href="tel:+13527465807">352-746-5807</a> or email <a href="mailto:donsplumbingofcitruscounty@gmail.com">donsplumbingofcitruscounty@gmail.com</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <div class="final-cta">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>Water where it shouldn't be? Don't wait on it.</h2>
+        <p>One call to a friendly local plumber rated 4.7 stars on Angi — and you're on your way to fixed.</p>
+        <div class="cta-row">
+          <a class="btn btn-white" href="tel:+13527465807">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+            Call 352-746-5807
+          </a>
+          <a class="btn btn-outline-w" href="mailto:donsplumbingofcitruscounty@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Email Don's
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" aria-label="Don's Plumbing — back to top">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <defs><linearGradient id="lg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs>
+            <path d="M32 3c8 0 15 3.4 20 8.6C57.4 17 60 24 59.4 31.6 58.6 42 51 51 41.6 56.4 38.6 58.1 35.4 59 32 59s-6.6-.9-9.6-2.6C13 51 5.4 42 4.6 31.6 4 24 6.6 17 12 11.6 17 6.4 24 3 32 3z" fill="url(#lg3)"/>
+            <text x="32" y="43" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="30" font-weight="800" fill="#fff">D</text>
+            <path d="M47 12c2.6 3.4 4 5.8 4 8a4 4 0 1 1-8 0c0-2.2 1.4-4.6 4-8z" fill="#fff" opacity=".92"/>
+          </svg>
+          <span class="logo-text"><strong>Don's Plumbing</strong><span>Lecanto · Citrus County</span></span>
+        </a>
+        <p>Friendly local plumbing for Lecanto and Citrus County homes — rated 4.7 stars from 46 Angi reviews. Plumbing trouble? Just call Don's.</p>
+      </div>
+      <nav aria-label="Footer navigation" style="margin:0;display:block">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#area">Service Area</a></li>
+          <li><a href="#quote">Request a Quote</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h3>Get in touch</h3>
+        <a href="tel:+13527465807">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="#f59e0b"/></svg>
+          352-746-5807
+        </a>
+        <a href="mailto:donsplumbingofcitruscounty@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="#f59e0b" stroke-width="2" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" stroke="#f59e0b" stroke-width="2" stroke-linejoin="round"/></svg>
+          donsplumbingofcitruscounty@gmail.com
+        </a>
+        <p style="margin:10px 0 0">Lecanto, FL — serving Citrus County</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Don's Plumbing · Lecanto, Florida</span>
+      <span>Demo concept — not the official website.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="m-call" href="tel:+13527465807">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="currentColor"/></svg>
+    Call Don's
+  </a>
+  <a class="m-mail" href="mailto:donsplumbingofcitruscounty@gmail.com">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    Email Us
+  </a>
+</div>
+
+<script>
+(function(){
+  // Scroll reveal
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // FAQ: one open at a time
+  var faqs = document.querySelectorAll('.faq-wrap details');
+  faqs.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open) faqs.forEach(function(o){ if (o !== d) o.open = false; });
+    });
+  });
+
+  // Demo quote form (front-end only — does not submit anywhere)
+  var form = document.getElementById('quote-form');
+  var done = document.getElementById('form-done');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = form.elements.name.value.trim();
+    var phone = form.elements.phone.value.trim();
+    if (!name || !phone) {
+      done.innerHTML = 'Please add your name and phone number so Don\u2019s can reach you — or just call <a href="tel:+13527465807">352-746-5807</a>.';
+      done.classList.add('show');
+      return;
+    }
+    done.innerHTML = 'Thanks, ' + name.replace(/[<>&"]/g,'') + '! This is a demo form, so nothing was sent. To reach Don\u2019s today, call <a href="tel:+13527465807">352-746-5807</a> or email <a href="mailto:donsplumbingofcitruscounty@gmail.com">donsplumbingofcitruscounty@gmail.com</a>.';
+    done.classList.add('show');
+    done.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+})();
+</script>
+</body>
+</html>

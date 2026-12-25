@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Demos by Muhammad — Plumbing & HVAC</title>
+<meta name="description" content="Premium demo homepages prepared for five Florida plumbing and HVAC businesses: CDS Plumbing, Ponds Heating and Cooling, Charlie's Plumbing, Don's Plumbing, and Aces Drain.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0b1220;--muted:#5b6b82;--bg:#f4f7fb;--card:#fff;--radius:22px;--shadow:0 18px 45px -18px rgba(11,25,55,.28)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  a{text-decoration:none;color:inherit}
+  .hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:84px 24px 72px;
+    background:radial-gradient(720px 420px at 12% -10%,rgba(56,189,248,.55),transparent 60%),
+    radial-gradient(720px 460px at 88% 0%,rgba(251,191,36,.38),transparent 60%),
+    radial-gradient(900px 600px at 50% 120%,rgba(37,99,235,.5),transparent 62%),
+    linear-gradient(150deg,#06182e 0%,#0a2a52 55%,#0b3a6e 100%)}
+  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;
+    background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
+    background-size:56px 56px;
+    -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,#000 30%,transparent 78%);
+            mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,#000 30%,transparent 78%)}
+  .hero>*{position:relative;z-index:1}
+  .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 16px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.08);backdrop-filter:blur(6px)}
+  h1{font-family:Sora,Inter,system-ui,sans-serif;font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.08;letter-spacing:-.02em;margin:26px auto 16px;max-width:820px}
+  h1 .grad{background:linear-gradient(92deg,#7dd3fc,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{max-width:640px;margin:0 auto;color:#c9d9ee;font-size:1.06rem}
+  .stats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:38px}
+  .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:14px 22px;backdrop-filter:blur(8px);min-width:140px}
+  .stat b{display:block;font-family:Sora,Inter,sans-serif;font-size:1.45rem}
+  .stat span{font-size:.8rem;color:#a9c2de;letter-spacing:.04em;text-transform:uppercase;font-weight:600}
+  main{max-width:1160px;margin:0 auto;padding:56px 22px 30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:26px}
+  .card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;opacity:0;transform:translateY(26px)}
+  .card.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.25,1),box-shadow .35s}
+  .card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -20px rgba(11,25,55,.4)}
+  .thumb{height:168px;position:relative;display:flex;align-items:flex-end;padding:20px;color:#fff;overflow:hidden}
+  .thumb::before{content:"";position:absolute;inset:0;opacity:.22;background-image:radial-gradient(rgba(255,255,255,.8) 1.4px,transparent 1.5px);background-size:20px 20px}
+  .thumb .mark{position:absolute;top:18px;left:20px;width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+  .thumb .badge{position:relative;font-size:.8rem;font-weight:700;padding:6px 13px;border-radius:999px;background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px)}
+  .t-cds{background:linear-gradient(135deg,#06182e,#2563eb 62%,#0ea5e9)}
+  .t-ponds{background:linear-gradient(120deg,#0f766e,#06b6d4 55%,#f97316 130%)}
+  .t-charlies{background:linear-gradient(135deg,#123527,#1d5c3f 60%,#b08a3c 135%)}
+  .t-dons{background:linear-gradient(135deg,#7c2d12,#c2410c 55%,#334155 130%)}
+  .t-aces{background:linear-gradient(135deg,#0b0b18,#312e81 60%,#365314 135%)}
+  .body{padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .body h2{font-family:Sora,Inter,sans-serif;font-size:1.32rem;letter-spacing:-.01em}
+  .city{color:var(--muted);font-weight:600;font-size:.9rem;margin-top:-6px}
+  .angle{color:#334155;font-size:.97rem;flex:1}
+  .meta{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:.78rem;font-weight:700;padding:5px 11px;border-radius:999px;background:#eef4fc;color:#1e40af}
+  .chip.warn{background:#fff7e6;color:#92400e}
+  .open{margin-top:8px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;padding:14px 20px;border-radius:14px;color:#fff;background:linear-gradient(92deg,#1d4ed8,#0ea5e9);transition:filter .25s,transform .25s}
+  .open:hover{filter:brightness(1.12);transform:translateY(-2px)}
+  .note{max-width:820px;margin:44px auto 0;background:#fff;border:1px solid #e2eaf5;border-radius:18px;padding:24px 28px;color:#334155;box-shadow:var(--shadow)}
+  .note h3{font-family:Sora,Inter,sans-serif;margin-bottom:8px}
+  footer{text-align:center;color:var(--muted);padding:38px 22px 48px;font-size:.92rem}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{opacity:1;transform:none;transition:none}.card:hover,.open:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="eyebrow">Website Demos by Muhammad</span>
+  <h1>Five businesses. Five websites<br>they <span class="grad">should already have.</span></h1>
+  <p>Fast, professional websites for plumbing & HVAC companies — built by Muhammad. Each demo below is personalized with the business's real name, city, phone number, and verified reviews.</p>
+  <div class="stats">
+    <div class="stat"><b>5</b><span>Demo homepages</span></div>
+    <div class="stat"><b>4.9★</b><span>Average rating*</span></div>
+    <div class="stat"><b>393</b><span>Verified reviews*</span></div>
+    <div class="stat"><b>0</b><span>Working websites today</span></div>
+  </div>
+</header>
+<main>
+  <div class="grid">
+    <article class="card">
+      <div class="thumb t-cds">
+        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fbbf24"/></svg></div>
+        <span class="badge">★★★★★ 5.0 · 64 Google reviews</span>
+      </div>
+      <div class="body">
+        <h2>CDS Plumbing Services</h2>
+        <p class="city">Leesburg, FL · Plumbing</p>
+        <p class="angle">Perfect five-star reputation, but their website is literally a parked “Coming Soon” page. This demo is the working website they're missing.</p>
+        <div class="meta"><span class="chip">Site: Coming Soon page</span><span class="chip warn">Phone only</span></div>
+        <a class="open" href="cds-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb t-ponds">
+        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div>
+        <span class="badge">★★★★★ 4.9 · 193 reviews</span>
+      </div>
+      <div class="body">
+        <h2>Ponds Heating and Cooling</h2>
+        <p class="city">Ocala, FL · HVAC</p>
+        <p class="angle">193 reviews at 4.9 stars, yet their thin website can't even take a quote request. Demo adds a thermostat-style hero and a working quote form layout.</p>
+        <div class="meta"><span class="chip">Site: thin one-pager</span><span class="chip warn">Phone only</span></div>
+        <a class="open" href="ponds-heating-cooling/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb t-charlies">
+        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#e7c873"/></svg></div>
+        <span class="badge">Locally owned · Leesburg, FL</span>
+      </div>
+      <div class="body">
+        <h2>Charlie's Plumbing</h2>
+        <p class="city">Leesburg, FL · Plumbing</p>
+        <p class="angle">Their listed website belongs to a different company in Illinois. This heritage-style demo gives them the correct, proud local presence. No rating claimed — unverified.</p>
+        <div class="meta"><span class="chip">Site: wrong company</span><span class="chip warn">Phone only</span></div>
+        <a class="open" href="charlies-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb t-dons">
+        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fdba74"/></svg></div>
+        <span class="badge">★★★★★ 4.7 · 46 Angi reviews</span>
+      </div>
+      <div class="body">
+        <h2>Don's Plumbing</h2>
+        <p class="city">Lecanto, FL · Plumbing</p>
+        <p class="angle">Warm local business stuck with a dated template site — and a verified email address, making this the easiest first outreach from Pakistan.</p>
+        <div class="meta"><span class="chip">Site: dated template</span><span class="chip">Email verified ✓</span></div>
+        <a class="open" href="dons-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb t-aces">
+        <div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#a3e635"><path d="M12 2c.6 3.9-4.9 6.2-4.9 10a4.4 4.4 0 0 0 3.9 4.4c-.3 1.6-1 2.9-2.1 3.6h6.2c-1.1-.7-1.8-2-2.1-3.6A4.4 4.4 0 0 0 16.9 12C16.9 8.2 11.4 5.9 12 2Z"/></svg></div>
+        <span class="badge">★★★★★ 4.9 · 90 Angi reviews</span>
+      </div>
+      <div class="body">
+        <h2>Aces Drain</h2>
+        <p class="city">Ocala, FL · Drain &amp; Sewer</p>
+        <p class="angle">Drain specialists with a 4.9 Angi reputation and a broken old website. Dark, bold ace-themed demo built for urgent calls.</p>
+        <div class="meta"><span class="chip">Site: broken / thin</span><span class="chip warn">Phone only</span></div>
+        <a class="open" href="aces-drain/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </article>
+  </div>
+  <div class="note">
+    <h3>How to use these demos</h3>
+    <p>Like what you see? A site like this can be finished for your business within a few days, with hosting included and no monthly website-builder fees.</p>
+  </div>
+</main>
+<footer>
+  Website demos by Muhammad · *Average/reviews across the four businesses with verified ratings (CDS, Ponds, Don's, Aces) · Demo concepts — not official websites.
+</footer>
+<script>
+  (function(){
+    var cards=document.querySelectorAll('.card');
+    if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      cards.forEach(function(c){c.classList.add('in')});return;
+    }
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          setTimeout(function(){e.target.classList.add('in')},(Array.prototype.indexOf.call(cards,e.target)%3)*110);
+          io.unobserve(e.target);
+        }
+      });
+    },{threshold:.12});
+    cards.forEach(function(c){io.observe(c)});
+  })();
+</script>
+</body>
+</html>

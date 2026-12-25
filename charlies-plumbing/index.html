@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charlie's Plumbing of Central Florida | Plumber in Leesburg, FL</title>
+<meta name="description" content="Charlie's Plumbing of Central Florida — locally owned plumbing help in Leesburg, FL. Repairs, drains, water heaters, fixtures and installations, with clear communication. Call 352-326-5088.">
+<meta name="theme-color" content="#0d3b2c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green-950:#082a1f;--green-900:#0d3b2c;--green-800:#124734;--green-700:#17604a;--green-600:#1e7a5c;
+  --cream:#faf6ec;--cream-2:#f3ecd9;--paper:#fffdf7;--brass:#b98a2f;--brass-2:#d4af5a;--brass-soft:#efe3c2;
+  --ink:#1c2a24;--muted:#55665d;--line:#e3dcc6;--line-2:#d8e2d9;
+  --shadow:0 18px 45px rgba(8,42,31,.14);--shadow-sm:0 8px 24px rgba(8,42,31,.10);
+  --radius:20px;--max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--brass-2);color:var(--green-950)}
+:focus-visible{outline:3px solid var(--brass-2);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--green-950);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+.wrap{width:min(var(--max),100% - 40px);margin-inline:auto}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:600;margin:0 0 14px;color:var(--green-950)}
+h2 em{font-style:italic;color:var(--green-700)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:800;color:var(--brass);margin:0 0 16px}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--brass);border-radius:2px}
+.lead{color:var(--muted);font-size:1.08rem;max-width:680px;margin:0}
+section{padding:92px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:800;text-decoration:none;font-size:1rem;transition:transform .25s ease,box-shadow .25s ease,background .25s ease;border:2px solid transparent;cursor:pointer}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-brass{background:linear-gradient(180deg,#e3c26e,var(--brass));color:#241a04;box-shadow:0 12px 28px rgba(185,138,47,.35)}
+.btn-brass:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(185,138,47,.42)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn-green{background:var(--green-800);color:#fff;box-shadow:0 12px 28px rgba(13,59,44,.28)}
+.btn-green:hover{background:var(--green-700);transform:translateY(-2px)}
+/* Header */
+header{position:sticky;top:0;z-index:60;background:rgba(250,246,236,.86);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(185,138,47,.28);transition:box-shadow .3s ease}
+header.scrolled{box-shadow:0 10px 32px rgba(8,42,31,.14)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;min-width:0}
+.brand-mark{width:50px;height:50px;flex:none;border-radius:15px;background:linear-gradient(150deg,var(--green-700),var(--green-950));display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(212,175,90,.55),0 8px 18px rgba(8,42,31,.25)}
+.brand-mark svg{width:30px;height:30px}
+.brand-name{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:1.28rem;color:var(--green-950);line-height:1.05;white-space:nowrap}
+.brand-sub{display:block;font-family:Inter,system-ui,sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-top:3px;white-space:nowrap}
+nav.main{display:flex;gap:28px}
+nav.main a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--green-900);position:relative;padding:6px 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--brass);transition:width .3s ease}
+nav.main a:hover::after{width:100%}
+.header-call{display:inline-flex;align-items:center;gap:9px;background:var(--green-900);color:#fff;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:999px;white-space:nowrap;box-shadow:0 10px 22px rgba(13,59,44,.28);transition:transform .25s ease,background .25s ease}
+.header-call:hover{background:var(--green-700);transform:translateY(-1px)}
+.header-call svg{width:17px;height:17px}
+.header-call small{display:block;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-2);font-weight:700;line-height:1}
+/* Hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:
+  radial-gradient(900px 520px at 88% -10%,rgba(212,175,90,.34),transparent 60%),
+  radial-gradient(700px 500px at -10% 110%,rgba(30,122,92,.55),transparent 60%),
+  linear-gradient(155deg,var(--green-950) 0%,var(--green-900) 52%,var(--green-800) 100%)}
+.hero-pattern{position:absolute;inset:0;opacity:.5;pointer-events:none}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.18));pointer-events:none}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:86px 0 96px}
+.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(212,175,90,.6);background:rgba(212,175,90,.13);color:#f2dfae;padding:8px 15px;border-radius:999px;font-weight:700;font-size:.86rem;letter-spacing:.02em}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--brass-2);box-shadow:0 0 0 4px rgba(212,175,90,.22)}
+h1{font-size:clamp(2.9rem,6.4vw,5rem);font-weight:600;margin:24px 0 20px;color:#fffdf4}
+h1 em{font-style:italic;color:var(--brass-2)}
+.hero-sub{font-size:1.16rem;color:#dcebe0;max-width:560px;margin:0}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-note{margin-top:18px;color:#b9d2c2;font-size:.93rem}
+.trust{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.16);background:rgba(8,42,31,.35);backdrop-filter:blur(8px)}
+.trust-in{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:22px 0}
+.trust-item{display:flex;gap:13px;align-items:flex-start;padding:4px 14px}
+.trust-item + .trust-item{border-left:1px solid rgba(255,255,255,.14)}
+.trust-item svg{width:26px;height:26px;flex:none;margin-top:2px}
+.trust-item strong{display:block;color:#fff;font-size:.98rem}
+.trust-item span{color:#bcd4c4;font-size:.88rem;line-height:1.45;display:block}
+/* Hero visual panel */
+.hero-visual{position:relative}
+.panel-main{position:relative;background:linear-gradient(165deg,#fffdf7,#f6efdb);color:var(--ink);border-radius:28px;padding:30px;box-shadow:0 34px 70px rgba(0,0,0,.38),inset 0 0 0 1px rgba(185,138,47,.35)}
+.panel-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.panel-kicker{text-transform:uppercase;letter-spacing:.15em;font-size:.7rem;font-weight:800;color:var(--brass)}
+.panel-title{font-family:Fraunces,Georgia,serif;font-size:1.65rem;font-weight:600;color:var(--green-950);line-height:1.15;margin-top:6px}
+.pin-badge{width:58px;height:58px;flex:none;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2a8a68,var(--green-900));display:grid;place-items:center;box-shadow:0 12px 24px rgba(13,59,44,.35),inset 0 0 0 2px rgba(212,175,90,.6)}
+.pin-badge svg{width:28px;height:28px}
+.map-art{margin:22px 0 6px;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.mini{background:#fff;border:1px solid var(--line-2);border-radius:16px;padding:15px 16px;display:flex;gap:11px;align-items:center;transition:transform .25s ease,box-shadow .25s ease}
+.mini:hover{transform:translateY(-3px);box-shadow:var(--shadow-sm)}
+.mini .ic{width:38px;height:38px;flex:none;border-radius:11px;background:var(--cream-2);display:grid;place-items:center}
+.mini .ic svg{width:21px;height:21px}
+.mini strong{font-size:.92rem;color:var(--green-950);display:block;line-height:1.25}
+.mini span{font-size:.8rem;color:var(--muted)}
+.panel-call{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--green-900);color:#fff;border-radius:16px;padding:16px 18px;text-decoration:none;transition:background .25s ease}
+.panel-call:hover{background:var(--green-700)}
+.panel-call small{display:block;color:#bcd4c4;font-size:.78rem}
+.panel-call strong{font-size:1.18rem;letter-spacing:.01em}
+.panel-call .arrow{width:40px;height:40px;flex:none;border-radius:50%;background:var(--brass);display:grid;place-items:center;color:#241a04;font-weight:900}
+.float-chip{position:absolute;z-index:3;background:#fffdf7;color:var(--green-950);border:1px solid rgba(185,138,47,.45);border-radius:999px;padding:10px 16px;font-weight:800;font-size:.86rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:8px}
+.float-chip svg{width:17px;height:17px}
+.chip-a{top:-18px;left:-14px;animation:floaty 6s ease-in-out infinite}
+.chip-b{bottom:-18px;right:22px;animation:floaty 7s ease-in-out infinite reverse}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+/* Services */
+.services{background:linear-gradient(180deg,var(--cream),#fffdf7)}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px;position:relative;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--brass),var(--brass-2));transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:rgba(185,138,47,.5)}
+.card:hover::before{transform:scaleX(1)}
+.card .ic{width:58px;height:58px;border-radius:17px;background:linear-gradient(150deg,var(--green-800),var(--green-950));display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(212,175,90,.5),0 10px 20px rgba(13,59,44,.22);margin-bottom:20px}
+.card .ic svg{width:29px;height:29px}
+.card h3{font-size:1.32rem;font-weight:600;color:var(--green-950);margin:0 0 9px}
+.card p{color:var(--muted);margin:0 0 16px;font-size:.97rem}
+.card a{font-weight:800;color:var(--green-700);text-decoration:none;font-size:.93rem}
+.card a:hover{color:var(--brass);text-decoration:underline}
+/* Steps */
+.steps{background:var(--green-950);color:#e7f0e8;position:relative;overflow:hidden}
+.steps::before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(212,175,90,.18),transparent 65%);right:-220px;top:-260px}
+.steps h2{color:#fffdf4}.steps .lead{color:#bcd4c4}
+.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
+.step{background:rgba(255,255,255,.05);border:1px solid rgba(212,175,90,.3);border-radius:var(--radius);padding:32px;transition:transform .3s ease,background .3s ease}
+.step:hover{transform:translateY(-6px);background:rgba(255,255,255,.085)}
+.step-num{font-family:Fraunces,Georgia,serif;font-size:3rem;font-weight:600;color:transparent;-webkit-text-stroke:1.5px var(--brass-2);line-height:1;margin-bottom:18px}
+.step h3{color:#fff;font-size:1.35rem;font-weight:600;margin:0 0 9px}
+.step p{color:#c3d8c9;margin:0;font-size:.97rem}
+/* Why us */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.why-visual{position:relative;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,var(--green-800),var(--green-950));min-height:480px;box-shadow:var(--shadow)}
+.why-visual svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.why-card{position:absolute;left:24px;right:24px;bottom:24px;background:rgba(255,253,247,.96);border-radius:18px;padding:20px 22px;display:flex;gap:15px;align-items:center;box-shadow:var(--shadow)}
+.why-card .ic{width:48px;height:48px;flex:none;border-radius:14px;background:var(--brass-soft);display:grid;place-items:center}
+.why-card .ic svg{width:26px;height:26px}
+.why-card strong{color:var(--green-950);display:block}
+.why-card span{color:var(--muted);font-size:.9rem}
+.check-list{list-style:none;padding:0;margin:30px 0 34px;display:grid;gap:18px}
+.check-list li{display:flex;gap:15px;align-items:flex-start}
+.check-list .tick{width:30px;height:30px;flex:none;border-radius:50%;background:var(--green-800);display:grid;place-items:center;margin-top:2px;box-shadow:inset 0 0 0 1px rgba(212,175,90,.55)}
+.check-list .tick svg{width:15px;height:15px}
+.check-list strong{color:var(--green-950);display:block;font-size:1.02rem}
+.check-list span{color:var(--muted);font-size:.95rem}
+/* Promise */
+.promise{background:linear-gradient(180deg,#fffdf7,var(--cream-2))}
+.promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.promise-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;text-align:left;box-shadow:var(--shadow-sm);transition:transform .3s ease,box-shadow .3s ease}
+.promise-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.promise-card .ic{width:54px;height:54px;border-radius:50%;background:var(--brass-soft);display:grid;place-items:center;margin-bottom:19px}
+.promise-card .ic svg{width:27px;height:27px}
+.promise-card h3{font-size:1.3rem;font-weight:600;color:var(--green-950);margin:0 0 9px}
+.promise-card p{color:var(--muted);margin:0;font-size:.97rem}
+.promise-quote{margin-top:26px;background:var(--green-900);color:#f4ecd4;border-radius:var(--radius);padding:36px 40px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.promise-quote p{font-family:Fraunces,Georgia,serif;font-size:clamp(1.35rem,2.6vw,1.8rem);font-style:italic;margin:0;max-width:760px;line-height:1.35}
+/* Area */
+.area-in{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:11px;margin-top:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line-2);color:var(--green-900);font-weight:700;font-size:.93rem;padding:11px 17px;border-radius:999px;transition:all .25s ease;cursor:default}
+.chip svg{width:14px;height:14px}
+.chip:hover{background:var(--green-900);color:#fff;border-color:var(--green-900);transform:translateY(-2px)}
+.chip.home{background:var(--brass-soft);border-color:rgba(185,138,47,.55);color:#5c430c}
+.area-map{border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#eef3e6}
+/* FAQ */
+.faq{background:#fffdf7}
+.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.faq-item{border:1px solid var(--line);border-radius:16px;background:var(--paper);margin-bottom:13px;overflow:hidden;transition:border-color .25s ease,box-shadow .25s ease}
+.faq-item.open{border-color:rgba(185,138,47,.6);box-shadow:var(--shadow-sm)}
+.faq-q{width:100%;background:none;border:0;font:inherit;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;font-weight:800;color:var(--green-950);cursor:pointer;font-size:1rem}
+.faq-q .plus{width:32px;height:32px;flex:none;border-radius:50%;background:var(--cream-2);display:grid;place-items:center;font-size:1.15rem;color:var(--brass);transition:transform .35s ease,background .35s ease}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brass);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-a p{margin:0;padding:0 22px 21px;color:var(--muted);font-size:.97rem}
+/* Quote */
+.quote{background:linear-gradient(180deg,var(--cream),var(--cream-2))}
+.quote-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:start}
+.quote-side .phone-card{margin-top:30px;background:var(--green-900);color:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.quote-side .phone-card small{text-transform:uppercase;letter-spacing:.14em;font-size:.7rem;font-weight:800;color:var(--brass-2)}
+.quote-side .phone-card a.num{font-family:Fraunces,Georgia,serif;font-size:2.1rem;font-weight:700;color:#fff;text-decoration:none;display:block;margin:6px 0 4px}
+.quote-side .phone-card a.num:hover{color:var(--brass-2)}
+.quote-side .phone-card p{color:#bcd4c4;margin:0;font-size:.94rem}
+.form-card{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.form-card::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--green-800),var(--brass),var(--green-800))}
+.form-card h3{font-size:1.6rem;font-weight:600;color:var(--green-950);margin:4px 0 6px}
+.form-card>p{color:var(--muted);margin:0 0 24px;font-size:.95rem}
+form{display:grid;gap:16px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-weight:700;font-size:.9rem;color:var(--green-950);display:grid;gap:7px}
+input,select,textarea{width:100%;padding:14px 15px;border:1.5px solid #d9d2ba;border-radius:12px;font:inherit;font-size:.98rem;background:#fff;color:var(--ink);transition:border-color .25s ease,box-shadow .25s ease}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brass);box-shadow:0 0 0 4px rgba(212,175,90,.22)}
+textarea{resize:vertical;min-height:104px}
+.form-note{font-size:.85rem;color:var(--muted);margin:0;text-align:center}
+.form-msg{display:none;background:var(--cream-2);border:1px solid rgba(185,138,47,.5);color:#5c430c;border-radius:12px;padding:14px 16px;font-size:.93rem;font-weight:600}
+.form-msg.show{display:block}
+/* Final CTA */
+.final{padding:0 0 92px;background:var(--cream-2)}
+.final-band{position:relative;overflow:hidden;border-radius:32px;background:radial-gradient(700px 360px at 90% 0%,rgba(212,175,90,.35),transparent 60%),linear-gradient(150deg,var(--green-950),var(--green-800));color:#fff;padding:64px 56px;text-align:center;box-shadow:var(--shadow)}
+.final-band h2{color:#fffdf4;max-width:720px;margin-inline:auto}
+.final-band p{color:#c9ddcf;max-width:600px;margin:0 auto 32px;font-size:1.05rem}
+.final-band .hero-cta{justify-content:center;margin-top:0}
+/* Footer */
+footer{background:var(--green-950);color:#c9ddcf;padding:70px 0 110px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px}
+footer .brand-name{color:#fffdf4}
+footer p{font-size:.94rem;color:#a9c3b2;max-width:380px}
+footer h4{text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;color:var(--brass-2);margin:6px 0 16px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+footer ul a{text-decoration:none;color:#d7e6da;font-size:.95rem}
+footer ul a:hover{color:var(--brass-2);text-decoration:underline}
+.footer-phone{font-family:Fraunces,Georgia,serif;font-size:1.5rem;font-weight:700;color:#fff;text-decoration:none}
+.footer-phone:hover{color:var(--brass-2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:48px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.87rem;color:#8fae9a}
+.demo-note{color:#cbbd8f;font-weight:600}
+/* Mobile call bar */
+.mobile-bar{display:none}
+/* Reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+/* Responsive */
+@media(max-width:1020px){
+  nav.main{display:none}
+  .hero-in{grid-template-columns:1fr;gap:64px;padding:64px 0 80px}
+  .hero-visual{max-width:560px}
+  .grid,.step-grid,.promise-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid,.area-in,.faq-grid,.quote-grid{grid-template-columns:1fr;gap:44px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  section{padding:64px 0}
+  .wrap{width:calc(100% - 32px)}
+  .brand-name{font-size:1.05rem}.brand-sub{font-size:.6rem}
+  .brand-mark{width:44px;height:44px;border-radius:13px}
+  .header-call{padding:11px 15px;font-size:.92rem}
+  .header-call small{display:none}
+  h1{font-size:2.75rem}
+  .hero-cta .btn{flex:1 1 100%}
+  .trust-in{grid-template-columns:1fr;gap:16px}
+  .trust-item + .trust-item{border-left:0;border-top:1px solid rgba(255,255,255,.14);padding-top:16px}
+  .grid,.step-grid,.promise-grid,.mini-grid,.f-row{grid-template-columns:1fr}
+  .panel-main{padding:24px}
+  .chip-a{left:4px}.chip-b{right:8px}
+  .form-card{padding:28px 22px}
+  .final-band{padding:48px 24px}
+  .promise-quote{padding:30px 24px}
+  .footer-grid{grid-template-columns:1fr}
+  footer{padding-bottom:130px}
+  .mobile-bar{display:flex;align-items:center;justify-content:center;gap:10px;position:fixed;left:14px;right:14px;bottom:14px;z-index:70;background:linear-gradient(180deg,#e3c26e,var(--brass));color:#241a04;text-decoration:none;font-weight:900;font-size:1.02rem;padding:17px;border-radius:16px;box-shadow:0 16px 36px rgba(0,0,0,.35)}
+  .mobile-bar svg{width:20px;height:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header id="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Charlie's Plumbing of Central Florida — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none"><path d="M24 5c6.5 9 11 14.6 11 21a11 11 0 1 1-22 0c0-6.4 4.5-12 11-21Z" fill="#d4af5a"/><path d="M30.5 15.5a6.2 6.2 0 0 1 4.6 6.2l-3.4 3.4 2.6 2.6 3.4-3.4a6.2 6.2 0 0 1-6.2-4.6L20 31.1a2.5 2.5 0 1 1-3.5-3.5l11.4-11.4a6.2 6.2 0 0 1 2.6-.7Z" fill="#0d3b2c" transform="translate(-3 4) scale(.92)"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">Charlie's Plumbing</span>
+        <span class="brand-sub">of Central Florida · Leesburg</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#promise">Our Promise</a>
+      <a href="#service-area">Service Area</a>
+      <a href="#quote">Quote</a>
+    </nav>
+    <a class="header-call" href="tel:+13523265088">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+      <span><small>Call us today</small>352-326-5088</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="hero" id="top">
+    <svg class="hero-pattern" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1200 700">
+      <defs><pattern id="dots" width="46" height="46" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="rgba(212,175,90,.16)"/></pattern></defs>
+      <rect width="1200" height="700" fill="url(#dots)"/>
+      <circle cx="1060" cy="90" r="260" fill="none" stroke="rgba(212,175,90,.22)" stroke-width="1.5"/>
+      <circle cx="1060" cy="90" r="190" fill="none" stroke="rgba(212,175,90,.16)" stroke-width="1.5"/>
+      <circle cx="1060" cy="90" r="120" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="1.5"/>
+      <path d="M-40 620 C 260 540, 420 660, 720 590 S 1120 520, 1260 580" fill="none" stroke="rgba(212,175,90,.20)" stroke-width="2"/>
+      <path d="M-40 660 C 260 580, 420 700, 720 630 S 1120 560, 1260 620" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
+    </svg>
+    <div class="wrap hero-in">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>Locally owned · Leesburg, FL</span>
+        <h1>The plumber Leesburg calls <em>by name.</em></h1>
+        <p class="hero-sub">From a dripping faucet to a drain that will not budge, Charlie's Plumbing of Central Florida brings careful workmanship, honest conversation, and hometown pride to every home we visit.</p>
+        <div class="hero-cta">
+          <a class="btn btn-brass" href="tel:+13523265088">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+            Call 352-326-5088
+          </a>
+          <a class="btn btn-ghost" href="#quote">Request a Quote</a>
+        </div>
+        <p class="hero-note">Tell us what is going on — we will talk through your options in plain language before any work begins.</p>
+      </div>
+
+      <div class="hero-visual reveal in">
+        <span class="float-chip chip-a"><svg viewBox="0 0 24 24" fill="none" stroke="#b98a2f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Proudly local</span>
+        <span class="float-chip chip-b"><svg viewBox="0 0 24 24" fill="none" stroke="#17604a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Clean, careful work</span>
+        <div class="panel-main">
+          <div class="panel-top">
+            <div>
+              <div class="panel-kicker">Serving our neighbors</div>
+              <div class="panel-title">Leesburg &amp; Central Florida homes</div>
+            </div>
+            <span class="pin-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f2dfae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3" fill="#f2dfae" stroke="none"/></svg>
+            </span>
+          </div>
+          <div class="map-art" aria-hidden="true">
+            <svg viewBox="0 0 520 190">
+              <rect width="520" height="190" fill="#e9f0df"/>
+              <path d="M0 130 C120 105 190 150 320 118 S 470 78 520 92 L520 190 L0 190 Z" fill="#cfe0c2"/>
+              <path d="M-10 62 C110 40 220 84 340 58 S 480 30 530 44" fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+              <path d="M60 200 C110 130 96 84 150 20" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+              <path d="M300 200 C320 140 300 96 356 8" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+              <path d="M-10 62 C110 40 220 84 340 58 S 480 30 530 44" fill="none" stroke="#d4af5a" stroke-width="2" stroke-dasharray="9 8"/>
+              <ellipse cx="438" cy="138" rx="62" ry="30" fill="#bcd6e8"/>
+              <ellipse cx="96" cy="152" rx="48" ry="22" fill="#bcd6e8"/>
+              <circle cx="258" cy="82" r="34" fill="rgba(185,138,47,.22)"/>
+              <circle cx="258" cy="82" r="20" fill="rgba(185,138,47,.28)"/>
+              <g transform="translate(258 82)"><path d="M0 26 C-14 10 -17 2 -17 -6 a17 17 0 1 1 34 0 C17 2 14 10 0 26Z" fill="#0d3b2c"/><circle cx="0" cy="-7" r="6.5" fill="#d4af5a"/></g>
+              <g font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#47604f">
+                <text x="284" y="78">Leesburg</text>
+                <text x="392" y="142" fill="#5b7d94">Lake Harris</text>
+                <text x="52" y="40">Fruitland Park</text>
+                <text x="398" y="36">Tavares</text>
+              </g>
+            </svg>
+          </div>
+          <div class="mini-grid">
+            <div class="mini"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#124734" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7Z"/></svg></span><span><strong>Repairs</strong><span>Leaks &amp; fixtures</span></span></div>
+            <div class="mini"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#124734" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.2 4.6 6 7.9 6 11a6 6 0 1 1-12 0c0-3.1 2.8-6.4 6-11Z"/></svg></span><span><strong>Drains</strong><span>Clear &amp; flowing</span></span></div>
+            <div class="mini"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#124734" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1.2 4.2-3.2 5.2-3.2 9.2a4.6 4.6 0 0 0 9.2 0c0-2.1-1-3.7-2.1-5.2-.3 1.3-1 2.1-2 2.6C13.6 7.2 13 5.2 12 3Z"/></svg></span><span><strong>Water Heaters</strong><span>Repair &amp; replace</span></span></div>
+            <div class="mini"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#124734" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1v-9Z"/></svg></span><span><strong>Installations</strong><span>Remodels &amp; more</span></span></div>
+          </div>
+          <a class="panel-call" href="tel:+13523265088">
+            <span><small>Talk to a local plumber</small><strong>352-326-5088</strong></span>
+            <span class="arrow" aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="trust">
+      <div class="wrap trust-in">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d4af5a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span><strong>Local, through and through</strong><span>Based right here in Leesburg, serving the Central Florida community we call home.</span></span>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d4af5a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+          <span><strong>Upfront communication</strong><span>We explain what we find and walk through your options before work begins.</span></span>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d4af5a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span><strong>Clean, respectful work</strong><span>We treat your home like our own and leave the workspace tidy when we go.</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">What we do</p>
+          <h2>Plumbing services for <em>every corner</em> of your home</h2>
+        </div>
+        <p class="lead">Big or small, planned or unexpected — here is how we can help. Not sure what you need? Call and describe the problem; we will point you in the right direction.</p>
+      </div>
+      <div class="grid">
+        <article class="card reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af5a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7Z"/></svg></span>
+          <h3>General Plumbing Repairs</h3>
+          <p>Leaks, worn valves, mystery drips and everyday plumbing problems — diagnosed carefully and repaired properly, not just patched over.</p>
+          <a href="#quote">Ask about a repair &#8594;</a>
+        </article>
+        <article class="card reveal d1">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af5a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3.2 4.6 6 7.9 6 11a6 6 0 1 1-12 0c0-3.1 2.8-6.4 6-11Z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.7"/></svg></span>
+          <h3>Drain &amp; Sewer</h3>
+          <p>Slow drains, stubborn blockages and sewer concerns handled with the right approach for your home, so water flows the way it should.</p>
+          <a href="#quote">Ask about drains &#8594;</a>
+        </article>
+        <article class="card reveal d2">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af5a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1.2 4.2-3.2 5.2-3.2 9.2a4.6 4.6 0 0 0 9.2 0c0-2.1-1-3.7-2.1-5.2-.3 1.3-1 2.1-2 2.6C13.6 7.2 13 5.2 12 3Z"/></svg></span>
+          <h3>Water Heaters</h3>
+          <p>Lukewarm showers or a heater that has given up? We repair what makes sense and help you choose a replacement sized for your household.</p>
+          <a href="#quote">Ask about water heaters &#8594;</a>
+        </article>
+        <article class="card reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af5a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 4 4h8"/><path d="M18 9v4"/><path d="M14 21h8M18 17v4"/><circle cx="6" cy="3" r="1.6"/></svg></span>
+          <h3>Toilets &amp; Faucets</h3>
+          <p>Running toilets, dripping faucets, and fresh fixture installs that look great, work smoothly, and stop wasting water.</p>
+          <a href="#quote">Ask about fixtures &#8594;</a>
+        </article>
+        <article class="card reveal d1">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af5a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h9a4 4 0 0 1 4 4v8"/><path d="M4 5v6M1.8 8h4.4M13 20h8M17 16.8v4.4"/></svg></span>
+          <h3>Pipe Repair</h3>
+          <p>Damaged, corroded or aging pipes repaired or replaced with care for your walls, floors and everything around them.</p>
+          <a href="#quote">Ask about pipe repair &#8594;</a>
+        </article>
+        <article class="card reveal d2">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af5a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1v-9Z"/></svg></span>
+          <h3>New Installations</h3>
+          <p>Plumbing for remodels, additions and upgrades — planned thoughtfully and installed to serve your home well for the long run.</p>
+          <a href="#quote">Ask about installations &#8594;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="steps" id="how-it-works">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2>Simple, from first call <em style="color:#d4af5a">to final check</em></h2>
+        </div>
+        <p class="lead">No runaround, no jargon. Just a straightforward process that keeps you informed at every step.</p>
+      </div>
+      <div class="step-grid">
+        <article class="step reveal">
+          <div class="step-num" aria-hidden="true">01</div>
+          <h3>Call and tell us what is happening</h3>
+          <p>Reach us at <a href="tel:+13523265088" style="color:#f2dfae;font-weight:700">352-326-5088</a> and describe the problem in your own words. We will ask the right questions and arrange a visit that fits your day.</p>
+        </article>
+        <article class="step reveal d1">
+          <div class="step-num" aria-hidden="true">02</div>
+          <h3>We look, explain, and agree on a plan</h3>
+          <p>We inspect the issue, explain what we found in plain language, and talk through your options together — so you decide with a clear picture, not a sales pitch.</p>
+        </article>
+        <article class="step reveal d2">
+          <div class="step-num" aria-hidden="true">03</div>
+          <h3>Careful work, tidy finish</h3>
+          <p>We get to work, protect your home while we are there, and check everything over with you before we leave — workspace clean, water flowing.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why-us">
+    <div class="wrap why-grid">
+      <div class="why-visual reveal" aria-hidden="true">
+        <svg class="scene" viewBox="0 0 560 520" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e7a5c"/><stop offset="1" stop-color="#082a1f"/></linearGradient>
+            <pattern id="dots2" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="rgba(212,175,90,.18)"/></pattern>
+          </defs>
+          <rect width="560" height="520" fill="url(#sky)"/>
+          <rect width="560" height="520" fill="url(#dots2)"/>
+          <circle cx="452" cy="104" r="56" fill="#d4af5a" opacity=".9"/>
+          <circle cx="452" cy="104" r="78" fill="none" stroke="rgba(212,175,90,.45)" stroke-width="2"/>
+          <path d="M0 408 C120 372 220 424 340 392 S 500 352 560 372 L560 520 L0 520 Z" fill="#0d3b2c"/>
+          <path d="M0 448 C140 416 260 462 400 432 S 520 404 560 416 L560 520 L0 520 Z" fill="#082a1f"/>
+          <g>
+            <rect x="150" y="252" width="260" height="168" rx="8" fill="#faf6ec"/>
+            <path d="M128 262 280 148 432 262 Z" fill="#b98a2f"/>
+            <path d="M150 262 280 164 410 262 Z" fill="#8a651f"/>
+            <rect x="252" y="332" width="56" height="88" rx="6" fill="#124734"/>
+            <circle cx="298" cy="378" r="4.5" fill="#d4af5a"/>
+            <rect x="180" y="292" width="48" height="48" rx="6" fill="#bcd6e8"/>
+            <rect x="332" y="292" width="48" height="48" rx="6" fill="#bcd6e8"/>
+            <path d="M204 292v48M180 316h48M356 292v48M332 316h48" stroke="#faf6ec" stroke-width="5"/>
+            <rect x="196" y="366" width="34" height="54" rx="6" fill="#e3dcc6"/>
+            <path d="M213 352c5 7 9 10.5 9 15a9 9 0 1 1-18 0c0-4.5 4-8 9-15Z" fill="#1e7a5c"/>
+          </g>
+          <g stroke="#2a8a68" stroke-width="7" stroke-linecap="round">
+            <path d="M86 420v-64"/><path d="M86 356c-22-4-34-18-36-38 20 2 32 14 36 32 4-18 16-30 36-32-2 20-14 34-36 38Z" fill="#2a8a68" stroke="none"/>
+            <path d="M478 428v-56"/><path d="M478 372c-19-3-29-15-31-32 17 1 27 11 31 27 4-16 14-26 31-27-2 17-12 29-31 32Z" fill="#2a8a68" stroke="none"/>
+          </g>
+        </svg>
+        <div class="why-card">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#b98a2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><strong>Neighbors helping neighbors</strong><span>Local service for Leesburg and the Central Florida communities around it.</span></span>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <p class="eyebrow">Why choose us</p>
+        <h2>A local name you can <em>feel good</em> about calling</h2>
+        <p class="lead">Plumbing problems are stressful enough. We keep the experience calm, clear and respectful — the way we would want it in our own homes.</p>
+        <ul class="check-list">
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#f2dfae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>Straightforward, honest conversation</strong><span>We explain what is wrong, what your options are, and what we recommend — and why.</span></span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#f2dfae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>Care for your home</strong><span>Tidy work habits, respect for your space, and a clean finish when the job is done.</span></span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#f2dfae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>Work done with pride</strong><span>Our name is on the work, and our neighbors are our customers. That keeps our standards high.</span></span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#f2dfae" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><strong>Easy to reach</strong><span>One local number, one friendly conversation: <a href="tel:+13523265088" style="font-weight:800;color:#124734">352-326-5088</a>.</span></span></li>
+        </ul>
+        <a class="btn btn-green" href="#quote">Start with a quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR PROMISE -->
+  <section class="promise" id="promise">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Our promise</p>
+          <h2>What you can expect <em>every time</em> you call</h2>
+        </div>
+        <p class="lead">We would rather earn your trust with how we work than with big claims. This is the standard we hold ourselves to in your home.</p>
+      </div>
+      <div class="promise-grid">
+        <article class="promise-card reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#b98a2f" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>
+          <h3>Clear before we start</h3>
+          <p>You will understand the problem and the plan before work begins — no surprises, no pressure, just a conversation you can follow.</p>
+        </article>
+        <article class="promise-card reveal d1">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#b98a2f" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7Z"/></svg></span>
+          <h3>Done right, not rushed</h3>
+          <p>We take the time to fix the cause, not just the symptom, and we check our work with you before we call the job finished.</p>
+        </article>
+        <article class="promise-card reveal d2">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#b98a2f" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.4 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21Z"/></svg></span>
+          <h3>Respect for your home</h3>
+          <p>We arrive courteous, work carefully, and leave things tidy — because it is your home, and we are guests in it.</p>
+        </article>
+      </div>
+      <div class="promise-quote reveal">
+        <p>&ldquo;Treat every home like our own, explain every job in plain words, and stand behind the work with our name on it.&rdquo;</p>
+        <a class="btn btn-brass" href="tel:+13523265088">Call 352-326-5088</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA -->
+  <section id="service-area">
+    <div class="wrap area-in">
+      <div class="reveal">
+        <p class="eyebrow">Service area</p>
+        <h2>Proudly serving Leesburg &amp; <em>Central Florida</em></h2>
+        <p class="lead" style="margin-bottom:26px">We are based in Leesburg and help homeowners across the surrounding Central Florida communities. Do not see your town listed? Call us — we are happy to talk it through.</p>
+        <div class="chips">
+          <span class="chip home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Leesburg</span>
+          <span class="chip">Fruitland Park</span>
+          <span class="chip">Lady Lake</span>
+          <span class="chip">The Villages</span>
+          <span class="chip">Wildwood</span>
+          <span class="chip">Tavares</span>
+          <span class="chip">Mount Dora</span>
+          <span class="chip">Eustis</span>
+          <span class="chip">Clermont</span>
+          <span class="chip">Groveland</span>
+          <span class="chip">Howey-in-the-Hills</span>
+          <span class="chip">Oxford</span>
+        </div>
+      </div>
+      <div class="area-map reveal d1" aria-hidden="true">
+        <svg viewBox="0 0 560 420">
+          <rect width="560" height="420" fill="#eef3e6"/>
+          <path d="M0 300 C130 268 240 326 380 288 S 520 238 560 254 L560 420 L0 420 Z" fill="#d7e5c8"/>
+          <path d="M-10 128 C130 96 260 150 400 116 S 520 84 570 98" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
+          <path d="M110 430 C150 320 128 210 196 40" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+          <path d="M340 430 C362 330 338 220 402 30" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+          <path d="M-10 128 C130 96 260 150 400 116 S 520 84 570 98" fill="none" stroke="#d4af5a" stroke-width="2.5" stroke-dasharray="11 9"/>
+          <ellipse cx="466" cy="318" rx="78" ry="42" fill="#bcd6e8"/>
+          <ellipse cx="96" cy="344" rx="66" ry="34" fill="#bcd6e8"/>
+          <ellipse cx="452" cy="66" rx="56" ry="28" fill="#cfe2ef"/>
+          <g font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" fill="#5b7d94">
+            <text x="424" y="322">Lake Harris</text>
+            <text x="52" y="348">Lake Griffin</text>
+          </g>
+          <g font-family="Inter,system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#47604f">
+            <text x="96" y="92">Fruitland Park</text>
+            <text x="418" y="150">Tavares</text>
+            <text x="140" y="252">Lady Lake</text>
+            <text x="392" y="246">Mount Dora</text>
+            <text x="196" y="376">Clermont</text>
+          </g>
+          <circle cx="280" cy="196" r="58" fill="rgba(185,138,47,.18)"/>
+          <circle cx="280" cy="196" r="36" fill="rgba(185,138,47,.24)"/>
+          <g transform="translate(280 196)"><path d="M0 40 C-21 15 -26 3 -26 -9 a26 26 0 1 1 52 0 C26 3 21 15 0 40Z" fill="#0d3b2c"/><circle cx="0" cy="-10" r="10" fill="#d4af5a"/></g>
+          <text x="280" y="272" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="24" font-weight="700" fill="#0d3b2c">Leesburg</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap faq-grid">
+      <div class="reveal">
+        <p class="eyebrow">Common questions</p>
+        <h2>Before you <em>pick up</em> the phone</h2>
+        <p class="lead">A few things homeowners often ask us. Anything else on your mind, just call — we are glad to help you think it through.</p>
+        <p style="margin-top:26px"><a class="btn btn-green" href="tel:+13523265088">Call 352-326-5088</a></p>
+      </div>
+      <div class="reveal d1">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What should I do if I have a leak right now?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>If water is actively flowing where it should not be, shut off the nearest valve — or your home's main water shutoff if you cannot find one — then call us at <a href="tel:+13523265088" style="font-weight:700;color:#124734">352-326-5088</a>. Stopping the water first limits damage while we arrange help.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How do I get a quote?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Call us and describe what is going on, or use the quote form on this page to outline the job. For many repairs we will want to see the issue in person before talking specifics, so the plan we discuss is based on what is actually there.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Will you explain my options before starting?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Yes — that is central to how we work. We explain what we found, walk through the sensible options, and agree on the approach with you before work begins.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you work outside Leesburg?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>We serve Leesburg and surrounding Central Florida communities, including the towns listed in our service area above. If you are nearby but not listed, call and ask — we will let you know honestly whether we can help.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can you help with a remodel or new installation?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Absolutely. From a new faucet or toilet to the plumbing behind a bathroom or kitchen remodel, we are happy to talk through your project and plan the plumbing side of it with you.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote" id="quote">
+    <div class="wrap quote-grid">
+      <div class="quote-side reveal">
+        <p class="eyebrow">Request a quote</p>
+        <h2>Tell us what is <em>going on</em> at home</h2>
+        <p class="lead">Share a few details about the job and how to reach you. For anything urgent — active leaks, backups, no water — calling is always fastest.</p>
+        <div class="phone-card">
+          <small>Prefer to talk it through?</small>
+          <a class="num" href="tel:+13523265088">352-326-5088</a>
+          <p>Charlie's Plumbing of Central Florida · Leesburg, FL</p>
+        </div>
+      </div>
+      <div class="form-card reveal d1">
+        <h3>Request my quote</h3>
+        <p>Fill this in and we will know where to start when we talk.</p>
+        <form id="quote-form" novalidate>
+          <div class="f-row">
+            <label>Your name
+              <input name="name" type="text" autocomplete="name" placeholder="Full name" required>
+            </label>
+            <label>Phone number
+              <input name="phone" type="tel" autocomplete="tel" placeholder="Best number to reach you" required>
+            </label>
+          </div>
+          <div class="f-row">
+            <label>Service needed
+              <select name="service">
+                <option>General repair</option>
+                <option>Drain &amp; sewer</option>
+                <option>Water heater</option>
+                <option>Toilet or faucet</option>
+                <option>Pipe repair</option>
+                <option>New installation / remodel</option>
+                <option>Something else</option>
+              </select>
+            </label>
+            <label>Your town
+              <input name="town" type="text" autocomplete="address-level2" placeholder="e.g. Leesburg">
+            </label>
+          </div>
+          <label>How can we help?
+            <textarea name="details" placeholder="Briefly describe the problem or project — where it is, what you are seeing, and anything you have already tried."></textarea>
+          </label>
+          <div class="form-msg" id="form-msg" role="status"></div>
+          <button class="btn btn-brass" type="submit" style="width:100%">Request My Quote</button>
+          <p class="form-note">Demo form only — it does not submit or send your information anywhere. Please call <a href="tel:+13523265088" style="font-weight:800;color:#124734">352-326-5088</a> to reach us.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <div class="final">
+    <div class="wrap">
+      <div class="final-band reveal">
+        <p class="eyebrow" style="justify-content:center;color:#d4af5a">Ready when you are</p>
+        <h2>One call to a plumber who treats your home like his own.</h2>
+        <p>Whether it is a small drip or a project you have been putting off, start with a friendly local conversation.</p>
+        <div class="hero-cta">
+          <a class="btn btn-brass" href="tel:+13523265088">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+            Call 352-326-5088
+          </a>
+          <a class="btn btn-ghost" href="#quote">Request a Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="Charlie's Plumbing of Central Florida — back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 5c6.5 9 11 14.6 11 21a11 11 0 1 1-22 0c0-6.4 4.5-12 11-21Z" fill="#d4af5a"/><path d="M30.5 15.5a6.2 6.2 0 0 1 4.6 6.2l-3.4 3.4 2.6 2.6 3.4-3.4a6.2 6.2 0 0 1-6.2-4.6L20 31.1a2.5 2.5 0 1 1-3.5-3.5l11.4-11.4a6.2 6.2 0 0 1 2.6-.7Z" fill="#0d3b2c" transform="translate(-3 4) scale(.92)"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">Charlie's Plumbing</span>
+            <span class="brand-sub">of Central Florida · Leesburg</span>
+          </span>
+        </a>
+        <p>Locally owned plumbing help for Leesburg and Central Florida homes — clear communication, careful workmanship, and respect for your home on every visit.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#promise">Our Promise</a></li>
+          <li><a href="#service-area">Service Area</a></li>
+          <li><a href="#quote">Request a Quote</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Get in touch</h4>
+        <a class="footer-phone" href="tel:+13523265088">352-326-5088</a>
+        <p style="margin-top:10px">Leesburg, FL<br>Serving Central Florida</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Charlie's Plumbing of Central Florida · Leesburg, FL</span>
+      <span class="demo-note">Demo concept — not the official website.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="mobile-bar" href="tel:+13523265088" aria-label="Call Charlie's Plumbing at 352-326-5088">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+  Call Now · 352-326-5088
+</a>
+
+<script>
+(function(){
+  "use strict";
+  var header=document.getElementById("site-header");
+  function onScroll(){header.classList.toggle("scrolled",window.scrollY>10);}
+  window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var revealEls=document.querySelectorAll(".reveal");
+  if(reduced||!("IntersectionObserver" in window)){
+    revealEls.forEach(function(el){el.classList.add("in");});
+  }else{
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){entry.target.classList.add("in");io.unobserve(entry.target);}
+      });
+    },{threshold:0.12,rootMargin:"0px 0px -40px 0px"});
+    revealEls.forEach(function(el){io.observe(el);});
+  }
+
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var btn=item.querySelector(".faq-q"),panel=item.querySelector(".faq-a");
+    btn.addEventListener("click",function(){
+      var isOpen=item.classList.contains("open");
+      document.querySelectorAll(".faq-item.open").forEach(function(other){
+        other.classList.remove("open");
+        other.querySelector(".faq-a").style.maxHeight="0px";
+        other.querySelector(".faq-q").setAttribute("aria-expanded","false");
+      });
+      if(!isOpen){
+        item.classList.add("open");
+        panel.style.maxHeight=panel.scrollHeight+"px";
+        btn.setAttribute("aria-expanded","true");
+      }
+    });
+  });
+
+  var form=document.getElementById("quote-form"),msg=document.getElementById("form-msg");
+  form.addEventListener("submit",function(event){
+    event.preventDefault();
+    msg.textContent="Thanks for the details — this demo form does not send anything. To reach Charlie's Plumbing, please call 352-326-5088.";
+    msg.classList.add("show");
+    msg.scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"});
+  });
+})();
+</script>
+</body>
+</html>
