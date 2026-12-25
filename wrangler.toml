@@ -1,0 +1,18 @@
+name = "myweb-portfolio"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-25"
+
+# Order records (Cloudflare D1)
+[[d1_databases]]
+binding = "DB"
+database_name = "myweb-portfolio-orders"
+database_id = "471da642-c0a4-4298-b064-1d7ff7ac0d9e"
+
+# Private payment-screenshot uploads (Cloudflare R2)
+[[r2_buckets]]
+binding = "UPLOADS"
+bucket_name = "myweb-portfolio-uploads"
+
+# Set these in Cloudflare Pages > myweb-portfolio > Settings > Variables:
+#   POLAR_CHECKOUT_URL   - Polar checkout link for the $249 website product
+#   POLAR_WEBHOOK_SECRET - Polar webhook signing secret (for /api/polar-webhook)

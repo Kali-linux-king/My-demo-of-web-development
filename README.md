@@ -33,3 +33,19 @@ Desktop-first concept websites for fictional businesses with sample (555) phone 
 ## Structure
 - `index.html` — portfolio showcase linking all 18 demos
 - One folder per demo, each a single self-contained `index.html`
+
+## Order / checkout system
+- `order/` — order page: https://myweb-portfolio.pages.dev/order/ ($249 one-time website)
+- `functions/api/orders.js` — POST /api/orders: validates form, saves order to D1, uploads optional payment screenshot to private R2, returns reference code + Polar checkout URL
+- `functions/api/orders/[ref].js` — GET order status (reference + matching email)
+- `functions/api/config.js` — public checkout config
+- `functions/api/polar-webhook.js` — Polar webhook (Standard Webhooks signature verified) marking orders paid
+- `migrations/0001_orders.sql` — orders table schema
+- `wrangler.toml` — Pages bindings: D1 `DB` = myweb-portfolio-orders, R2 `UPLOADS` = myweb-portfolio-uploads (private bucket)
+
+### Polar setup (one-time, by Muhammad)
+1. In Polar, create a product "Complete Business Website" priced $249 one-time.
+2. Create/copy its checkout link.
+3. In Cloudflare Pages → myweb-portfolio → Settings → Variables, set `POLAR_CHECKOUT_URL` to that link (production + preview), then redeploy.
+4. Optional webhook: in Polar add webhook endpoint `https://myweb-portfolio.pages.dev/api/polar-webhook` (order/checkout events), copy its signing secret, set `POLAR_WEBHOOK_SECRET` in Pages variables.
+Until step 3 is done, orders are still recorded in D1 and the page tells the customer Muhammad will email the payment link.
