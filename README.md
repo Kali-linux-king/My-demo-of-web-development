@@ -2,7 +2,7 @@
 
 Fast, professional demo websites for local businesses — designed to shine on large computer displays and fully responsive down to mobile. Static HTML/CSS/JS, no build step, deployed on Cloudflare Pages. All pages are set to `noindex`.
 
-Live showcase: https://plumber-website-demos.pages.dev/
+Live showcase: https://myweb-portfolio.pages.dev/
 
 ## Personalized demos — plumbing & HVAC
 Five demo homepages prepared for real Florida businesses, using their real names, cities, phone numbers, and verified reviews. Each is a concept preview, not the business's official website.
