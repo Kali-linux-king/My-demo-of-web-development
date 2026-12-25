@@ -92,6 +92,27 @@
   .order-cta:hover{transform:translateY(-2px);filter:brightness(1.05)}
   .order-cta.small{margin-top:18px;font-size:1rem;padding:14px 26px}
   footer{text-align:center;color:var(--muted);padding:38px 22px 48px;font-size:.92rem}
+
+  .contact-line{margin-top:20px;color:#c9d9ee;font-size:.98rem}
+  .contact-line a{color:#fbbf24;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  .pricing{margin-top:64px;background:linear-gradient(150deg,#06182e,#0a2a52 60%,#0b3a6e);color:#fff;border-radius:28px;padding:42px 36px;box-shadow:var(--shadow)}
+  .pricing h2{font-family:Sora,Inter,sans-serif;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.02em}
+  .pricing .sub{color:#c9d9ee;max-width:720px;margin-top:8px}
+  .price-grid{display:grid;grid-template-columns:320px 1fr;gap:30px;margin-top:30px;align-items:start}
+  @media(max-width:820px){.price-grid{grid-template-columns:1fr}.pricing{padding:32px 22px}}
+  .price-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:28px}
+  .price-card .amount{font-family:Sora,sans-serif;font-size:3rem;font-weight:800;line-height:1}
+  .price-card .per{color:#c9d9ee;margin:6px 0 18px}
+  .includes{list-style:none;display:grid;gap:11px;color:#e6eef9;font-size:.97rem}
+  .includes li{padding-left:30px;position:relative}
+  .includes li::before{content:"✓";position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:linear-gradient(92deg,#1d4ed8,#0ea5e9);color:#fff;font-size:.75rem;font-weight:800;display:grid;place-items:center}
+  .faq{margin-top:64px}
+  .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+  @media(max-width:820px){.faq-grid{grid-template-columns:1fr}}
+  .faq details{background:#fff;border:1px solid #e2eaf5;border-radius:16px;padding:20px 22px;box-shadow:var(--shadow)}
+  .faq summary{font-family:Sora,Inter,sans-serif;font-weight:700;cursor:pointer}
+  .faq details p{color:#334155;margin-top:10px;font-size:.96rem}
+  footer a{color:#1d4ed8;font-weight:600}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{opacity:1;transform:none;transition:none}.card:hover,.open:hover{transform:none}}
 </style>
 </head>
@@ -107,6 +128,7 @@
     <div class="stat"><b>6</b><span>Industries covered</span></div>
   </div>
   <a class="order-cta" href="/order/">Order your website — $249 →</a>
+  <p class="contact-line">Questions first? Email Muhammad at <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a></p>
 </header>
 <main>
   <div class="section-head"><h2>Personalized demos — plumbing &amp; HVAC</h2><p>Prepared for twenty-four real Florida businesses with their real names, cities, and phone numbers — each with its own identity, services, and quote form.</p></div>
@@ -480,6 +502,44 @@
       </div>
     </article>
   </div>
+
+  <section class="pricing" id="pricing">
+    <h2>Simple pricing — $249, one time</h2>
+    <p class="sub">No monthly website-builder fees and no surprises. One payment, a complete website for your business, and hosting that costs $0.</p>
+    <div class="price-grid">
+      <div class="price-card">
+        <div class="amount">$249</div>
+        <p class="per">one-time · secure checkout with Polar</p>
+        <a class="order-cta" href="/order/" style="margin-top:0">Order your website →</a>
+        <p class="contact-line">Or email <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a></p>
+      </div>
+      <ul class="includes">
+        <li>Up to 5 pages/sections — home, services, about, reviews, contact</li>
+        <li>Fully mobile responsive, designed to shine on large computer displays too</li>
+        <li>Click-to-call button so customers can phone you in one tap</li>
+        <li>Quote-request form that sends enquiries straight to you</li>
+        <li>Service-area section showing exactly where you work</li>
+        <li>Reviews section that puts your reputation front and center</li>
+        <li>Fast, secure hosting on Cloudflare Pages — <b>free ($0)</b></li>
+        <li>Your own domain in your name, about $10–15/year (the only yearly cost)</li>
+        <li>Delivered in 3–5 business days, with 2 revision rounds included</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Everything most local businesses ask before ordering.</p></div>
+    <div class="faq-grid">
+      <details><summary>How long does it take?</summary><p>Your website is normally finished and live within 3–5 business days after payment and after you share your business details (services, area, phone, any logo or photos).</p></details>
+      <details><summary>How do I pay? Is it secure?</summary><p>Payment is handled by Polar, a secure checkout provider — you pay by card on Polar's checkout page. Your card details never touch this website.</p></details>
+      <details><summary>What does hosting cost?</summary><p>Hosting on Cloudflare Pages is free ($0). There are no monthly website-builder fees. The only yearly cost is your domain name, about $10–15/year.</p></details>
+      <details><summary>Who owns the domain and website?</summary><p>You do. Your domain is registered in your name, and the website content is yours. You are never locked in.</p></details>
+      <details><summary>What if I want changes?</summary><p>Two revision rounds are included, so we can adjust wording, colors, and layout until it feels right for your business.</p></details>
+      <details><summary>What support do I get afterwards?</summary><p>Email Muhammad at <a href="mailto:muhammadkhuhroedu@gmail.com" style="color:#1d4ed8;font-weight:600">muhammadkhuhroedu@gmail.com</a> any time. Small text updates are handled quickly; bigger additions can be quoted fairly.</p></details>
+      <details><summary>Where are you based?</summary><p>Honestly: Muhammad builds these websites from Pakistan for businesses in the US and elsewhere. That is how the price stays at $249 with free hosting — and everything is handled by email, so time zones are no problem.</p></details>
+      <details><summary>What do you need from me?</summary><p>Just your business name, phone, services, service area, and any logo or photos you have. The order form asks for everything in one place — it takes a few minutes.</p></details>
+    </div>
+  </section>
   <div class="note">
     <h3>How to use these demos</h3>
     <p>Like what you see? A site like this can be finished for your business within a few days, with hosting included and no monthly website-builder fees.</p>
@@ -487,7 +547,7 @@
   </div>
 </main>
 <footer>
-  Website portfolio by Muhammad · *Average/reviews across the four plumbing/HVAC businesses with verified ratings (CDS, Ponds, Don's, Aces). Roofing, dental, law, and restaurant demos are fictional concepts with sample phone numbers · Demo concepts — not official websites.
+  Website portfolio by Muhammad · Contact: <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms &amp; Refunds</a><br> · *Average/reviews across the four plumbing/HVAC businesses with verified ratings (CDS, Ponds, Don's, Aces). Roofing, dental, law, and restaurant demos are fictional concepts with sample phone numbers · Demo concepts — not official websites.
 </footer>
 <script>
   (function(){

@@ -24,7 +24,28 @@ async function sha256(text) {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-export async function onRequestPost({ request, env }) {
+
+// Optional Resend email alert. Enabled only when RESEND_API_KEY and
+// ORDER_ALERT_EMAIL are set (RESEND_FROM optional). Never blocks an order.
+function escHtml(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function sendOrderAlert(env, subject, lines){
+  try{
+    if(!env.RESEND_API_KEY || !env.ORDER_ALERT_EMAIL) return;
+    await fetch("https://api.resend.com/emails",{
+      method:"POST",
+      headers:{Authorization:`Bearer ${env.RESEND_API_KEY}`,"content-type":"application/json"},
+      body:JSON.stringify({
+        from: env.RESEND_FROM || "Website Orders <onboarding@resend.dev>",
+        to:[env.ORDER_ALERT_EMAIL],
+        subject,
+        text:lines.join("\n"),
+        html:"<p>"+lines.map(escHtml).join("<br>")+"</p>"
+      })
+    });
+  }catch{ /* fail silently */ }
+}
+
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.DB) return json({ ok: false, error: "Ordering is temporarily unavailable." }, 503);
 
   let form;
@@ -91,6 +112,18 @@ export async function onRequestPost({ request, env }) {
     clean(form.get("notes"), 3000) || null,
     screenshotKey, screenshotName, ipHash
   ).run();
+
+  const alert = sendOrderAlert(env, `New website order ${reference} — ${businessName}`, [
+    `New website order received.`,
+    `Reference: ${reference}`,
+    `Business: ${businessName}`,
+    `Name: ${fullName}`,
+    `Email: ${email}`,
+    `Phone: ${phone}`,
+    `Payment status: unpaid (awaiting Polar checkout)`,
+    screenshotKey ? `Payment screenshot uploaded: yes` : `Payment screenshot uploaded: no`,
+  ]);
+  if (waitUntil) waitUntil(alert); else await alert;
 
   const checkoutUrl = env.POLAR_CHECKOUT_URL
     ? env.POLAR_CHECKOUT_URL + (env.POLAR_CHECKOUT_URL.includes("?") ? "&" : "?") +

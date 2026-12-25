@@ -22,3 +22,7 @@ POLAR_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_dXmrphG1hzgHXrymFbT4G4D9V92j
 
 [env.preview.vars]
 POLAR_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_dXmrphG1hzgHXrymFbT4G4D9V92jpyv96EE1q33EoXg"
+
+# Optional Resend order alerts: set RESEND_API_KEY as a Secret and
+# ORDER_ALERT_EMAIL (and optionally RESEND_FROM) in Cloudflare Pages
+# variables. Never commit the Resend API key here.

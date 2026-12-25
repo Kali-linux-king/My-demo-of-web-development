@@ -28,7 +28,28 @@ async function verify(request, bodyText, secret) {
   });
 }
 
-export async function onRequestPost({ request, env }) {
+
+// Optional Resend email alert. Enabled only when RESEND_API_KEY and
+// ORDER_ALERT_EMAIL are set (RESEND_FROM optional). Never blocks an order.
+function escHtml(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function sendOrderAlert(env, subject, lines){
+  try{
+    if(!env.RESEND_API_KEY || !env.ORDER_ALERT_EMAIL) return;
+    await fetch("https://api.resend.com/emails",{
+      method:"POST",
+      headers:{Authorization:`Bearer ${env.RESEND_API_KEY}`,"content-type":"application/json"},
+      body:JSON.stringify({
+        from: env.RESEND_FROM || "Website Orders <onboarding@resend.dev>",
+        to:[env.ORDER_ALERT_EMAIL],
+        subject,
+        text:lines.join("\n"),
+        html:"<p>"+lines.map(escHtml).join("<br>")+"</p>"
+      })
+    });
+  }catch{ /* fail silently */ }
+}
+
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.POLAR_WEBHOOK_SECRET || !env.DB) return json({ ok: false, error: "Webhook not configured." }, 503);
   const bodyText = await request.text();
   let valid = false;
@@ -49,11 +70,26 @@ export async function onRequestPost({ request, env }) {
   if (reference && paidTypes.includes(event.type)) {
     const isPaid = event.type !== "checkout.updated" || data.status === "succeeded" || data.status === "confirmed";
     if (isPaid) {
+      const before = await env.DB.prepare(
+        "SELECT reference, business_name, full_name, email, phone, payment_status FROM orders WHERE reference = ?"
+      ).bind(String(reference).toUpperCase()).first();
       await env.DB.prepare(
         "UPDATE orders SET payment_status = 'paid', status = 'paid', polar_order_id = COALESCE(?, polar_order_id), polar_checkout_id = COALESCE(?, polar_checkout_id), updated_at = datetime('now') WHERE reference = ?"
       ).bind(data.id && event.type.startsWith("order.") ? String(data.id) : null,
              data.checkout_id ? String(data.checkout_id) : (event.type === "checkout.updated" && data.id ? String(data.id) : null),
              String(reference).toUpperCase()).run();
+      if (before && before.payment_status !== "paid") {
+        const alert = sendOrderAlert(env, `Website order PAID ${before.reference} — ${before.business_name}`, [
+          `A website order has been paid via Polar.`,
+          `Reference: ${before.reference}`,
+          `Business: ${before.business_name}`,
+          `Name: ${before.full_name}`,
+          `Email: ${before.email}`,
+          `Phone: ${before.phone}`,
+          `Payment status: paid ($249)`,
+        ]);
+        if (waitUntil) waitUntil(alert); else await alert;
+      }
     }
   }
   return json({ ok: true });
