@@ -77,6 +77,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const domainName = clean(form.get("domain_name"), 200) || null;
   const domainStatus = clean(form.get("domain_status"), 40) || null;
   const notes = clean(form.get("notes"), 3000) || null;
+  const githubInviteSent = form.get("github_invite_sent") ? 1 : 0;
+  const cloudflareInviteSent = form.get("cloudflare_invite_sent") ? 1 : 0;
 
   // Optional logo/photo -> private R2
   let logoKey = null;
@@ -97,9 +99,10 @@ export async function onRequestPost({ request, env, waitUntil }) {
 
   await env.DB.prepare(
     `INSERT INTO onboarding (reference, email, github_username, cloudflare_email,
-       domain_name, domain_status, logo_key, logo_name, notes, ip_hash)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
-  ).bind(reference, email, githubUsername, cloudflareEmail, domainName, domainStatus, logoKey, logoName, notes, ipHash).run();
+       domain_name, domain_status, logo_key, logo_name, notes, ip_hash,
+       github_invite_sent, cloudflare_invite_sent)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+  ).bind(reference, email, githubUsername, cloudflareEmail, domainName, domainStatus, logoKey, logoName, notes, ipHash, githubInviteSent, cloudflareInviteSent).run();
 
   const alert = sendAlert(env, `Onboarding received ${reference} — ${order.business_name}`, [
     `Client onboarding details received.`,
@@ -107,8 +110,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
     `Business: ${order.business_name}`,
     `Email: ${email}`,
     `Payment status: ${order.payment_status}`,
-    `GitHub username: ${githubUsername || "(not provided yet)"}`,
-    `Cloudflare email: ${cloudflareEmail || "(not provided yet)"}`,
+    `GitHub username: ${githubUsername || "(not provided yet)"} — Admin invite sent: ${githubInviteSent ? "YES" : "not yet"}`,
+    `Cloudflare email: ${cloudflareEmail || "(not provided yet)"} — Administrator invite sent: ${cloudflareInviteSent ? "YES" : "not yet"}`,
     `Domain: ${domainName || "(none yet)"} — status: ${domainStatus || "(not stated)"}`,
     logoKey ? `Logo/photo uploaded: yes` : `Logo/photo uploaded: no`,
     notes ? `Notes: ${notes}` : ``,
