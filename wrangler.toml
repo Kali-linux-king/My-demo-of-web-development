@@ -13,6 +13,12 @@ database_id = "471da642-c0a4-4298-b064-1d7ff7ac0d9e"
 binding = "UPLOADS"
 bucket_name = "myweb-portfolio-uploads"
 
-# Set these in Cloudflare Pages > myweb-portfolio > Settings > Variables:
-#   POLAR_CHECKOUT_URL   - Polar checkout link for the $249 website product
-#   POLAR_WEBHOOK_SECRET - Polar webhook signing secret (for /api/polar-webhook)
+# Polar checkout for "Complete Business Website" ($249), org FreelanceClause.
+# NOTE: wrangler.toml [vars] overrides dashboard variables on deploy, so keep
+# the checkout link here. POLAR_WEBHOOK_SECRET must be set as a secret in
+# Cloudflare Pages > myweb-portfolio > Settings > Variables (never commit it).
+[vars]
+POLAR_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_dXmrphG1hzgHXrymFbT4G4D9V92jpyv96EE1q33EoXg"
+
+[env.preview.vars]
+POLAR_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_dXmrphG1hzgHXrymFbT4G4D9V92jpyv96EE1q33EoXg"

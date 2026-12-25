@@ -43,9 +43,8 @@ Desktop-first concept websites for fictional businesses with sample (555) phone 
 - `migrations/0001_orders.sql` — orders table schema
 - `wrangler.toml` — Pages bindings: D1 `DB` = myweb-portfolio-orders, R2 `UPLOADS` = myweb-portfolio-uploads (private bucket)
 
-### Polar setup (one-time, by Muhammad)
-1. In Polar, create a product "Complete Business Website" priced $249 one-time.
-2. Create/copy its checkout link.
-3. In Cloudflare Pages → myweb-portfolio → Settings → Variables, set `POLAR_CHECKOUT_URL` to that link (production + preview), then redeploy.
-4. Optional webhook: in Polar add webhook endpoint `https://myweb-portfolio.pages.dev/api/polar-webhook` (order/checkout events), copy its signing secret, set `POLAR_WEBHOOK_SECRET` in Pages variables.
-Until step 3 is done, orders are still recorded in D1 and the page tells the customer Muhammad will email the payment link.
+### Polar checkout — LIVE (2026-12-25)
+- Product "Complete Business Website" ($249 one-time) in Polar org FreelanceClause.
+- Checkout link: https://buy.polar.sh/polar_cl_dXmrphG1hzgHXrymFbT4G4D9V92jpyv96EE1q33EoXg
+- `POLAR_CHECKOUT_URL` is set in Cloudflare Pages variables (production + preview) AND in `wrangler.toml` [vars] (wrangler config overrides dashboard variables on deploy, so both must agree).
+- Webhook "MyWeb Portfolio Webhook" created in Polar → `https://myweb-portfolio.pages.dev/api/polar-webhook`. **Pending:** Muhammad must copy the webhook signing secret from the Polar dialog and set it as `POLAR_WEBHOOK_SECRET` in Cloudflare Pages variables; until then paid orders are not auto-marked paid in D1 (checkout itself works).
