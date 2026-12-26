@@ -441,6 +441,44 @@ footer{margin-top:56px!important}
 .trust-card,.clear,.price-card,.pricing-card{height:auto}
 .about-grid{align-items:start}
 </style>
+<style id="fix2-2026-12-26">
+/* Remaining-errors fix: featured cards, hero mockups */
+/* 1 featured grid: 2 cols until wide desktop */
+.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(min-width:1280px){.featured-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+@media(max-width:699px){.featured-grid{grid-template-columns:minmax(0,1fr)!important}}
+/* compact featured preview so name/chips/rating/CTA all fit */
+.featured-grid .browser-bar{padding:7px 10px;gap:5px}
+.featured-grid .burl{font-size:10.5px;padding:3px 8px}
+.featured-grid .concept-badge{font-size:8.5px;padding:3px 6px;letter-spacing:.05em}
+.featured-grid .preview-hero{aspect-ratio:16/11;padding:12px 14px}
+.featured-grid .pv-nav{gap:8px;font-size:10px}
+.featured-grid .pv-nav>span:nth-of-type(3){display:none}
+.featured-grid .pv-logo i{width:18px;height:18px;font-size:10px}
+.featured-grid .pv-logo b{font-size:10.5px;max-width:none;overflow:visible;text-overflow:clip}
+.featured-grid .pv-headline{font-size:16px;line-height:1.15;margin:9px 0 3px;max-width:100%}
+.featured-grid .pv-sub{font-size:11.5px}
+.featured-grid .pv-chips{margin-top:7px;gap:5px;flex-wrap:wrap;overflow:visible}
+.featured-grid .pv-chips i{font-size:9.5px;padding:2px 7px}
+.featured-grid .pv-foot{gap:7px;padding-top:8px;flex-wrap:wrap}
+.featured-grid .pv-cta{font-size:11px;padding:6px 10px}
+.featured-grid .pv-rating{font-size:10px;padding:3px 7px}
+/* equal-height single-line full-text buttons */
+.featured-grid .card-actions{align-items:stretch}
+.featured-grid .card-actions a{display:flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;font-size:12.5px;padding:10px 6px;white-space:nowrap;overflow:visible;text-overflow:clip;letter-spacing:-.01em}
+.featured-grid .card-actions .open{flex:1.15}
+.featured-grid .card-actions .similar{flex:1}
+/* 3 hero mockups: stacked, no overlap, both fully visible */
+.mock-stack{position:relative;min-height:0!important;display:flex;flex-direction:column;gap:18px}
+.mock{position:relative!important;display:block;width:92%!important;transform:none!important}
+.mock:hover{transform:translateY(-4px)!important}
+.mock1{top:auto;left:auto;align-self:flex-start}
+.mock2{bottom:auto;right:auto;align-self:flex-end}
+.mock .screen{padding:20px 24px}
+.mock .svc{padding:12px 24px 18px}
+@media(max-width:920px){.mock-stack{min-height:0!important}.mock{width:94%!important}}
+@media(max-width:560px){.mock-stack{min-height:0!important;gap:14px}.mock{width:100%!important}.mock2{display:block!important}.mock .screen{padding:16px 18px}.mock .svc{padding:10px 18px 16px}}
+</style>
 </head>
 <body>
 <nav class="nav" aria-label="Main navigation">

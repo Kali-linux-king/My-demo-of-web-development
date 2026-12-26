@@ -262,7 +262,17 @@ footer{margin-top:56px!important}
 .trust-card,.clear,.price-card,.pricing-card{height:auto}
 .about-grid{align-items:start}
 </style>
-<style>.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}@media(max-width:920px){.hero-in{grid-template-columns:1fr}}</style></head><body><nav class="nav" aria-label="Main navigation"><div class="nav-in">
+<style>.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}@media(max-width:920px){.hero-in{grid-template-columns:1fr}}</style><style id="fix2-2026-12-26">
+/* 2 filter pills: wrap on desktop, hidden-scrollbar scroll only on mobile */
+.filters{flex-wrap:wrap!important;overflow:visible!important;max-width:100%}
+.filter-btn{padding:8px 13px!important;font-size:13.5px!important}
+@media(max-width:699px){
+.filters{flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:8px}
+.filters::-webkit-scrollbar{display:none;width:0;height:0}
+.filter-btn{flex:0 0 auto}
+}
+</style>
+</head><body><nav class="nav" aria-label="Main navigation"><div class="nav-in">
 <a class="brand" href="/" aria-label="Muhammad — Websites for Local Businesses, home"><span class="logo" aria-hidden="true">M</span><span>Muhammad<small>Websites for Local Businesses</small></span></a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
 <div class="nav-links" id="navLinks"><a href="/demos/" aria-current="page">Demos</a><a href="/services/">Services</a><a href="/process/">Process</a><a href="/pricing/">Pricing</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="nav-cta" href="/order/">Order — $249</a></div></div></nav><header class="hero"><div class="hero-in"><div><span class="eyebrow">Demo Showcase · 54 Live Demonstrations</span>
@@ -270,10 +280,10 @@ footer{margin-top:56px!important}
 <p class="lead">Explore fully functional website demonstrations designed for different local business industries. Each concept showcases how a professional website can present your services and help customers contact your business.</p>
 <div class="hero-ctas"><a class="btn-primary" href="/order/">Request a similar website — $249 →</a><a class="btn-ghost" href="/contact/">Ask a question first</a></div></div><aside class="hero-side" aria-label="Showcase at a glance"><h2>Showcase at a glance</h2>
 <div class="hstat"><span>Live demo websites</span><b>54</b></div>
-<div class="hstat"><span>Industries represented</span><b>11</b></div>
+<div class="hstat"><span>Industry filter categories</span><b>10</b></div>
 <div class="hstat"><span>Personalized for real businesses</span><b>44</b></div>
 <div class="hstat"><span>Concept demonstrations</span><b>10</b></div>
-<p>Every demo is a working website you can open, scroll, and test — clearly labeled as a concept, never presented as client work.</p></aside></div></header>
+<p>Every demo is a working website you can open, scroll, and test — clearly labeled as a concept, never presented as client work. Dental, law-firm, and restaurant concepts are under the Concept filter.</p></aside></div></header>
 <main>
 <section aria-labelledby="classification"><span class="kicker">How to read this page</span><h2 id="classification">Client projects vs. concept demonstrations</h2>
 <p class="muted">I keep these two categories separate and clearly labeled, so you always know exactly what you are looking at.</p>
