@@ -505,7 +505,13 @@ iframe.live-frame.loaded{opacity:1}
 .card-actions .similar{background:#F5B82E!important;color:#0B1F3A!important;border:1.5px solid #F5B82E!important;font-weight:800!important}
 .card-actions .similar:hover{background:#FFC94D!important;border-color:#FFC94D!important}
 @media(prefers-reduced-motion:reduce){iframe.live-frame{transition:none}}
-</style></head>
+</style><style id="fix-card-top-title">
+/* Card title full width, industry tag below: long titles never truncate */
+.demo-card .card-top{flex-direction:column;align-items:flex-start;gap:7px}
+.demo-card .card-top h3{width:100%}
+.demo-card .card-top .tag{align-self:flex-start}
+</style>
+</head>
 <body>
 <nav class="nav" aria-label="Main navigation">
   <div class="nav-in">

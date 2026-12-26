@@ -298,7 +298,13 @@ iframe.live-frame.loaded{opacity:1}
 .card-actions .similar{background:#F5B82E!important;color:#0B1F3A!important;border:1.5px solid #F5B82E!important;font-weight:800!important}
 .card-actions .similar:hover{background:#FFC94D!important;border-color:#FFC94D!important}
 @media(prefers-reduced-motion:reduce){iframe.live-frame{transition:none}}
-</style></head><body><nav class="nav" aria-label="Main navigation"><div class="nav-in">
+</style><style id="fix-card-top-title">
+/* Card title full width, industry tag below: long titles never truncate */
+.demo-card .card-top{flex-direction:column;align-items:flex-start;gap:7px}
+.demo-card .card-top h3{width:100%}
+.demo-card .card-top .tag{align-self:flex-start}
+</style>
+</head><body><nav class="nav" aria-label="Main navigation"><div class="nav-in">
 <a class="brand" href="/" aria-label="Muhammad — Websites for Local Businesses, home"><span class="logo" aria-hidden="true">M</span><span>Muhammad<small>Websites for Local Businesses</small></span></a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
 <div class="nav-links" id="navLinks"><a href="/demos/" aria-current="page">Demos</a><a href="/services/">Services</a><a href="/process/">Process</a><a href="/pricing/">Pricing</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="nav-cta" href="/order/">Order — $249</a></div></div></nav><header class="hero"><div class="hero-in"><div><span class="eyebrow">Demo Showcase · 54 Live Demonstrations</span>
