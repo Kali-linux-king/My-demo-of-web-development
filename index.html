@@ -4,874 +4,1001 @@
 <meta name="robots" content="noindex,nofollow">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Website Portfolio by Muhammad — Demo Websites for Local Businesses</title>
+<title>Muhammad — Websites for Local Businesses | $249 One-Time, $0 Hosting</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/favicon.svg">
 <meta name="theme-color" content="#06182e">
-<meta name="description" content="Premium demo websites by Muhammad: forty-four personalized Florida and Texas plumbing, HVAC, roofing, and electrical demos plus dental, law firm, and restaurant concepts built to shine on large displays.">
+<meta name="description" content="Professional websites for US local businesses by Muhammad: $249 one-time, $0 hosting, live in 3–5 business days, you own your domain and code. Browse 48 demo websites for plumbing, HVAC, roofing, and electrical businesses.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad — Websites for Local Businesses">
+<meta property="og:description" content="$249 one-time · $0 hosting · 3–5 business days · You own everything. Browse 48 demo websites.">
+<meta property="og:url" content="https://myweb-portfolio.pages.dev/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--ink:#0b1220;--muted:#5b6b82;--bg:#f4f7fb;--card:#fff;--radius:22px;--shadow:0 18px 45px -18px rgba(11,25,55,.28)}
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-  a{text-decoration:none;color:inherit}
-  .hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:84px 24px 72px;
-    background:radial-gradient(720px 420px at 12% -10%,rgba(56,189,248,.55),transparent 60%),
-    radial-gradient(720px 460px at 88% 0%,rgba(251,191,36,.38),transparent 60%),
-    radial-gradient(900px 600px at 50% 120%,rgba(37,99,235,.5),transparent 62%),
-    linear-gradient(150deg,#06182e 0%,#0a2a52 55%,#0b3a6e 100%)}
-  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;
-    background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);
-    background-size:56px 56px;
-    -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,#000 30%,transparent 78%);
-            mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,#000 30%,transparent 78%)}
-  .hero>*{position:relative;z-index:1}
-  .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 16px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.08);backdrop-filter:blur(6px)}
-  h1{font-family:Sora,Inter,system-ui,sans-serif;font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.08;letter-spacing:-.02em;margin:26px auto 16px;max-width:820px}
-  h1 .grad{background:linear-gradient(92deg,#7dd3fc,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero p{max-width:640px;margin:0 auto;color:#c9d9ee;font-size:1.06rem}
-  .stats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:38px}
-  .stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:14px 22px;backdrop-filter:blur(8px);min-width:140px}
-  .stat b{display:block;font-family:Sora,Inter,sans-serif;font-size:1.45rem}
-  .stat span{font-size:.8rem;color:#a9c2de;letter-spacing:.04em;text-transform:uppercase;font-weight:600}
-  main{max-width:1240px;margin:0 auto;padding:56px 22px 30px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:26px}
-  .card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;opacity:0;transform:translateY(26px)}
-  .card.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.25,1),box-shadow .35s}
-  .card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -20px rgba(11,25,55,.4)}
-  .thumb{height:168px;position:relative;display:flex;align-items:flex-end;padding:20px;color:#fff;overflow:hidden}
-  .thumb::before{content:"";position:absolute;inset:0;opacity:.22;background-image:radial-gradient(rgba(255,255,255,.8) 1.4px,transparent 1.5px);background-size:20px 20px}
-  .thumb .mark{position:absolute;top:18px;left:20px;width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px)}
-  .thumb .badge{position:relative;font-size:.8rem;font-weight:700;padding:6px 13px;border-radius:999px;background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px)}
+:root{--navy:#06182e;--navy2:#0a2a52;--blue:#1d4ed8;--sky:#0ea5e9;--amber:#f59e0b;--amber2:#fbbf24;--ink:#0b1220;--muted:#5b6b82;--bg:#f4f7fb;--line:#e2eaf5;--radius:20px;--shadow:0 18px 45px -18px rgba(11,25,55,.25)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}
+section[id]{scroll-margin-top:92px}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1240px;margin:0 auto;padding:0 22px;height:72px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;font-family:Sora,Inter,sans-serif;font-weight:800;letter-spacing:-.01em}
+.brand .logo{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:1.25rem;background:linear-gradient(135deg,var(--navy),var(--blue) 60%,var(--sky));box-shadow:0 8px 20px -8px rgba(29,78,216,.7)}
+.brand small{display:block;font-family:Inter,sans-serif;font-weight:600;font-size:.72rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.nav-links{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:.97rem}
+.nav-links a{color:#24344d;padding:8px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover{color:var(--blue);border-color:var(--amber)}
+.nav-cta{margin-left:6px;font-weight:800;color:#111;background:linear-gradient(92deg,var(--amber2),var(--amber));padding:12px 20px;border-radius:12px;box-shadow:0 10px 24px -10px rgba(245,158,11,.8);transition:transform .2s,filter .2s;white-space:nowrap}
+.nav-cta:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;font-size:1.3rem;color:var(--ink)}
+@media(max-width:920px){
+ .nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:10px 22px 18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+ .nav-links.open{display:flex}
+ .nav-links a{padding:13px 2px;border-bottom:1px solid #eef2f8}
+ .burger{display:block}
+ .nav-cta{display:none}
+ .nav-links .nav-cta{display:block;text-align:center;margin:14px 0 2px}
+}
+/* HERO */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(720px 420px at 10% -10%,rgba(56,189,248,.5),transparent 60%),radial-gradient(720px 460px at 92% 0%,rgba(251,191,36,.32),transparent 60%),radial-gradient(900px 600px at 50% 125%,rgba(37,99,235,.5),transparent 62%),linear-gradient(150deg,#06182e 0%,#0a2a52 55%,#0b3a6e 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.13;background-image:linear-gradient(rgba(255,255,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.35) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 85% 75% at 50% 30%,#000 30%,transparent 78%);mask-image:radial-gradient(ellipse 85% 75% at 50% 30%,#000 30%,transparent 78%)}
+.hero-in{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:78px 22px 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+@media(max-width:920px){.hero-in{grid-template-columns:1fr;padding:56px 22px 54px}}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:8px 16px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.08)}
+h1{font-family:Sora,Inter,sans-serif;font-size:clamp(2.15rem,5.2vw,3.6rem);line-height:1.1;letter-spacing:-.02em;margin:24px 0 16px}
+h1 .grad{background:linear-gradient(92deg,#7dd3fc,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:#c9d9ee;font-size:1.08rem;max-width:580px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn-primary{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.03rem;padding:16px 28px;border-radius:14px;color:#111;background:linear-gradient(92deg,var(--amber2),var(--amber));box-shadow:0 14px 34px -12px rgba(245,158,11,.65);transition:transform .2s,filter .2s}
+.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn-ghost{display:inline-flex;align-items:center;gap:10px;font-weight:700;padding:16px 26px;border-radius:14px;color:#fff;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.07);transition:background .2s,transform .2s}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.hero-note{margin-top:18px;color:#a9c2de;font-size:.93rem}
+.hero-note a{color:var(--amber2);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:14px 16px}
+.stat b{display:block;font-family:Sora,Inter,sans-serif;font-size:1.4rem}
+.stat span{font-size:.74rem;color:#a9c2de;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+/* browser mockups */
+.mock-stack{position:relative;min-height:420px}
+@media(max-width:920px){.mock-stack{min-height:360px}}
+.mock{position:absolute;width:78%;background:#fff;border-radius:16px;box-shadow:0 34px 70px -24px rgba(0,0,0,.55);overflow:hidden;color:var(--ink);transition:transform .35s}
+.mock:hover{transform:translateY(-6px) rotate(0deg)!important;z-index:3}
+.mock .bar{display:flex;align-items:center;gap:7px;background:#eef2f8;padding:10px 14px;border-bottom:1px solid var(--line)}
+.mock .dot{width:11px;height:11px;border-radius:50%}
+.mock .url{margin-left:8px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:3px 12px;font-size:.76rem;color:var(--muted);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mock .screen{padding:24px;color:#fff}
+.mock .screen h4{font-family:Sora,sans-serif;font-size:1.25rem;line-height:1.25;margin-bottom:8px}
+.mock .screen p{font-size:.88rem;opacity:.88}
+.mock .screen .pill{display:inline-block;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:700}
+.mock .rows{padding:16px 24px 20px;display:grid;gap:9px}
+.mock .row{height:11px;border-radius:6px;background:#e6edf6}
+.mock .row.short{width:55%}
+.mock1{top:0;left:0;transform:rotate(-2deg);z-index:2}
+.mock1 .screen{background:linear-gradient(135deg,#06182e,#2563eb 62%,#0ea5e9)}
+.mock2{bottom:0;right:0;transform:rotate(2.2deg)}
+.mock2 .screen{background:linear-gradient(135deg,#1c1917,#44403c 55%,#ea580c 135%)}
+/* trust bar */
+.trustbar{background:#fff;border-bottom:1px solid var(--line)}
+.trustbar-in{max-width:1240px;margin:0 auto;padding:20px 22px;display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:center;font-weight:700;font-size:.95rem;color:#24344d}
+.trustbar span::before{content:"✓";color:var(--blue);font-weight:800;margin-right:8px}
+/* sections */
+main{max-width:1240px;margin:0 auto;padding:64px 22px 20px}
+.section-head{margin-bottom:26px}
+.section-head .kicker{font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.section-head h2{font-family:Sora,Inter,sans-serif;font-size:clamp(1.7rem,3.6vw,2.45rem);letter-spacing:-.02em;margin-top:6px}
+.section-head p{color:var(--muted);max-width:760px;margin-top:8px}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.filter-btn{font:inherit;font-weight:700;font-size:.94rem;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#24344d;cursor:pointer;transition:all .2s}
+.filter-btn:hover{border-color:var(--blue);color:var(--blue)}
+.filter-btn.active{background:linear-gradient(92deg,var(--blue),var(--sky));color:#fff;border-color:transparent;box-shadow:0 10px 22px -10px rgba(29,78,216,.7)}
+.search{margin-left:auto;position:relative}
+.search input{font:inherit;padding:11px 16px 11px 40px;border:1px solid var(--line);border-radius:999px;background:#fff;width:250px;max-width:100%}
+.search::before{content:"⌕";position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.1rem}
+@media(max-width:640px){.search{margin-left:0;width:100%}.search input{width:100%}}
+.result-count{color:var(--muted);font-size:.92rem;font-weight:600;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:24px}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-7px);box-shadow:0 30px 60px -20px rgba(11,25,55,.38)}
+.card[hidden]{display:none}
+.thumb{height:158px;position:relative;display:flex;align-items:flex-end;padding:18px;color:#fff;overflow:hidden}
+.thumb::before{content:"";position:absolute;inset:0;opacity:.2;background-image:radial-gradient(rgba(255,255,255,.85) 1.4px,transparent 1.5px);background-size:20px 20px}
+.thumb .mark{position:absolute;top:16px;left:18px;width:50px;height:50px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35)}
+.thumb .badge{position:relative;font-size:.79rem;font-weight:700;padding:6px 13px;border-radius:999px;background:rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.3)}
+
   .t-cds{background:linear-gradient(135deg,#06182e,#2563eb 62%,#0ea5e9)}
+
   .t-ponds{background:linear-gradient(120deg,#0f766e,#06b6d4 55%,#f97316 130%)}
+
   .t-charlies{background:linear-gradient(135deg,#123527,#1d5c3f 60%,#b08a3c 135%)}
+
   .t-dons{background:linear-gradient(135deg,#7c2d12,#c2410c 55%,#334155 130%)}
+
   .t-aces{background:linear-gradient(135deg,#0b0b18,#312e81 60%,#365314 135%)}
+
   .t-roofing{background:linear-gradient(135deg,#1c1917,#44403c 55%,#ea580c 135%)}
+
   .t-dental{background:linear-gradient(135deg,#0f766e,#2dd4bf 60%,#e0f2fe 140%)}
+
   .t-law{background:linear-gradient(135deg,#0a1128,#1e3a5f 60%,#b08a3c 140%)}
+
   .t-restaurant{background:linear-gradient(135deg,#292524,#7c2d12 55%,#d97706 135%)}
 
+
   .t-brevard{background:linear-gradient(135deg,#082f49,#0891b2 60%,#fb7185 140%)}
+
   .t-avalon{background:linear-gradient(135deg,#064e3b,#059669 60%,#d4af37 140%)}
+
   .t-peace{background:linear-gradient(135deg,#0c4a6e,#38bdf8 65%,#fde68a 145%)}
+
   .t-cjbass{background:linear-gradient(135deg,#134e4a,#0d9488 60%,#fb923c 140%)}
+
   .t-hh{background:linear-gradient(135deg,#1e293b,#334155 55%,#b45309 140%)}
+
   .t-platinum{background:linear-gradient(135deg,#111827,#64748b 60%,#22d3ee 145%)}
+
   .t-fresh{background:linear-gradient(135deg,#0369a1,#2dd4bf 65%,#a7f3d0 145%)}
+
   .t-naples{background:linear-gradient(135deg,#0a1f44,#1d4ed8 55%,#c9a227 140%)}
+
   .t-echols{background:linear-gradient(135deg,#292524,#92400e 60%,#0f766e 145%)}
 
-  .t-fineair{background:linear-gradient(135deg,#082f49,#0ea5e9 60%,#a5f3fc 145%)}
-  .t-personal{background:linear-gradient(135deg,#431407,#ea580c 55%,#fde68a 145%)}
-  .t-response{background:linear-gradient(135deg,#450a0a,#dc2626 55%,#fbbf24 145%)}
-  .t-cool{background:linear-gradient(135deg,#0c4a6e,#0284c7 55%,#67e8f9 145%)}
-  .t-efg{background:linear-gradient(135deg,#1e3a8a,#2563eb 55%,#93c5fd 145%)}
-  .t-rainbow{background:linear-gradient(120deg,#7c2d12,#db2777 45%,#2563eb 90%)}
-  .t-servicemax{background:linear-gradient(135deg,#111827,#7c3aed 60%,#f59e0b 145%)}
-  .t-alpha{background:linear-gradient(135deg,#134e4a,#14b8a6 55%,#fef3c7 145%)}
-  .t-assurance{background:linear-gradient(135deg,#0a1128,#1d4ed8 55%,#fb923c 145%)}
-  .t-griggs{background:linear-gradient(135deg,#292524,#78350f 55%,#d6d3d1 145%)}
-  .section-head{margin:8px 0 26px}.section-head h2{font-family:Sora,Inter,sans-serif;font-size:clamp(1.6rem,3.4vw,2.3rem);letter-spacing:-.02em}.section-head p{color:var(--muted);max-width:720px;margin-top:6px}.section-head.more{margin-top:64px}
-  .body{padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
-  .body h2{font-family:Sora,Inter,sans-serif;font-size:1.32rem;letter-spacing:-.01em}
-  .city{color:var(--muted);font-weight:600;font-size:.9rem;margin-top:-6px}
-  .angle{color:#334155;font-size:.97rem;flex:1}
-  .meta{display:flex;flex-wrap:wrap;gap:8px}
-  .chip{font-size:.78rem;font-weight:700;padding:5px 11px;border-radius:999px;background:#eef4fc;color:#1e40af}
-  .chip.warn{background:#fff7e6;color:#92400e}
-  .open{margin-top:8px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;padding:14px 20px;border-radius:14px;color:#fff;background:linear-gradient(92deg,#1d4ed8,#0ea5e9);transition:filter .25s,transform .25s}
-  .open:hover{filter:brightness(1.12);transform:translateY(-2px)}
-  .note{max-width:820px;margin:44px auto 0;background:#fff;border:1px solid #e2eaf5;border-radius:18px;padding:24px 28px;color:#334155;box-shadow:var(--shadow)}
-  .note h3{font-family:Sora,Inter,sans-serif;margin-bottom:8px}
-  .order-cta{display:inline-flex;align-items:center;gap:10px;margin-top:30px;font-weight:800;font-size:1.05rem;padding:16px 30px;border-radius:16px;color:#111;background:linear-gradient(92deg,#fbbf24,#f59e0b);box-shadow:0 14px 34px -12px rgba(245,158,11,.65);transition:transform .25s,filter .25s}
-  .order-cta:hover{transform:translateY(-2px);filter:brightness(1.05)}
-  .order-cta.small{margin-top:18px;font-size:1rem;padding:14px 26px}
-  footer{text-align:center;color:var(--muted);padding:38px 22px 48px;font-size:.92rem}
 
-  .contact-line{margin-top:20px;color:#c9d9ee;font-size:.98rem}
-  .contact-line a{color:#fbbf24;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-  .pricing{margin-top:64px;background:linear-gradient(150deg,#06182e,#0a2a52 60%,#0b3a6e);color:#fff;border-radius:28px;padding:42px 36px;box-shadow:var(--shadow)}
-  .pricing h2{font-family:Sora,Inter,sans-serif;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.02em}
-  .pricing .sub{color:#c9d9ee;max-width:720px;margin-top:8px}
-  .price-grid{display:grid;grid-template-columns:320px 1fr;gap:30px;margin-top:30px;align-items:start}
-  @media(max-width:820px){.price-grid{grid-template-columns:1fr}.pricing{padding:32px 22px}}
-  .price-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:28px}
-  .price-card .amount{font-family:Sora,sans-serif;font-size:3rem;font-weight:800;line-height:1}
-  .price-card .per{color:#c9d9ee;margin:6px 0 18px}
-  .includes{list-style:none;display:grid;gap:11px;color:#e6eef9;font-size:.97rem}
-  .includes li{padding-left:30px;position:relative}
-  .includes li::before{content:"✓";position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:linear-gradient(92deg,#1d4ed8,#0ea5e9);color:#fff;font-size:.75rem;font-weight:800;display:grid;place-items:center}
-  .faq{margin-top:64px}
-  .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
-  @media(max-width:820px){.faq-grid{grid-template-columns:1fr}}
-  .faq details{background:#fff;border:1px solid #e2eaf5;border-radius:16px;padding:20px 22px;box-shadow:var(--shadow)}
-  .faq summary{font-family:Sora,Inter,sans-serif;font-weight:700;cursor:pointer}
-  .faq details p{color:#334155;margin-top:10px;font-size:.96rem}
-  footer a{color:#1d4ed8;font-weight:600}
-  .trust{margin-top:64px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
-  @media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
-  .step{background:#fff;border:1px solid #e2eaf5;border-radius:16px;padding:22px;box-shadow:var(--shadow)}
-  .step b.num{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(92deg,#1d4ed8,#0ea5e9);color:#fff;margin-bottom:12px}
-  .step h3{font-family:Sora,Inter,sans-serif;margin-bottom:8px}.step p{color:#334155;font-size:.95rem}
-  .about{margin-top:64px;background:#fff;border:1px solid #e2eaf5;border-radius:20px;padding:34px;box-shadow:var(--shadow)}
-  .about h2{font-family:Sora,Inter,sans-serif;font-size:clamp(1.6rem,3.4vw,2.3rem);letter-spacing:-.02em;margin-bottom:14px}
-  .about p{color:#334155;margin-bottom:12px;max-width:820px}.about a{color:#1d4ed8;font-weight:600}
-  .clear{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:820px){.clear{grid-template-columns:1fr}}
-  .clear div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:20px}
-  .clear h3{margin-bottom:10px}.clear li{margin-left:18px;color:#e6eef9;margin-bottom:7px;font-size:.95rem}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{opacity:1;transform:none;transition:none}.card:hover,.open:hover{transform:none}}
+  .t-fineair{background:linear-gradient(135deg,#082f49,#0ea5e9 60%,#a5f3fc 145%)}
+
+  .t-personal{background:linear-gradient(135deg,#431407,#ea580c 55%,#fde68a 145%)}
+
+  .t-response{background:linear-gradient(135deg,#450a0a,#dc2626 55%,#fbbf24 145%)}
+
+  .t-cool{background:linear-gradient(135deg,#0c4a6e,#0284c7 55%,#67e8f9 145%)}
+
+  .t-efg{background:linear-gradient(135deg,#1e3a8a,#2563eb 55%,#93c5fd 145%)}
+
+  .t-rainbow{background:linear-gradient(120deg,#7c2d12,#db2777 45%,#2563eb 90%)}
+
+  .t-servicemax{background:linear-gradient(135deg,#111827,#7c3aed 60%,#f59e0b 145%)}
+
+  .t-alpha{background:linear-gradient(135deg,#134e4a,#14b8a6 55%,#fef3c7 145%)}
+
+  .t-assurance{background:linear-gradient(135deg,#0a1128,#1d4ed8 55%,#fb923c 145%)}
+
+  .t-griggs{background:linear-gradient(135deg,#292524,#78350f 55%,#d6d3d1 145%)}
+.body{padding:22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.body h3{font-family:Sora,Inter,sans-serif;font-size:1.24rem;letter-spacing:-.01em;line-height:1.3}
+.tag{flex-shrink:0;font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:#fff7e6;color:#92400e}
+.city{color:var(--muted);font-weight:600;font-size:.9rem}
+.angle{color:#334155;font-size:.96rem;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.78rem;font-weight:700;padding:5px 11px;border-radius:999px;background:#eef4fc;color:#1e40af}
+.chip.warn{background:#fff7e6;color:#92400e}
+.open{margin-top:8px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;padding:13px 20px;border-radius:13px;color:#fff;background:linear-gradient(92deg,var(--blue),var(--sky));transition:filter .2s,transform .2s}
+.open:hover{filter:brightness(1.13);transform:translateY(-2px)}
+.empty{display:none;text-align:center;padding:52px 22px;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);font-weight:600}
+/* how / about / pricing / faq / contact */
+.block{margin-top:84px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:var(--shadow)}
+.step b.num{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(92deg,var(--blue),var(--sky));color:#fff;margin-bottom:14px;font-family:Sora,sans-serif}
+.step h3{font-family:Sora,Inter,sans-serif;margin-bottom:8px}
+.step p{color:#334155;font-size:.95rem}
+.step a,.about a,.faq a{color:var(--blue);font-weight:600}
+.about{background:#fff;border:1px solid var(--line);border-radius:24px;padding:40px;box-shadow:var(--shadow);display:grid;grid-template-columns:280px 1fr;gap:40px}
+@media(max-width:820px){.about{grid-template-columns:1fr;padding:30px 24px}}
+.about-card{background:linear-gradient(160deg,var(--navy),var(--navy2) 60%,#0b3a6e);color:#fff;border-radius:20px;padding:30px;text-align:center;align-self:start}
+.about-card .avatar{width:92px;height:92px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;font-family:Sora,sans-serif;font-size:2.4rem;font-weight:800;background:linear-gradient(135deg,var(--amber2),var(--amber));color:#111;border:4px solid rgba(255,255,255,.35)}
+.about-card h3{font-family:Sora,sans-serif;font-size:1.4rem}
+.about-card p{color:#c9d9ee;font-size:.92rem;margin-top:6px}
+.about-card .facts{margin-top:18px;display:grid;gap:9px;text-align:left;font-size:.9rem}
+.about-card .facts span::before{content:"✓";color:var(--amber2);font-weight:800;margin-right:9px}
+.about h2{font-family:Sora,Inter,sans-serif;font-size:clamp(1.6rem,3.4vw,2.3rem);letter-spacing:-.02em;margin-bottom:14px}
+.about .copy p{color:#334155;margin-bottom:13px}
+.honest{background:#fff7e6;border:1px solid #fde3ae;border-radius:14px;padding:18px 20px;color:#6b4e12!important}
+.pricing{background:linear-gradient(150deg,var(--navy),var(--navy2) 60%,#0b3a6e);color:#fff;border-radius:28px;padding:46px 40px;box-shadow:var(--shadow)}
+@media(max-width:640px){.pricing{padding:34px 22px}}
+.pricing h2{font-family:Sora,Inter,sans-serif;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:-.02em}
+.pricing .sub{color:#c9d9ee;max-width:720px;margin-top:8px}
+.price-grid{display:grid;grid-template-columns:330px 1fr;gap:32px;margin-top:32px;align-items:start}
+@media(max-width:860px){.price-grid{grid-template-columns:1fr}}
+.price-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:30px}
+.price-card .amount{font-family:Sora,sans-serif;font-size:3.2rem;font-weight:800;line-height:1}
+.price-card .per{color:#c9d9ee;margin:8px 0 20px}
+.includes{list-style:none;display:grid;gap:12px;color:#e6eef9;font-size:.97rem}
+.includes li{padding-left:32px;position:relative}
+.includes li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:linear-gradient(92deg,var(--blue),var(--sky));color:#fff;font-size:.76rem;font-weight:800;display:grid;place-items:center}
+.clear{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:820px){.clear{grid-template-columns:1fr}}
+.clear div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:22px}
+.clear h3{margin-bottom:10px;font-family:Sora,sans-serif}
+.clear li{margin-left:18px;color:#e6eef9;margin-bottom:7px;font-size:.95rem}
+.clear a{color:#7dd3fc;font-weight:700}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+@media(max-width:820px){.faq-grid{grid-template-columns:1fr}}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{width:100%;text-align:left;font:inherit;font-family:Sora,Inter,sans-serif;font-weight:700;background:none;border:none;padding:20px 22px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;color:var(--ink)}
+.faq-q .chev{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:#eef4fc;color:var(--blue);display:grid;place-items:center;transition:transform .3s}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 22px 20px;color:#334155;font-size:.96rem}
+.faq-item.open .faq-a{display:block}
+.contact{background:linear-gradient(150deg,var(--navy),var(--navy2) 60%,#0b3a6e);color:#fff;border-radius:28px;padding:52px 40px;text-align:center;box-shadow:var(--shadow)}
+.contact h2{font-family:Sora,sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em}
+.contact p{color:#c9d9ee;max-width:620px;margin:12px auto 0}
+.contact .hero-ctas{justify-content:center}
+/* footer */
+footer{background:var(--navy);color:#a9c2de;margin-top:84px}
+.foot-in{max-width:1240px;margin:0 auto;padding:56px 22px 30px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:38px}
+@media(max-width:900px){.foot-in{grid-template-columns:1fr 1fr}}@media(max-width:540px){.foot-in{grid-template-columns:1fr}}
+footer .brand{color:#fff}
+footer h4{color:#fff;font-family:Sora,sans-serif;margin-bottom:14px;font-size:1rem}
+footer ul{list-style:none;display:grid;gap:9px;font-size:.94rem}
+footer a:hover{color:var(--amber2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);max-width:1240px;margin:0 auto;padding:22px;font-size:.87rem;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.mock,.open,.btn-primary,.btn-ghost{transition:none}.card:hover,.mock:hover{transform:none}}
 </style>
 </head>
 <body>
-<header class="hero">
-  <span class="eyebrow">Website Portfolio by Muhammad</span>
-  <h1>Forty-eight businesses. Forty-eight websites<br>built to <span class="grad">win customers.</span></h1>
-  <p>Fast, professional websites for local businesses — built by Muhammad and designed to shine on large computer displays as well as phones. Forty-four demos are personalized for real Florida and Texas plumbing, HVAC, roofing, and electrical businesses; four more show range across roofing, dental, law, and restaurants.</p>
-  <div class="stats">
-    <div class="stat"><b>48</b><span>Demo websites</span></div>
-    <div class="stat"><b>$249</b><span>One-time price</span></div>
-    <div class="stat"><b>$0</b><span>Hosting cost</span></div>
-    <div class="stat"><b>7</b><span>Industries covered</span></div>
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Muhammad — Websites for Local Businesses, home">
+      <span class="logo" aria-hidden="true">M</span>
+      <span>Muhammad<small>Websites for Local Businesses</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#demos">Demos</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="/order/">Order — $249</a>
+    </div>
   </div>
-  <a class="order-cta" href="/order/">Order your website — $249 →</a>
-  <p class="contact-line">Questions first? Muhammad replies personally within 1 business day — email <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a></p>
-</header>
-<main>
-  <div class="section-head"><h2>Personalized demos — plumbing, HVAC, roofing &amp; electrical</h2><p>Prepared for forty-four real Florida and Texas businesses with their real names, cities, and phone numbers — each with its own identity, services, and quote form.</p></div>
-  <div class="grid">
-    <article class="card">
-      <div class="thumb t-cds">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fbbf24"/></svg></div>
-        <span class="badge">★★★★★ 5.0 · 64 Google reviews</span>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <span class="eyebrow">Websites for US Local Businesses</span>
+      <h1>A professional website for your business — <span class="grad">$249, one time.</span></h1>
+      <p class="lead">I'm Muhammad. I build fast, professional websites for plumbers, HVAC, roofing, and electrical businesses — designed to turn Google searches into phone calls. No monthly fees, no agency, no lock-in: you own your domain and your code.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="/order/">Order your website — $249 →</a>
+        <a class="btn-ghost" href="#demos">Browse 48 demos</a>
       </div>
+      <p class="hero-note">Questions first? I reply personally within 1 business day — <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a></p>
+      <div class="stats">
+        <div class="stat"><b>48</b><span>Demo websites</span></div>
+        <div class="stat"><b>$249</b><span>One-time price</span></div>
+        <div class="stat"><b>$0</b><span>Hosting cost</span></div>
+        <div class="stat"><b>3–5 days</b><span>Business-day delivery</span></div>
+      </div>
+    </div>
+    <div class="mock-stack" aria-hidden="true">
+      <a class="mock mock1" href="cds-plumbing/index.html" tabindex="-1">
+        <div class="bar"><span class="dot" style="background:#f87171"></span><span class="dot" style="background:#fbbf24"></span><span class="dot" style="background:#34d399"></span><span class="url">cds-plumbing demo</span></div>
+        <div class="screen"><h4>CDS Plumbing Services</h4><p>Leesburg, FL · ★★★★★ 5.0 · 64 Google reviews</p><span class="pill">Request a quote →</span></div>
+        <div class="rows"><div class="row"></div><div class="row short"></div></div>
+      </a>
+      <a class="mock mock2" href="roofing-demo/index.html" tabindex="-1">
+        <div class="bar"><span class="dot" style="background:#f87171"></span><span class="dot" style="background:#fbbf24"></span><span class="dot" style="background:#34d399"></span><span class="url">roofing concept demo</span></div>
+        <div class="screen"><h4>Summit Ridge Roofing</h4><p>Roofing concept · Free inspection form</p><span class="pill">Get a free inspection →</span></div>
+        <div class="rows"><div class="row"></div><div class="row short"></div></div>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="trustbar"><div class="trustbar-in">
+  <span>Secure checkout with Polar</span>
+  <span>You own domain + code</span>
+  <span>$0 hosting on Cloudflare</span>
+  <span>2 revision rounds included</span>
+  <span>Direct with Muhammad — no agency</span>
+</div></div>
+
+<main>
+  <section id="demos">
+    <div class="section-head">
+      <span class="kicker">Demo Gallery</span>
+      <h2>48 demo websites — see the standard you get</h2>
+      <p>44 demos are personalized for real Florida and Texas plumbing, HVAC, roofing, and electrical businesses with their real names, cities, and phone numbers. 4 more are concept demos for other industries. <b>Honest note:</b> these are design concepts I prepared to show my work — not client websites, and the businesses named are not my clients (yet).</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter demos by industry">
+      <button class="filter-btn active" data-filter="all">All demos (48)</button>
+      <button class="filter-btn" data-filter="plumbing">Plumbing (23)</button>
+      <button class="filter-btn" data-filter="hvac">HVAC (19)</button>
+      <button class="filter-btn" data-filter="roofing">Roofing (3)</button>
+      <button class="filter-btn" data-filter="electrical">Electrical (2)</button>
+      <button class="filter-btn" data-filter="concept">Concept (4)</button>
+      <label class="search"><span class="sr-only" style="position:absolute;left:-9999px">Search demos</span><input type="search" id="demoSearch" placeholder="Search name or city…" aria-label="Search demos by name or city"></label>
+    </div>
+    <p class="result-count" id="resultCount" aria-live="polite">Showing all 48 demos</p>
+    <div class="grid" id="demoGrid">
+<article class="card" data-cat="plumbing" data-search="cds plumbing services leesburg, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fbbf24"/></svg></div><span class="badge">★★★★★ 5.0 · 64 Google reviews</span></div>
       <div class="body">
-        <h2>CDS Plumbing Services</h2>
+        <div class="card-top"><h3>CDS Plumbing Services</h3><span class="tag">Plumbing</span></div>
         <p class="city">Leesburg, FL · Plumbing</p>
         <p class="angle">Perfect five-star reputation, but their website is literally a parked “Coming Soon” page. This demo is the working website they're missing.</p>
         <div class="meta"><span class="chip">Site: Coming Soon page</span><span class="chip warn">Phone only</span></div>
-        <a class="open" href="cds-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="cds-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-ponds">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div>
-        <span class="badge">★★★★★ 4.9 · 193 reviews</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="ponds heating and cooling ocala, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div><span class="badge">★★★★★ 4.9 · 193 reviews</span></div>
       <div class="body">
-        <h2>Ponds Heating and Cooling</h2>
+        <div class="card-top"><h3>Ponds Heating and Cooling</h3><span class="tag">HVAC</span></div>
         <p class="city">Ocala, FL · HVAC</p>
         <p class="angle">193 reviews at 4.9 stars, yet their thin website can't even take a quote request. Demo adds a thermostat-style hero and a working quote form layout.</p>
         <div class="meta"><span class="chip">Site: thin one-pager</span><span class="chip warn">Phone only</span></div>
-        <a class="open" href="ponds-heating-cooling/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="ponds-heating-cooling/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-charlies">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#e7c873"/></svg></div>
-        <span class="badge">Locally owned · Leesburg, FL</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="charlie&#x27;s plumbing leesburg, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#e7c873"/></svg></div><span class="badge">Locally owned · Leesburg, FL</span></div>
       <div class="body">
-        <h2>Charlie's Plumbing</h2>
+        <div class="card-top"><h3>Charlie's Plumbing</h3><span class="tag">Plumbing</span></div>
         <p class="city">Leesburg, FL · Plumbing</p>
         <p class="angle">Their listed website belongs to a different company in Illinois. This heritage-style demo gives them the correct, proud local presence. No rating claimed — unverified.</p>
         <div class="meta"><span class="chip">Site: wrong company</span><span class="chip warn">Phone only</span></div>
-        <a class="open" href="charlies-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="charlies-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-dons">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fdba74"/></svg></div>
-        <span class="badge">★★★★★ 4.7 · 46 Angi reviews</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="don&#x27;s plumbing lecanto, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fdba74"/></svg></div><span class="badge">★★★★★ 4.7 · 46 Angi reviews</span></div>
       <div class="body">
-        <h2>Don's Plumbing</h2>
+        <div class="card-top"><h3>Don's Plumbing</h3><span class="tag">Plumbing</span></div>
         <p class="city">Lecanto, FL · Plumbing</p>
         <p class="angle">Warm local business stuck with a dated template site — and a verified email address, making this the easiest first outreach from Pakistan.</p>
         <div class="meta"><span class="chip">Site: dated template</span><span class="chip">Email verified ✓</span></div>
-        <a class="open" href="dons-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="dons-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-aces">
-        <div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#a3e635"><path d="M12 2c.6 3.9-4.9 6.2-4.9 10a4.4 4.4 0 0 0 3.9 4.4c-.3 1.6-1 2.9-2.1 3.6h6.2c-1.1-.7-1.8-2-2.1-3.6A4.4 4.4 0 0 0 16.9 12C16.9 8.2 11.4 5.9 12 2Z"/></svg></div>
-        <span class="badge">★★★★★ 4.9 · 90 Angi reviews</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="aces drain ocala, fl · drain &amp; sewer">
+      <div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#a3e635"><path d="M12 2c.6 3.9-4.9 6.2-4.9 10a4.4 4.4 0 0 0 3.9 4.4c-.3 1.6-1 2.9-2.1 3.6h6.2c-1.1-.7-1.8-2-2.1-3.6A4.4 4.4 0 0 0 16.9 12C16.9 8.2 11.4 5.9 12 2Z"/></svg></div><span class="badge">★★★★★ 4.9 · 90 Angi reviews</span></div>
       <div class="body">
-        <h2>Aces Drain</h2>
+        <div class="card-top"><h3>Aces Drain</h3><span class="tag">Drain &amp; Sewer</span></div>
         <p class="city">Ocala, FL · Drain &amp; Sewer</p>
         <p class="angle">Drain specialists with a 4.9 Angi reputation and a broken old website. Dark, bold ace-themed demo built for urgent calls.</p>
         <div class="meta"><span class="chip">Site: broken / thin</span><span class="chip warn">Phone only</span></div>
-        <a class="open" href="aces-drain/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="aces-drain/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-
-    <article class="card">
-      <div class="thumb t-brevard">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div>
-        <span class="badge">Cocoa, FL · HVAC</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="all brevard air &amp; heat cocoa, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div><span class="badge">Cocoa, FL · HVAC</span></div>
       <div class="body">
-        <h2>All Brevard Air &amp; Heat</h2>
+        <div class="card-top"><h3>All Brevard Air &amp; Heat</h3><span class="tag">HVAC</span></div>
         <p class="city">Cocoa, FL · HVAC</p>
         <p class="angle">Space Coast comfort with a dark, modern identity — AC repair, installation, and maintenance with an easy quote path.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="all-brevard-air-heat/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="all-brevard-air-heat/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-avalon">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div>
-        <span class="badge">Spring Hill, FL · HVAC</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="avalon air &amp; heating spring hill, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div><span class="badge">Spring Hill, FL · HVAC</span></div>
       <div class="body">
-        <h2>Avalon Air &amp; Heating</h2>
+        <div class="card-top"><h3>Avalon Air &amp; Heating</h3><span class="tag">HVAC</span></div>
         <p class="city">Spring Hill, FL · HVAC</p>
         <p class="angle">A calmer kind of home comfort — premium Nature Coast design with clear services and a simple quote form.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="avalon-air-heating/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="avalon-air-heating/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-peace">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Bradenton, FL · Plumbing</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="peace of mind plumbing bradenton, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Bradenton, FL · Plumbing</span></div>
       <div class="body">
-        <h2>Peace of Mind Plumbing</h2>
+        <div class="card-top"><h3>Peace of Mind Plumbing</h3><span class="tag">Plumbing</span></div>
         <p class="city">Bradenton, FL · Plumbing</p>
         <p class="angle">Plumbing help without the worry — calm coastal design built around a clear, step-by-step process.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="peace-of-mind-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="peace-of-mind-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-cjbass">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Fernandina Beach, FL · Plumbing</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="cj bass plumbing fernandina beach, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Fernandina Beach, FL · Plumbing</span></div>
       <div class="body">
-        <h2>CJ Bass Plumbing</h2>
+        <div class="card-top"><h3>CJ Bass Plumbing</h3><span class="tag">Plumbing</span></div>
         <p class="city">Fernandina Beach, FL · Plumbing</p>
         <p class="angle">Amelia Island coastal identity with local service areas, clear services, and click-to-call throughout.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="cj-bass-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="cj-bass-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-hh">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Family owned since 1987 · 130 Google reviews</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="h&amp;h plumbing contractors melbourne, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Family owned since 1987 · 130 Google reviews</span></div>
       <div class="body">
-        <h2>H&amp;H Plumbing Contractors</h2>
+        <div class="card-top"><h3>H&amp;H Plumbing Contractors</h3><span class="tag">Plumbing</span></div>
         <p class="city">Melbourne, FL · Plumbing</p>
         <p class="angle">Heritage design for a family business serving Melbourne since 1987 — trust first, quote form ready.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="hh-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="hh-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-platinum">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div>
-        <span class="badge">Dunnellon, FL · HVAC</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="platinum air solutions dunnellon, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div><span class="badge">Dunnellon, FL · HVAC</span></div>
       <div class="body">
-        <h2>Platinum Air Solutions</h2>
+        <div class="card-top"><h3>Platinum Air Solutions</h3><span class="tag">HVAC</span></div>
         <p class="city">Dunnellon, FL · HVAC</p>
         <p class="angle">Sleek platinum-standard HVAC design with a thermostat-style hero and fast quote requests.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="platinum-air-solutions/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="platinum-air-solutions/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-fresh">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div>
-        <span class="badge">Riverview, FL · HVAC</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="fresh air a/c services riverview, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg></div><span class="badge">Riverview, FL · HVAC</span></div>
       <div class="body">
-        <h2>Fresh Air A/C Services</h2>
+        <div class="card-top"><h3>Fresh Air A/C Services</h3><span class="tag">HVAC</span></div>
         <p class="city">Riverview, FL · HVAC</p>
         <p class="angle">Breezy Tampa Bay identity — fresh, friendly design with clear services and one-tap calling.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="fresh-air-ac/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="fresh-air-ac/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-naples">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Naples, FL · Plumbing</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="naples plumbing llc naples, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Naples, FL · Plumbing</span></div>
       <div class="body">
-        <h2>Naples Plumbing LLC</h2>
+        <div class="card-top"><h3>Naples Plumbing LLC</h3><span class="tag">Plumbing</span></div>
         <p class="city">Naples, FL · Plumbing</p>
         <p class="angle">Upscale coastal-luxury design for an owner-led plumbing company serving Naples homes.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="naples-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="naples-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-echols">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Family since 1975 · Plumbing + AC</span>
-      </div>
+<article class="card" data-cat="plumbing hvac" data-search="echols plumbing &amp; air conditioning okeechobee, fl · plumbing + hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Family since 1975 · Plumbing + AC</span></div>
       <div class="body">
-        <h2>Echols Plumbing &amp; Air Conditioning</h2>
+        <div class="card-top"><h3>Echols Plumbing &amp; Air Conditioning</h3><span class="tag">Plumbing + HVAC</span></div>
         <p class="city">Okeechobee, FL · Plumbing + HVAC</p>
         <p class="angle">Two trades, one trusted family name since 1975 — heritage design covering plumbing and air conditioning.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="echols-plumbing-ac/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="echols-plumbing-ac/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-fineair">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">BBB A+ · HVAC</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="fine-air cooling and heating fort myers, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">BBB A+ · HVAC</span></div>
       <div class="body">
-        <h2>Fine-Air Cooling and Heating</h2>
+        <div class="card-top"><h3>Fine-Air Cooling and Heating</h3><span class="tag">HVAC</span></div>
         <p class="city">Fort Myers, FL · HVAC</p>
         <p class="angle">Strong credentials finally matched by a premium site with online quote requests.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="fine-air-cooling/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="fine-air-cooling/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-personal">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Family since 1989 · Plumbing</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="my personal plumber deltona, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Family since 1989 · Plumbing</span></div>
       <div class="body">
-        <h2>My Personal Plumber</h2>
+        <div class="card-top"><h3>My Personal Plumber</h3><span class="tag">Plumbing</span></div>
         <p class="city">Deltona, FL · Plumbing</p>
         <p class="angle">The owner answers himself — personal-trust design built around that promise.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="my-personal-plumber/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="my-personal-plumber/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-response">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Since 2014 · Emergency plumbing</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="plumbing response team st. cloud, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Since 2014 · Emergency plumbing</span></div>
       <div class="body">
-        <h2>Plumbing Response Team</h2>
+        <div class="card-top"><h3>Plumbing Response Team</h3><span class="tag">Plumbing</span></div>
         <p class="city">St. Cloud, FL · Plumbing</p>
         <p class="angle">Fast-response identity with a clear emergency quote path for urgent jobs.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="plumbing-response-team/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="plumbing-response-team/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-cool">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">BBB A+ · Owner-led HVAC</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="cool solutions of central florida sanford, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">BBB A+ · Owner-led HVAC</span></div>
       <div class="body">
-        <h2>Cool Solutions of Central Florida</h2>
+        <div class="card-top"><h3>Cool Solutions of Central Florida</h3><span class="tag">HVAC</span></div>
         <p class="city">Sanford, FL · HVAC</p>
         <p class="angle">One number, owner's face, simple booking — clean Central Florida comfort design.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="cool-solutions/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="cool-solutions/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-efg">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Plumbing + Backflow</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="efg plumbing &amp; backflow crestview, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Plumbing + Backflow</span></div>
       <div class="body">
-        <h2>EFG Plumbing &amp; Backflow</h2>
+        <div class="card-top"><h3>EFG Plumbing &amp; Backflow</h3><span class="tag">Plumbing</span></div>
         <p class="city">Crestview, FL · Plumbing</p>
         <p class="angle">Backflow specialty front and center with quote requests for homes and businesses.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="efg-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="efg-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-rainbow">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Family since 1978 · HVAC</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="rainbow lakes heating &amp; air dunnellon, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Family since 1978 · HVAC</span></div>
       <div class="body">
-        <h2>Rainbow Lakes Heating &amp; Air</h2>
+        <div class="card-top"><h3>Rainbow Lakes Heating &amp; Air</h3><span class="tag">HVAC</span></div>
         <p class="city">Dunnellon, FL · HVAC</p>
         <p class="angle">45+ years of family heritage with a warm, modern comfort design.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="rainbow-lakes-heating-air/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="rainbow-lakes-heating-air/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-servicemax">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Plumbing + HVAC</span>
-      </div>
+<article class="card" data-cat="plumbing hvac" data-search="servicemax of indian river vero beach, fl · plumbing + hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Plumbing + HVAC</span></div>
       <div class="body">
-        <h2>ServiceMax of Indian River</h2>
+        <div class="card-top"><h3>ServiceMax of Indian River</h3><span class="tag">Plumbing + HVAC</span></div>
         <p class="city">Vero Beach, FL · Plumbing + HVAC</p>
         <p class="angle">Two trades, one call — bold dual-service design for the whole house.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="servicemax-indian-river/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="servicemax-indian-river/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-alpha">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Comfort by design · HVAC</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="alpha comfort design altamonte springs, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Comfort by design · HVAC</span></div>
       <div class="body">
-        <h2>Alpha Comfort Design</h2>
+        <div class="card-top"><h3>Alpha Comfort Design</h3><span class="tag">HVAC</span></div>
         <p class="city">Altamonte Springs, FL · HVAC</p>
         <p class="angle">Design-led comfort for Altamonte Springs and Lake Mary homeowners.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="alpha-comfort-design/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="alpha-comfort-design/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-assurance">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Space Coast HVAC</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="assurance aire titusville, fl · hvac">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Space Coast HVAC</span></div>
       <div class="body">
-        <h2>Assurance Aire</h2>
+        <div class="card-top"><h3>Assurance Aire</h3><span class="tag">HVAC</span></div>
         <p class="city">Titusville, FL · HVAC</p>
         <p class="angle">Same-day quote path with a calm, assured Space Coast identity.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="assurance-aire/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="assurance-aire/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-griggs">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Since 1924 · BBB A+</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="griggs plumbing co bradenton, fl · plumbing">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Since 1924 · BBB A+</span></div>
       <div class="body">
-        <h2>Griggs Plumbing Co</h2>
+        <div class="card-top"><h3>Griggs Plumbing Co</h3><span class="tag">Plumbing</span></div>
         <p class="city">Bradenton, FL · Plumbing</p>
         <p class="angle">A century of Bradenton trust, finally with a website that honors it.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="griggs-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="griggs-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#141414,#3f3f46 60%,#dc2626 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Veteran-owned</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="devil dogs plumbing hudson, fl · plumbing">
+      <div class="thumb" style="background:linear-gradient(135deg,#141414,#3f3f46 60%,#dc2626 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Veteran-owned</span></div>
       <div class="body">
-        <h2>Devil Dogs Plumbing</h2>
+        <div class="card-top"><h3>Devil Dogs Plumbing</h3><span class="tag">Plumbing</span></div>
         <p class="city">Hudson, FL · Plumbing</p>
         <p class="angle">A veteran-owned story front and center, not buried in generic pages.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="devil-dogs-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="devil-dogs-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#082f49,#0369a1 60%,#f59e0b 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Open till midnight</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="beach front air clearwater, fl · hvac">
+      <div class="thumb" style="background:linear-gradient(135deg,#082f49,#0369a1 60%,#f59e0b 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Open till midnight</span></div>
       <div class="body">
-        <h2>Beach Front Air</h2>
+        <div class="card-top"><h3>Beach Front Air</h3><span class="tag">HVAC</span></div>
         <p class="city">Clearwater, FL · HVAC</p>
         <p class="angle">Late hours finally impossible to miss.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="beach-front-air/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="beach-front-air/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#111827,#155e75 60%,#22d3ee 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Lutz, FL</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="dynamic heating &amp; cooling lutz, fl · hvac">
+      <div class="thumb" style="background:linear-gradient(135deg,#111827,#155e75 60%,#22d3ee 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Lutz, FL</span></div>
       <div class="body">
-        <h2>Dynamic Heating & Cooling</h2>
+        <div class="card-top"><h3>Dynamic Heating & Cooling</h3><span class="tag">HVAC</span></div>
         <p class="city">Lutz, FL · HVAC</p>
         <p class="angle">Clear hours, clear options, one-tap quote.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="dynamic-heating-cooling/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="dynamic-heating-cooling/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#1c1917,#7c2d12 60%,#f97316 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Family since 1985</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="gomez plumbing inc sanford, fl · plumbing">
+      <div class="thumb" style="background:linear-gradient(135deg,#1c1917,#7c2d12 60%,#f97316 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Family since 1985</span></div>
       <div class="body">
-        <h2>Gomez Plumbing Inc</h2>
+        <div class="card-top"><h3>Gomez Plumbing Inc</h3><span class="tag">Plumbing</span></div>
         <p class="city">Sanford, FL · Plumbing</p>
         <p class="angle">Heritage trust with a quote form that converts.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="gomez-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="gomez-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#0f172a,#1d4ed8 60%,#38bdf8 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Kissimmee, FL</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="central fl plumbers kissimmee, fl · plumbing">
+      <div class="thumb" style="background:linear-gradient(135deg,#0f172a,#1d4ed8 60%,#38bdf8 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Kissimmee, FL</span></div>
       <div class="body">
-        <h2>Central FL Plumbers</h2>
+        <div class="card-top"><h3>Central FL Plumbers</h3><span class="tag">Plumbing</span></div>
         <p class="city">Kissimmee, FL · Plumbing</p>
         <p class="angle">One clean site, one number, instant quote path.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="central-fl-plumbers/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="central-fl-plumbers/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#052e16,#166534 60%,#a3e635 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Lake Placid, FL</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="c &amp; c plumbing &amp; repair lake placid, fl · plumbing">
+      <div class="thumb" style="background:linear-gradient(135deg,#052e16,#166534 60%,#a3e635 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Lake Placid, FL</span></div>
       <div class="body">
-        <h2>C & C Plumbing & Repair</h2>
+        <div class="card-top"><h3>C & C Plumbing & Repair</h3><span class="tag">Plumbing</span></div>
         <p class="city">Lake Placid, FL · Plumbing</p>
         <p class="angle">Multi-generational local trust, easy to contact.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="cc-plumbing-repair/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="cc-plumbing-repair/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#172554,#6d28d9 60%,#facc15 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Owner-operated since 2006</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="air &amp; electrical services sebring, fl · hvac">
+      <div class="thumb" style="background:linear-gradient(135deg,#172554,#6d28d9 60%,#facc15 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Owner-operated since 2006</span></div>
       <div class="body">
-        <h2>Air & Electrical Services</h2>
+        <div class="card-top"><h3>Air & Electrical Services</h3><span class="tag">HVAC</span></div>
         <p class="city">Sebring, FL · HVAC</p>
         <p class="angle">Owner-operated credibility with a real quote form.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="air-electrical-services/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="air-electrical-services/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#082f2e,#0f766e 60%,#fb923c 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Family since 1980</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="southern air cooling &amp; heating palatka, fl · hvac">
+      <div class="thumb" style="background:linear-gradient(135deg,#082f2e,#0f766e 60%,#fb923c 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Family since 1980</span></div>
       <div class="body">
-        <h2>Southern Air Cooling & Heating</h2>
+        <div class="card-top"><h3>Southern Air Cooling & Heating</h3><span class="tag">HVAC</span></div>
         <p class="city">Palatka, FL · HVAC</p>
         <p class="angle">Heritage refresh with replacement quote flow.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="southern-air/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="southern-air/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#052e16,#15803d 60%,#f97316 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">Gainesville, FL</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="gator air &amp; energy gainesville, fl · hvac">
+      <div class="thumb" style="background:linear-gradient(135deg,#052e16,#15803d 60%,#f97316 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">Gainesville, FL</span></div>
       <div class="body">
-        <h2>Gator Air & Energy</h2>
+        <div class="card-top"><h3>Gator Air & Energy</h3><span class="tag">HVAC</span></div>
         <p class="city">Gainesville, FL · HVAC</p>
         <p class="angle">Emergency click-to-call energy.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="gator-air-energy/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="gator-air-energy/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#111827,#991b1b 60%,#fbbf24 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">45 years</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="mac plumbing of central florida winter haven, fl · plumbing">
+      <div class="thumb" style="background:linear-gradient(135deg,#111827,#991b1b 60%,#fbbf24 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">45 years</span></div>
       <div class="body">
-        <h2>Mac Plumbing of Central Florida</h2>
+        <div class="card-top"><h3>Mac Plumbing of Central Florida</h3><span class="tag">Plumbing</span></div>
         <p class="city">Winter Haven, FL · Plumbing</p>
         <p class="angle">45 years of experience, finally easy to book.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="mac-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="mac-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#052e16,#166534 60%,#facc15 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 4.1 · 27 Google reviews</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="greens air conditioning &amp; refrigeration daytona beach, fl · hvac">
+      <div class="thumb" style="background:linear-gradient(135deg,#052e16,#166534 60%,#facc15 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 4.1 · 27 Google reviews</span></div>
       <div class="body">
-        <h2>Greens Air Conditioning & Refrigeration</h2>
+        <div class="card-top"><h3>Greens Air Conditioning & Refrigeration</h3><span class="tag">HVAC</span></div>
         <p class="city">Daytona Beach, FL · HVAC</p>
         <p class="angle">Since 1985, but the old one-page site has no quote form. This demo finally takes leads online.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="greens-air-conditioning/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="greens-air-conditioning/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#082f49,#0369a1 60%,#38bdf8 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 4.0 · 67 Google reviews</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="plumb better panama city, fl · plumbing">
+      <div class="thumb" style="background:linear-gradient(135deg,#082f49,#0369a1 60%,#38bdf8 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 4.0 · 67 Google reviews</span></div>
       <div class="body">
-        <h2>Plumb Better</h2>
+        <div class="card-top"><h3>Plumb Better</h3><span class="tag">Plumbing</span></div>
         <p class="city">Panama City, FL · Plumbing</p>
         <p class="angle">Since 1997 with 67 reviews, yet the contact page cannot take a lead. Demo adds a working quote path.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="plumb-better/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="plumb-better/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#1c1917,#7c2d12 60%,#fb923c 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 4.6 · 67 Google reviews</span>
-      </div>
+<article class="card" data-cat="roofing" data-search="alton roofing services, llc jacksonville, fl · roofing">
+      <div class="thumb" style="background:linear-gradient(135deg,#1c1917,#7c2d12 60%,#fb923c 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 4.6 · 67 Google reviews</span></div>
       <div class="body">
-        <h2>Alton Roofing Services, LLC</h2>
+        <div class="card-top"><h3>Alton Roofing Services, LLC</h3><span class="tag">Roofing</span></div>
         <p class="city">Jacksonville, FL · Roofing</p>
         <p class="angle">4.6 stars, but website clicks land on a parked domain-sale page. This demo is the real site they are missing.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="alton-roofing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="alton-roofing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#111827,#1e3a8a 60%,#f59e0b 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 4.0 · 25 Google reviews</span>
-      </div>
+<article class="card" data-cat="roofing" data-search="align roofing jacksonville, fl · roofing">
+      <div class="thumb" style="background:linear-gradient(135deg,#111827,#1e3a8a 60%,#f59e0b 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 4.0 · 25 Google reviews</span></div>
       <div class="body">
-        <h2>Align Roofing</h2>
+        <div class="card-top"><h3>Align Roofing</h3><span class="tag">Roofing</span></div>
         <p class="city">Jacksonville, FL · Roofing</p>
         <p class="angle">Their site is only a coming-soon page. This finished demo shows what customers should find instead.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="align-roofing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="align-roofing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#0b1026,#1d4ed8 60%,#fbbf24 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 4.9 · 121 Google reviews</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="day &amp; night plumbing, llc corpus christi, tx · plumbing">
+      <div class="thumb" style="background:linear-gradient(135deg,#0b1026,#1d4ed8 60%,#fbbf24 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 4.9 · 121 Google reviews</span></div>
       <div class="body">
-        <h2>Day & Night Plumbing, LLC</h2>
+        <div class="card-top"><h3>Day & Night Plumbing, LLC</h3><span class="tag">Plumbing</span></div>
         <p class="city">Corpus Christi, TX · Plumbing</p>
         <p class="angle">24/7 emergency plumber rated 4.9 stars, but no online booking path for after-hours customers.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="day-night-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="day-night-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#3b0764,#7c3aed 60%,#facc15 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 4.8 · 131 Google reviews</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="a.v. plumbing, llc pharr, tx · plumbing">
+      <div class="thumb" style="background:linear-gradient(135deg,#3b0764,#7c3aed 60%,#facc15 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 4.8 · 131 Google reviews</span></div>
       <div class="body">
-        <h2>A.V. Plumbing, LLC</h2>
+        <div class="card-top"><h3>A.V. Plumbing, LLC</h3><span class="tag">Plumbing</span></div>
         <p class="city">Pharr, TX · Plumbing</p>
         <p class="angle">40 years and 131 reviews at 4.8 stars; the dated one-pager does not convert mobile searches.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="av-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="av-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#052e2b,#0f766e 60%,#f97316 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 4.9 · 158 Google reviews</span>
-      </div>
+<article class="card" data-cat="plumbing" data-search="sykes plumbing and drain cleaning waco, tx · plumbing">
+      <div class="thumb" style="background:linear-gradient(135deg,#052e2b,#0f766e 60%,#f97316 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 4.9 · 158 Google reviews</span></div>
       <div class="body">
-        <h2>Sykes Plumbing and Drain Cleaning</h2>
+        <div class="card-top"><h3>Sykes Plumbing and Drain Cleaning</h3><span class="tag">Plumbing</span></div>
         <p class="city">Waco, TX · Plumbing</p>
         <p class="angle">158 reviews at 4.9 stars, but visitors cannot request service online. Demo fixes that.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="sykes-plumbing/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="sykes-plumbing/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#450a0a,#991b1b 60%,#fbbf24 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 5.0 · 855 Google reviews</span>
-      </div>
+<article class="card" data-cat="hvac" data-search="trinity air conditioning, inc. wichita falls, tx · hvac">
+      <div class="thumb" style="background:linear-gradient(135deg,#450a0a,#991b1b 60%,#fbbf24 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 5.0 · 855 Google reviews</span></div>
       <div class="body">
-        <h2>Trinity Air Conditioning, Inc.</h2>
+        <div class="card-top"><h3>Trinity Air Conditioning, Inc.</h3><span class="tag">HVAC</span></div>
         <p class="city">Wichita Falls, TX · HVAC</p>
         <p class="angle">855 reviews at 5.0 stars behind a generic dealer-template site. This demo matches the reputation.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="trinity-air-conditioning/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="trinity-air-conditioning/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#172554,#4338ca 60%,#fde047 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 4.9 · 169 Google reviews</span>
-      </div>
+<article class="card" data-cat="electrical" data-search="eon electric llc mcallen, tx · electrical">
+      <div class="thumb" style="background:linear-gradient(135deg,#172554,#4338ca 60%,#fde047 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 4.9 · 169 Google reviews</span></div>
       <div class="body">
-        <h2>Eon Electric LLC</h2>
+        <div class="card-top"><h3>Eon Electric LLC</h3><span class="tag">Electrical</span></div>
         <p class="city">McAllen, TX · Electrical</p>
         <p class="angle">169 reviews at 4.9 stars and no website at all — only Facebook. Demo gives them a real home online.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="eon-electric/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="eon-electric/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb" style="background:linear-gradient(135deg,#2a0a12,#be123c 60%,#facc15 145%)">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div>
-        <span class="badge">★★★★★ 4.8 · 26 Google reviews</span>
-      </div>
+<article class="card" data-cat="electrical" data-search="hot shock electric, llc corpus christi, tx · electrical">
+      <div class="thumb" style="background:linear-gradient(135deg,#2a0a12,#be123c 60%,#facc15 145%)"><div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2.7c3.2 4.1 6.5 8.3 6.5 11.6a6.5 6.5 0 1 1-13 0C5.5 11 8.8 6.8 12 2.7Z" fill="#fff" opacity=".92"/></svg></div><span class="badge">★★★★★ 4.8 · 26 Google reviews</span></div>
       <div class="body">
-        <h2>Hot Shock Electric, LLC</h2>
+        <div class="card-top"><h3>Hot Shock Electric, LLC</h3><span class="tag">Electrical</span></div>
         <p class="city">Corpus Christi, TX · Electrical</p>
         <p class="angle">Advertising free quotes on Facebook with no website to send people to. Demo closes that gap.</p>
         <div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-        <a class="open" href="hot-shock-electric/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="hot-shock-electric/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-  </div>
-  <div class="section-head more"><h2>More industries — concept demos</h2><p>Desktop-first concept websites for other local businesses, showing the same premium standard in completely different styles. Fictional businesses with sample phone numbers.</p></div>
-  <div class="grid">
-    <article class="card">
-      <div class="thumb t-roofing">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fdba74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M6 10v9h12v-9"/></svg></div>
-        <span class="badge">Concept demo · Roofing</span>
-      </div>
+<article class="card" data-cat="roofing concept" data-search="summit ridge roofing ocala, fl · roofing (concept)">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fdba74" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M6 10v9h12v-9"/></svg></div><span class="badge">Concept demo · Roofing</span></div>
       <div class="body">
-        <h2>Summit Ridge Roofing</h2>
+        <div class="card-top"><h3>Summit Ridge Roofing</h3><span class="tag">Roofing (concept)</span></div>
         <p class="city">Ocala, FL · Roofing (concept)</p>
         <p class="angle">Bold charcoal-and-orange roofing site with a before/after roof visual, storm-damage guidance, financing section, and free-inspection form.</p>
         <div class="meta"><span class="chip">Desktop-first</span><span class="chip">Before / after</span></div>
-        <a class="open" href="roofing-demo/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="roofing-demo/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-dental">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M7 3C4.8 3 3 4.9 3 7.2c0 3.4 1.7 4.6 2.2 7.6.3 2 .7 6.2 2.3 6.2 1.8 0 1.2-5.4 4.5-5.4s2.7 5.4 4.5 5.4c1.6 0 2-4.2 2.3-6.2.5-3 2.2-4.2 2.2-7.6C21 4.9 19.2 3 17 3c-2 0-2.6 1-5 1S9 3 7 3Z"/></svg></div>
-        <span class="badge">Concept demo · Dental</span>
-      </div>
+<article class="card" data-cat="concept" data-search="brightpath dental studio gainesville, fl · dental clinic (concept)">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M7 3C4.8 3 3 4.9 3 7.2c0 3.4 1.7 4.6 2.2 7.6.3 2 .7 6.2 2.3 6.2 1.8 0 1.2-5.4 4.5-5.4s2.7 5.4 4.5 5.4c1.6 0 2-4.2 2.3-6.2.5-3 2.2-4.2 2.2-7.6C21 4.9 19.2 3 17 3c-2 0-2.6 1-5 1S9 3 7 3Z"/></svg></div><span class="badge">Concept demo · Dental</span></div>
       <div class="body">
-        <h2>Brightpath Dental Studio</h2>
+        <div class="card-top"><h3>Brightpath Dental Studio</h3><span class="tag">Dental clinic (concept)</span></div>
         <p class="city">Gainesville, FL · Dental clinic (concept)</p>
         <p class="angle">Clean, calming medical design with services, smile gallery, comfort features, and an online appointment-booking form.</p>
         <div class="meta"><span class="chip">Desktop-first</span><span class="chip">Booking form</span></div>
-        <a class="open" href="dental-demo/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="dental-demo/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-law">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e7c873" stroke-width="1.9" stroke-linecap="round"><path d="M12 3v18M6 21h12M12 6 6 6m6 0 6 0M6 6l-2.5 6a3.5 3.5 0 0 0 5 0L6 6Zm12 0-2.5 6a3.5 3.5 0 0 0 5 0L18 6Z"/></svg></div>
-        <span class="badge">Concept demo · Law firm</span>
-      </div>
+<article class="card" data-cat="concept" data-search="harlan &amp; reed law orlando, fl · law firm (concept)">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e7c873" stroke-width="1.9" stroke-linecap="round"><path d="M12 3v18M6 21h12M12 6 6 6m6 0 6 0M6 6l-2.5 6a3.5 3.5 0 0 0 5 0L6 6Zm12 0-2.5 6a3.5 3.5 0 0 0 5 0L18 6Z"/></svg></div><span class="badge">Concept demo · Law firm</span></div>
       <div class="body">
-        <h2>Harlan &amp; Reed Law</h2>
+        <div class="card-top"><h3>Harlan &amp; Reed Law</h3><span class="tag">Law firm (concept)</span></div>
         <p class="city">Orlando, FL · Law firm (concept)</p>
         <p class="angle">Elegant navy-and-gold serif design with practice areas, attorney profiles, a clear process, and a confidential consultation form.</p>
         <div class="meta"><span class="chip">Desktop-first</span><span class="chip">Consultation form</span></div>
-        <a class="open" href="law-firm-demo/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="law-firm-demo/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="card">
-      <div class="thumb t-restaurant">
-        <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fde68a" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/></svg></div>
-        <span class="badge">Concept demo · Restaurant</span>
-      </div>
+<article class="card" data-cat="concept" data-search="ember &amp; oak kitchen winter park, fl · restaurant (concept)">
+      <div class="mark" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fde68a" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/></svg></div><span class="badge">Concept demo · Restaurant</span></div>
       <div class="body">
-        <h2>Ember &amp; Oak Kitchen</h2>
+        <div class="card-top"><h3>Ember &amp; Oak Kitchen</h3><span class="tag">Restaurant (concept)</span></div>
         <p class="city">Winter Park, FL · Restaurant (concept)</p>
         <p class="angle">Warm editorial restaurant site with signature dishes, a tabbed sample menu with prices, gallery, hours, and reservations form.</p>
         <div class="meta"><span class="chip">Desktop-first</span><span class="chip">Menu + reservations</span></div>
-        <a class="open" href="restaurant-demo/index.html">Open demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="open" href="restaurant-demo/index.html">Open demo <span aria-hidden="true">→</span></a>
       </div>
     </article>
-  </div>
+    </div>
+    <div class="empty" id="emptyState">No demos match that search. Try a different name, city, or industry.</div>
+  </section>
 
-  <section class="trust" id="how-it-works">
-    <div class="section-head"><h2>How it works — 4 simple steps</h2><p>No agency, no middleman, no surprises. You deal directly with Muhammad from order to launch.</p></div>
+  <section class="block" id="how-it-works">
+    <div class="section-head"><span class="kicker">Process</span><h2>How it works — 4 simple steps</h2><p>No agency, no middleman, no surprises. You deal directly with Muhammad from order to launch.</p></div>
     <div class="steps">
       <div class="step"><b class="num">1</b><h3>Order &amp; pay securely</h3><p>Fill the short order form and pay <b>$249 one time</b> through Polar's secure checkout. Your card details go to Polar only — Muhammad never sees or stores them. You get an order reference code to track your order.</p></div>
-      <div class="step"><b class="num">2</b><h3>Follow the next-steps guide</h3><p>After payment, our <a href="/next-steps/" style="color:#1d4ed8;font-weight:600">step-by-step guide</a> shows you how to create two free accounts and invite Muhammad in: <b>GitHub</b> (where your website code is stored) and <b>Cloudflare</b> (where your site is hosted and your domain lives). Official invites only — never share a password or card.</p></div>
+      <div class="step"><b class="num">2</b><h3>Follow the next-steps guide</h3><p>After payment, our <a href="/next-steps/">step-by-step guide</a> shows you how to create two free accounts and invite Muhammad in: <b>GitHub</b> (where your website code is stored) and <b>Cloudflare</b> (where your site is hosted and your domain lives). Official invites only — never share a password or card.</p></div>
       <div class="step"><b class="num">3</b><h3>Draft &amp; revisions</h3><p>Muhammad builds your site and sends you a draft. <b>2 revision rounds</b> are included for wording, colors, photos, and layout. Normally ready within <b>3–5 business days</b> after payment, your content, and account access.</p></div>
       <div class="step"><b class="num">4</b><h3>Launch — you own everything</h3><p>Your site goes live on <b>your domain, in your accounts</b>. The code, domain, and hosting are yours, hosting costs $0, and you can remove Muhammad's access anytime. No lock-in, ever.</p></div>
     </div>
   </section>
 
-  <section class="about" id="about">
-    <h2>About Muhammad</h2>
-    <p>I'm Muhammad, a website builder based in <b>Pakistan</b>. I build fast, professional websites for local businesses in the US — plumbers, HVAC companies, and other trades whose customers search on Google and call.</p>
-    <p><b>Why is the price only $249?</b> Simple: I work directly with you by email — no agency office, no sales team, no middleman — and your hosting on Cloudflare is free ($0). Low overhead means a fair price, not low quality. The 48 demos on this page show exactly the standard you get.</p>
-    <p><b>Honest note:</b> the demos here are design concepts I prepared to show my work — they are <b>not</b> client websites, and the businesses named are not my clients (yet). Any ratings shown on demo cards belong to those businesses, not to me. I don't invent testimonials or reviews.</p>
-    <p>Questions? Email me at <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a> — I reply personally within <b>1 business day</b>. You can also see my code work on GitHub: <a href="https://github.com/Kali-linux-king" target="_blank" rel="noopener">github.com/Kali-linux-king</a>.</p>
-  </section>
-
-  <section class="pricing" id="pricing">
-    <h2>Simple pricing — $249, one time</h2>
-    <p class="sub">No monthly website-builder fees and no surprises. One payment, a complete website for your business, and hosting that costs $0.</p>
-    <div class="price-grid">
-      <div class="price-card">
-        <div class="amount">$249</div>
-        <p class="per">one-time · secure checkout with Polar</p>
-        <a class="order-cta" href="/order/" style="margin-top:0">Order your website →</a>
-        <p class="contact-line">Or email <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a></p>
+  <section class="block" id="about">
+    <div class="about">
+      <div class="about-card">
+        <div class="avatar" aria-hidden="true">M</div>
+        <h3>Muhammad</h3>
+        <p>Website builder · Pakistan<br>Serving US local businesses</p>
+        <div class="facts">
+          <span>Direct by email — no agency</span>
+          <span>Replies within 1 business day</span>
+          <span>48 demo websites to browse</span>
+          <span>Code on GitHub: Kali-linux-king</span>
+        </div>
       </div>
-      <ul class="includes">
-        <li>Up to 5 pages/sections — home, services, about, reviews, contact</li>
-        <li>Fully mobile responsive, designed to shine on large computer displays too</li>
-        <li>Click-to-call button so customers can phone you in one tap</li>
-        <li>Quote-request form that sends enquiries straight to you</li>
-        <li>Service-area section showing exactly where you work</li>
-        <li>Reviews section that puts your reputation front and center</li>
-        <li>Fast, secure hosting on Cloudflare Pages — <b>free ($0)</b></li>
-        <li>Your own domain in your name, about $10–15/year (the only yearly cost)</li>
-        <li>Delivered in 3–5 business days after payment, content &amp; access — 2 revision rounds included</li>
-        <li><b>No monthly fee to Muhammad, ever</b></li>
-      </ul>
-    </div>
-    <div class="clear">
-      <div><h3>The full cost, clearly</h3><ul>
-        <li><b>$249 one time</b> to Muhammad — that's the total for the website.</li>
-        <li>Domain about <b>$10–15/year</b>, paid by you in your own Cloudflare account (only after you confirm the name and price).</li>
-        <li>Hosting <b>$0</b>. No monthly fee to Muhammad.</li>
-        <li>Future changes beyond the 2 revision rounds are quoted first — you approve before any work or charge.</li>
-      </ul></div>
-      <div><h3>Not included</h3><ul>
-        <li>Domain registration fee (above) and any paid stock photos or tools you choose.</li>
-        <li>Online stores, booking systems, or custom software — ask for a quote.</li>
-        <li>Google ranking or lead guarantees — no honest builder can promise those.</li>
-        <li><b>Refunds:</b> full refund before work starts; ~50% after first draft; see <a href="/terms/" style="color:#7dd3fc;font-weight:700">Terms &amp; Refunds</a>.</li>
-      </ul></div>
+      <div class="copy">
+        <h2>About Muhammad</h2>
+        <p>I'm Muhammad, a website builder based in <b>Pakistan</b>. I build fast, professional websites for local businesses in the US — plumbers, HVAC companies, and other trades whose customers search on Google and call.</p>
+        <p><b>Why is the price only $249?</b> Simple: I work directly with you by email — no agency office, no sales team, no middleman — and your hosting on Cloudflare is free ($0). Low overhead means a fair price, not low quality. The 48 demos on this page show exactly the standard you get.</p>
+        <p class="honest"><b>Honest note:</b> the demos here are design concepts I prepared to show my work — they are <b>not</b> client websites, and the businesses named are not my clients (yet). Any ratings shown on demo cards belong to those businesses, not to me. I don't invent testimonials or reviews.</p>
+        <p>Questions? Email me at <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a> — I reply personally within <b>1 business day</b>. You can also see my code work on GitHub: <a href="https://github.com/Kali-linux-king" target="_blank" rel="noopener">github.com/Kali-linux-king</a>.</p>
+      </div>
     </div>
   </section>
 
-  <section class="faq" id="faq">
-    <div class="section-head"><h2>Frequently asked questions</h2><p>Everything most local businesses ask before ordering.</p></div>
-    <div class="faq-grid">
-      <details><summary>How long does it take?</summary><p>Your website is normally finished and live within 3–5 business days after payment, after you share your business details (services, area, phone, any logo or photos), and after the free GitHub/Cloudflare invites in the next-steps guide.</p></details>
-      <details><summary>How do I pay? Is it secure?</summary><p>Payment is handled by Polar, a secure checkout provider — you pay by card on Polar's checkout page. Your card details never touch this website and Muhammad never sees them.</p></details>
-      <details><summary>What does hosting cost?</summary><p>Hosting on Cloudflare Pages is free ($0). There are no monthly website-builder fees. The only yearly cost is your domain name, about $10–15/year.</p></details>
-      <details><summary>Who owns the domain and website?</summary><p>You do. Your domain is registered in your name, and the website content is yours. You are never locked in.</p></details>
-      <details><summary>What if I want changes?</summary><p>Two revision rounds are included for wording, colors, photos, and layout. Extra changes after that are quoted first — no surprise charges.</p></details>
-      <details><summary>What support do I get afterwards?</summary><p>Email Muhammad at <a href="mailto:muhammadkhuhroedu@gmail.com" style="color:#1d4ed8;font-weight:600">muhammadkhuhroedu@gmail.com</a> any time. Muhammad replies personally within 1 business day. Changes after launch are quoted first, so you always approve the price before any work.</p></details>
-      <details><summary>Where are you based?</summary><p>Honestly: Muhammad builds these websites from Pakistan for businesses in the US and elsewhere. That is how the price stays at $249 with free hosting — and everything is handled by email, so time zones are no problem.</p></details>
-      <details><summary>What do you need from me?</summary><p>Just your business name, phone, services, service area, and any logo or photos you have. After payment, our <a href="/next-steps/" style="color:#1d4ed8;font-weight:600">next-steps guide</a> walks you through creating free GitHub and Cloudflare accounts (so you own your code and hosting) and sending your domain and logo — a few minutes in total.</p></details>
+  <section class="block" id="pricing">
+    <div class="pricing">
+      <h2>Simple pricing — $249, one time</h2>
+      <p class="sub">No monthly website-builder fees and no surprises. One payment, a complete website for your business, and hosting that costs $0.</p>
+      <div class="price-grid">
+        <div class="price-card">
+          <div class="amount">$249</div>
+          <p class="per">one-time · secure checkout with Polar</p>
+          <a class="btn-primary" href="/order/">Order your website →</a>
+          <p style="margin-top:16px;color:#c9d9ee;font-size:.94rem">Or email <a href="mailto:muhammadkhuhroedu@gmail.com" style="color:#fbbf24;font-weight:700;text-decoration:underline;text-underline-offset:3px">muhammadkhuhroedu@gmail.com</a></p>
+        </div>
+        <ul class="includes">
+          <li>Up to 5 pages/sections — home, services, about, reviews, contact</li>
+          <li>Fully mobile responsive, designed to shine on large computer displays too</li>
+          <li>Click-to-call button so customers can phone you in one tap</li>
+          <li>Quote-request form that sends enquiries straight to you</li>
+          <li>Service-area section showing exactly where you work</li>
+          <li>Reviews section that puts your reputation front and center</li>
+          <li>Fast, secure hosting on Cloudflare Pages — <b>free ($0)</b></li>
+          <li>Your own domain in your name, about $10–15/year (the only yearly cost)</li>
+          <li>Delivered in 3–5 business days after payment, content &amp; access — 2 revision rounds included</li>
+          <li><b>No monthly fee to Muhammad, ever</b></li>
+        </ul>
+      </div>
+      <div class="clear">
+        <div><h3>The full cost, clearly</h3><ul>
+          <li><b>$249 one time</b> to Muhammad — that's the total for the website.</li>
+          <li>Domain about <b>$10–15/year</b>, paid by you in your own Cloudflare account (only after you confirm the name and price).</li>
+          <li>Hosting <b>$0</b>. No monthly fee to Muhammad.</li>
+          <li>Future changes beyond the 2 revision rounds are quoted first — you approve before any work or charge.</li>
+        </ul></div>
+        <div><h3>Not included</h3><ul>
+          <li>Domain registration fee (above) and any paid stock photos or tools you choose.</li>
+          <li>Online stores, booking systems, or custom software — ask for a quote.</li>
+          <li>Google ranking or lead guarantees — no honest builder can promise those.</li>
+          <li><b>Refunds:</b> full refund before work starts; ~50% after first draft; see <a href="/terms/">Terms &amp; Refunds</a>.</li>
+        </ul></div>
+      </div>
     </div>
   </section>
-  <div class="note">
-    <h3>How to use these demos</h3>
-    <p>Like what you see? A site like this can be finished for your business within a few days, with hosting included and no monthly website-builder fees.</p>
-    <a class="order-cta small" href="/order/">Order your website — $249 →</a>
-  </div>
+
+  <section class="block" id="faq">
+    <div class="section-head"><span class="kicker">FAQ</span><h2>Frequently asked questions</h2><p>Everything most local businesses ask before ordering.</p></div>
+    <div class="faq-grid" id="faqGrid">
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">How long does it take?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Your website is normally finished and live within 3–5 business days after payment, after you share your business details (services, area, phone, any logo or photos), and after the free GitHub/Cloudflare invites in the next-steps guide.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">How do I pay? Is it secure?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Payment is handled by Polar, a secure checkout provider — you pay by card on Polar's checkout page. Your card details never touch this website and Muhammad never sees them.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What does hosting cost?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Hosting on Cloudflare Pages is free ($0). There are no monthly website-builder fees. The only yearly cost is your domain name, about $10–15/year.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Who owns the domain and website?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>You do. Your domain is registered in your name, in your own Cloudflare account, and the website code is stored in your own GitHub account. You are never locked in, and you can remove Muhammad's access anytime.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What if I want changes?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Two revision rounds are included for wording, colors, photos, and layout. Extra changes after that are quoted first — no surprise charges.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What support do I get afterwards?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Email Muhammad at <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a> any time. Muhammad replies personally within 1 business day. Changes after launch are quoted first, so you always approve the price before any work.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Where are you based?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Honestly: Muhammad builds these websites from Pakistan for businesses in the US and elsewhere. That is how the price stays at $249 with free hosting — and everything is handled by email, so time zones are no problem.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What do you need from me?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Just your business name, phone, services, service area, and any logo or photos you have. After payment, our <a href="/next-steps/">next-steps guide</a> walks you through creating free GitHub and Cloudflare accounts (so you own your code and hosting) and sending your domain and logo — a few minutes in total.</p></div></div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="contact">
+      <h2>Ready for a website that wins customers?</h2>
+      <p>Order today for $249 one time — or email Muhammad first with your questions. Either way, you deal directly with the person building your site.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="/order/">Order your website — $249 →</a>
+        <a class="btn-ghost" href="mailto:muhammadkhuhroedu@gmail.com">Email Muhammad</a>
+      </div>
+      <p style="margin-top:20px;font-size:.94rem">muhammadkhuhroedu@gmail.com · Replies within 1 business day · GitHub: <a href="https://github.com/Kali-linux-king" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700">github.com/Kali-linux-king</a></p>
+    </div>
+  </section>
 </main>
+
 <footer>
-  © 2026 Muhammad — website builder based in Pakistan, serving US local businesses.<br>
-  Contact: <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a> (replies within 1 business day) · GitHub: <a href="https://github.com/Kali-linux-king" target="_blank" rel="noopener">github.com/Kali-linux-king</a><br>
-  <a href="/order/">Order</a> · <a href="/next-steps/">Next steps</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms &amp; Refunds</a><br>
-  Demos are design concepts, not official websites and not client work. Ratings on demo cards belong to the businesses named. Roofing, dental, law, and restaurant demos are fictional with sample phone numbers.
+  <div class="foot-in">
+    <div>
+      <a class="brand" href="#top"><span class="logo" aria-hidden="true">M</span><span>Muhammad<small style="color:#7f97b5">Websites for Local Businesses</small></span></a>
+      <p style="margin-top:16px;font-size:.94rem;max-width:320px">Fast, professional websites for US local businesses. $249 one time, $0 hosting, and you own everything.</p>
+    </div>
+    <div><h4>Quick Links</h4><ul>
+      <li><a href="#demos">Demo gallery</a></li>
+      <li><a href="#how-it-works">How it works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="/order/">Order — $249</a></li>
+      <li><a href="/next-steps/">Next steps</a></li>
+    </ul></div>
+    <div><h4>Industries</h4><ul>
+      <li><a href="#demos" data-jump-filter="plumbing">Plumbing demos</a></li>
+      <li><a href="#demos" data-jump-filter="hvac">HVAC demos</a></li>
+      <li><a href="#demos" data-jump-filter="roofing">Roofing demos</a></li>
+      <li><a href="#demos" data-jump-filter="electrical">Electrical demos</a></li>
+      <li><a href="#demos" data-jump-filter="concept">Concept demos</a></li>
+    </ul></div>
+    <div><h4>Contact</h4><ul>
+      <li><a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a></li>
+      <li>Replies within 1 business day</li>
+      <li><a href="https://github.com/Kali-linux-king" target="_blank" rel="noopener">github.com/Kali-linux-king</a></li>
+      <li>Based in Pakistan, serving the US</li>
+    </ul></div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Muhammad — Websites for Local Businesses</span>
+    <span><a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms &amp; Refunds</a></span>
+  </div>
+  <div class="wrap" style="padding-bottom:30px;font-size:.85rem">Demos are design concepts, not official websites and not client work. Ratings on demo cards belong to the businesses named. Roofing, dental, law, and restaurant concept demos are fictional with sample phone numbers.</div>
 </footer>
+
 <script>
-  (function(){
-    var cards=document.querySelectorAll('.card');
-    if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-      cards.forEach(function(c){c.classList.add('in')});return;
-    }
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){
-          setTimeout(function(){e.target.classList.add('in')},(Array.prototype.indexOf.call(cards,e.target)%3)*110);
-          io.unobserve(e.target);
-        }
+(function(){
+  // Mobile menu
+  var burger=document.getElementById('burger'),links=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'Close menu':'Open menu');
+    burger.textContent=open?'✕':'☰';
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.closest('a')){links.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰';}
+  });
+  // Demo filtering + search
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#demoGrid .card'));
+  var btns=Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var search=document.getElementById('demoSearch');
+  var count=document.getElementById('resultCount');
+  var empty=document.getElementById('emptyState');
+  var active='all';
+  function apply(){
+    var q=(search.value||'').trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var okCat=active==='all'||c.getAttribute('data-cat').split(' ').indexOf(active)>-1;
+      var okQ=!q||c.getAttribute('data-search').indexOf(q)>-1;
+      var show=okCat&&okQ;
+      c.hidden=!show;
+      if(show)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+    count.textContent=shown===cards.length?'Showing all '+cards.length+' demos':'Showing '+shown+' of '+cards.length+' demos';
+  }
+  function setFilter(f){
+    active=f;
+    btns.forEach(function(b){b.classList.toggle('active',b.getAttribute('data-filter')===f);});
+    apply();
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){setFilter(b.getAttribute('data-filter'));});});
+  search.addEventListener('input',apply);
+  document.querySelectorAll('[data-jump-filter]').forEach(function(a){
+    a.addEventListener('click',function(){setFilter(a.getAttribute('data-jump-filter'));});
+  });
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement,wasOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
       });
-    },{threshold:.12});
-    cards.forEach(function(c){io.observe(c)});
-  })();
+      if(!wasOpen){item.classList.add('open');btn.setAttribute('aria-expanded','true');}
+    });
+  });
+})();
 </script>
 </body>
 </html>
