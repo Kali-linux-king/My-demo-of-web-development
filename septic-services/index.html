@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ClearFlow Septic Services — Concept Demonstration Website</title>
+<meta name="description" content="Concept demonstration website for a fictional septic services business, ClearFlow Septic Services, showcasing web design for local businesses. Sample/demo content only.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800|Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0f766e;--primary2:#134e4a;--accent:#92400e;--bg:#fdf8f0;--surface:#ffffff;--ink:#1c2420;--muted:#5b6b62;--radius:14px}
+*{box-sizing:border-box}body{margin:0;font-family:'Public Sans',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3{font-family:'Bitter',serif;line-height:1.12;margin:.2em 0 .5em}a{color:var(--primary)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:auto;padding:0 1.25rem}
+.banner{background:#111827;color:#fff;text-align:center;padding:.65rem 1rem;font-weight:800;letter-spacing:.14em;font-size:.85rem}
+.banner small{display:block;letter-spacing:0;font-weight:400;max-width:900px;margin:.35rem auto 0;line-height:1.45}
+header{position:sticky;top:0;background:var(--surface);box-shadow:0 2px 16px rgba(0,0,0,.08);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{font-family:'Bitter',serif;font-size:1.35rem;font-weight:800;color:var(--primary2);text-decoration:none}
+.logo span{color:var(--primary)}.links{display:flex;gap:1.3rem;align-items:center}.links a{text-decoration:none;color:var(--ink);font-weight:600}
+.btn{display:inline-block;background:var(--primary);color:#fff!important;padding:.8rem 1.4rem;border-radius:var(--radius);text-decoration:none;font-weight:800;border:2px solid transparent}
+.btn.alt{background:transparent;border-color:currentColor}.btn.accent{background:var(--accent);color:#111827!important}
+#menuBtn{display:none;background:var(--primary);color:#fff;border:0;padding:.6rem 1rem;border-radius:var(--radius);font-weight:800;cursor:pointer}
+.hero{background:linear-gradient(135deg,#134e4a,#0f766e 55%,#b45309);color:#fff;padding:4.5rem 0 4rem;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -10% -55% auto;width:520px;height:520px;border-radius:50%;background:rgba(255,255,255,.13)}
+.hero-inner{position:relative;z-index:1}.badge{display:inline-block;background:#fff;color:#111827;padding:.3rem .8rem;border-radius:999px;font-weight:800;font-size:.8rem;letter-spacing:.1em}
+.hero h1{font-size:clamp(2.2rem,5vw,3.7rem);max-width:820px}.lead{font-size:1.15rem;max-width:680px;opacity:.96}
+.cta-row{display:flex;gap:1rem;flex-wrap:wrap;margin:1.6rem 0}.trust{display:flex;gap:.7rem;flex-wrap:wrap}.trust span{background:rgba(255,255,255,.18);padding:.35rem .8rem;border-radius:999px;font-weight:700;font-size:.9rem}
+.hero-card{background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.2)}
+section{padding:4rem 0}section.alt{background:var(--surface)}.eyebrow{color:var(--primary);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;margin-top:1.8rem}
+.card{background:var(--surface);border:1px solid rgba(0,0,0,.08);border-radius:var(--radius);padding:1.6rem;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.ic{font-size:1.9rem} .cols{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}@media(max-width:800px){.cols{grid-template-columns:1fr}}
+ul.check{list-style:none;padding:0}ul.check li{padding:.55rem 0 .55rem 2rem;position:relative;font-weight:600}ul.check li:before{content:"✓";position:absolute;left:0;color:var(--primary);font-weight:900}
+.towns{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;padding:0}.towns li{background:var(--surface);border:1px solid rgba(0,0,0,.1);padding:.55rem 1rem;border-radius:999px;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}.step{background:var(--primary2);color:#fff;border-radius:var(--radius);padding:1.5rem}.step b{font-size:2rem;color:var(--accent)}
+blockquote{background:var(--surface);margin:0;padding:1.6rem;border-radius:var(--radius);border:1px solid rgba(0,0,0,.08)}cite{font-weight:800;color:var(--primary)}
+details{background:var(--surface);border:1px solid rgba(0,0,0,.1);border-radius:var(--radius);padding:1rem 1.3rem;margin:.7rem 0}summary{font-weight:800;cursor:pointer}
+form{display:grid;gap:1rem;background:var(--surface);padding:2rem;border-radius:var(--radius);box-shadow:0 12px 36px rgba(0,0,0,.08)}
+label{font-weight:700}input,select,textarea{width:100%;padding:.85rem;border:1.5px solid #94a3b8;border-radius:10px;font:inherit;margin-top:.3rem;background:#fff;color:#111827}
+footer{background:#0b1220;color:#e5e7eb;padding:3rem 0}footer a{color:#7dd3fc}.small{font-size:.88rem;opacity:.88}
+#formMsg{display:none;background:#dcfce7;color:#14532d;padding:1rem;border-radius:10px;font-weight:700}
+.hero{text-align:left}.hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}@media(max-width:800px){.hero-inner{grid-template-columns:1fr}}
+@media(max-width:860px){#menuBtn{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--surface);flex-direction:column;align-items:flex-start;padding:1.2rem;box-shadow:0 16px 30px rgba(0,0,0,.15)}.links.open{display:flex}}
+</style></head><body>
+<div class="banner">CONCEPT DEMONSTRATION<small>This website is an independently developed concept demonstration created to showcase web design and development capabilities. It does not represent an actual client engagement or an affiliated business.</small></div>
+<header><div class="wrap nav"><a class="logo" href="#top">💧 ClearFlow <span>Septic Services</span></a>
+<button id="menuBtn" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+<nav class="links" id="menu" aria-label="Main">
+<a href="#services">Services</a><a href="#about">About</a><a href="#area">Service Area</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+<a class="btn" href="tel:+15550142800">📞 (555) 014-2800</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-inner"><div>
+<span class="badge">CONCEPT DEMONSTRATION • SAMPLE BUSINESS</span>
+<p style="font-weight:800;letter-spacing:.08em">Septic care, done right the first time.</p><h1>Reliable septic pumping & repair for homes that can't wait</h1><p class="lead">From routine pumping to emergency backups, a local septic team that shows up on time, explains your options plainly, and leaves your yard clean. <em>(Demo content)</em></p>
+<div class="cta-row"><a class="btn accent" href="#contact">Get Free Quote</a><a class="btn alt" href="tel:+15550142800">Call (555) 014-2800</a></div>
+<div class="trust"><span>✓ Licensed & insured*</span><span>✓ Same-week appointments*</span><span>✓ Upfront pricing*</span></div><p class="small">* Sample/demo claims shown for illustration.</p></div>
+<aside class="hero-card"><h2>Fast, friendly quote</h2><p>Tell us what you need and get a clear next step — this card demonstrates a lead-capture panel.</p><a class="btn" href="#contact">Start my quote →</a><p class="small">Demonstration data: (555) 014-2800</p></aside>
+</div></section>
+
+<section id="services"><div class="wrap"><p class="eyebrow">What we do</p><h2>Our services</h2><p>Six example services a real septic services business could offer. All copy is demo content.</p><div class="grid"><article class="card"><div class="ic" aria-hidden="true">💧</div><h3>Septic Tank Pumping</h3><p>Scheduled pumping sized to your tank, with a written condition report and reminder for your next service.</p><a href="#contact">Get a quote →</a></article><article class="card"><div class="ic" aria-hidden="true">💧</div><h3>Septic Inspections</h3><p>Camera and visual inspections for home sales, refinances, and peace of mind before problems start.</p><a href="#contact">Get a quote →</a></article><article class="card"><div class="ic" aria-hidden="true">💧</div><h3>Drain Field Repair</h3><p>Diagnosis and repair options for soggy yards, slow drains, and failing drain fields.</p><a href="#contact">Get a quote →</a></article><article class="card"><div class="ic" aria-hidden="true">💧</div><h3>Emergency Service</h3><p>Backups and alarms handled fast — clear pricing before work begins, day or night. (Demo claim)</p><a href="#contact">Get a quote →</a></article><article class="card"><div class="ic" aria-hidden="true">💧</div><h3>New System Installation</h3><p>Design guidance and installation coordination for conventional and advanced treatment systems.</p><a href="#contact">Get a quote →</a></article><article class="card"><div class="ic" aria-hidden="true">💧</div><h3>Maintenance Plans</h3><p>Annual checks, filter cleaning, and priority scheduling so small issues stay small.</p><a href="#contact">Get a quote →</a></article></div></div></section>
+
+<section class="alt" id="about"><div class="wrap cols"><div><p class="eyebrow">About us</p><h2>About ClearFlow Septic Services</h2><p>ClearFlow is a fictional example of a family-run septic company serving rural and suburban homes. This demo shows how such a business could present credentials, equipment, and a calm, expert tone online.</p><p>All names, claims, and contact details on this page are fictional demonstration data.</p></div>
+<div><p class="eyebrow">Why choose us</p><h2>Why homeowners choose ClearFlow</h2><ul class="check"><li>Licensed & insured (demo content)</li><li>Upfront, written pricing</li><li>Clean-yard promise (demo content)</li><li>Reminder service so you never miss pumping</li></ul></div></div></section>
+
+<section id="area"><div class="wrap"><p class="eyebrow">Service area</p><h2>Proudly serving (demonstration area)</h2><p>The towns below are fictional/sample locations shown only to demonstrate a service-area section:</p><ul class="towns"><li>Sample Town</li><li>Example Village</li><li>Demo Creek</li><li>Illustrative Falls</li><li>Placeholder Heights</li><li>Fictional Acres</li></ul>
+<h2 style="margin-top:3rem">How it works</h2><div class="steps">
+<div class="step"><b>1</b><h3>Request a quote</h3><p>Call or use the demo form below with a few details.</p></div>
+<div class="step"><b>2</b><h3>Get a clear plan</h3><p>Transparent options and pricing before any work begins. (Demo content)</p></div>
+<div class="step"><b>3</b><h3>We do the work</h3><p>On-time arrival, tidy work, and updates along the way.</p></div>
+<div class="step"><b>4</b><h3>Enjoy the result</h3><p>Follow-up check and easy rebooking when you need us again.</p></div></div></div></section>
+
+<section class="alt" id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>Sample testimonials (illustrative demo content)</h2><p>These quotes are invented for demonstration and do not represent real customers.</p><div class="grid"><blockquote><p>“Pumping was quick and they explained everything before starting. (Sample testimonial)”</p><cite>— Sarah M. (sample)</cite></blockquote><blockquote><p>“Booked online, got a reminder, yard left spotless. (Sample testimonial)”</p><cite>— James T. (sample)</cite></blockquote><blockquote><p>“The inspection report made our home sale so much easier. (Sample testimonial)”</p><cite>— Priya K. (sample)</cite></blockquote></div></div></section>
+
+<section><div class="wrap"><p class="eyebrow">FAQ</p><h2>Frequently asked questions</h2><details><summary>How often should a septic tank be pumped?</summary><p>Typically every 3–5 years depending on tank size and household use. A demo answer — a real business would tailor this to local guidance.</p></details><details><summary>What are signs my system needs attention?</summary><p>Slow drains, gurgling, odors, or wet spots over the drain field are common warning signs.</p></details><details><summary>Do you offer emergency visits?</summary><p>This concept shows 24/7 emergency positioning as demo content; real availability would be confirmed by the business.</p></details><details><summary>Will pumping damage my lawn?</summary><p>Modern hoses and careful access planning minimize impact; restoration options can be discussed upfront.</p></details><details><summary>What does an inspection include?</summary><p>Tank levels, baffles, filters, and drain-field observations with photos and a written summary.</p></details></div></section>
+
+<section class="alt" id="contact"><div class="wrap cols"><div><p class="eyebrow">Contact</p><h2>Get your free quote</h2>
+<p><strong>Demonstration contact data:</strong><br>📞 <a href="tel:+15550142800">(555) 014-2800</a><br>✉️ <a href="mailto:hello@clearflow-septic.example.com">hello@clearflow-septic.example.com</a><br>🕘 Mon–Sat, 8am–6pm (demo hours)<br>📍 Sample Town (fictional)</p>
+<p>This form is a demonstration only and does not send data anywhere.</p></div>
+<form id="quoteForm" novalidate>
+<label>Your name *<input name="name" required autocomplete="name" placeholder="Jane Smith"></label>
+<label>Phone *<input name="phone" type="tel" required autocomplete="tel" placeholder="(555) 010-1234"></label>
+<label>Email *<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+<label>Service needed<select name="service"><option>Septic Tank Pumping</option><option>Septic Inspections</option><option>Drain Field Repair</option><option>Emergency Service</option><option>New System Installation</option><option>Maintenance Plans</option><option>Other / Not sure</option></select></label>
+<label>Message<textarea name="message" rows="4" placeholder="Tell us a little about what you need…"></textarea></label>
+<div id="formMsg" role="status"></div>
+<button class="btn" type="submit">Request Free Quote (Demo)</button></form></div></section>
+</main>
+<footer><div class="wrap">
+<p><strong>ClearFlow Septic Services</strong> — (555) 014-2800 — hello@clearflow-septic.example.com (demonstration data)</p>
+<p>This website is an independently developed concept demonstration created to showcase web design and development capabilities. It does not represent an actual client engagement or an affiliated business.</p>
+<p><a href="/">Demo by Muhammad — Websites for Local Businesses</a> &nbsp;•&nbsp; <a href="/order/">Request a website like this — $249</a></p>
+<p class="small">Concept demonstration only. Sample testimonials, towns, claims, and contact details are illustrative demo content.</p>
+</div></footer>
+<script>
+const btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+btn.addEventListener('click',()=>{const open=menu.classList.toggle('open');btn.setAttribute('aria-expanded',open);});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');btn.setAttribute('aria-expanded','false');}));
+document.getElementById('quoteForm').addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=document.getElementById('formMsg');
+const name=f.name.value.trim(),phone=f.phone.value.trim(),email=f.email.value.trim();
+m.style.display='block';
+if(!name||phone.replace(/\D/g,'').length<7||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){m.style.background='#fee2e2';m.style.color='#7f1d1d';m.textContent='Please enter your name, a valid phone number, and a valid email address.';return;}
+m.style.background='#dcfce7';m.style.color='#14532d';m.textContent='Thanks, '+name+'! This is a demo form — no information was sent. A real website like this would deliver your quote request instantly.';
+f.reset();});
+</script></body></html>

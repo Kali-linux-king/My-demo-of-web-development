@@ -69,3 +69,10 @@ Desktop-first concept websites for fictional businesses with sample (555) phone 
 - Plain-English jargon: GitHub = code storage, Cloudflare = hosting/domain. Payment via Polar, card never seen by Muhammad; official invites only, never password/card; client owns everything, access removable.
 - Footers on homepage/order/next-steps/privacy/terms: © Muhammad, email, GitHub github.com/Kali-linux-king, Order/Next-steps/Privacy/Terms links. Privacy now covers next-steps form data (GitHub username, Cloudflare email, domain, logo uploads).
 - Remaining recommendations: custom domain for portfolio, a real photo of Muhammad in About, first genuine testimonial after first client, Resend API key for email order alerts.
+
+## Premium portfolio evolution (2026-12-26)
+Static HTML/CSS/JS + Cloudflare Pages Functions (no build step). Main pages are indexable; demo pages remain `noindex`.
+- `/` homepage (54 demos: 44 personalized + 10 concept), `/about/`, `/services/`, `/demos/` (client-vs-concept classification + filters), `/process/`, `/pricing/` ($249 real package + custom quote), `/contact/` (inquiry form -> POST /api/inquiry -> D1 `inquiries`, migration 0004)
+- Industry pages: `/plumbing/`, `/hvac/`, `/roofing/`, `/electrical/`
+- New concept demos: `/septic-services/`, `/landscaping/`, `/cleaning-services/`, `/pest-control/`, `/lawn-care/`, `/pressure-washing/` (fictional, 555 numbers, CONCEPT DEMONSTRATION disclaimer)
+- `sitemap.xml` + `robots.txt` list indexable main/industry pages only
