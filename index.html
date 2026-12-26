@@ -494,7 +494,19 @@ footer{margin-top:56px!important}
 .featured-grid .burl{font-size:9.5px;padding:3px 7px;overflow:visible;text-overflow:clip}
 @media(max-width:699px){.pv-logo b{font-size:10.5px}.burl{font-size:9.5px}}
 </style>
-</head>
+
+<style id="audit-live-previews">
+/* Real live demo previews (scaled iframe of actual demo) */
+.live-preview{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#0B1F3A}
+.live-preview .preview-hero{position:absolute!important;inset:0;aspect-ratio:auto!important;height:100%}
+.featured-grid .live-preview{aspect-ratio:16/10}
+iframe.live-frame{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none;opacity:0;transition:opacity .45s ease;background:#fff;z-index:2}
+iframe.live-frame.loaded{opacity:1}
+.live-badge{position:absolute;top:10px;right:10px;z-index:3;background:#F5B82E;color:#0B1F3A;font:800 8.5px Inter,system-ui,sans-serif;letter-spacing:.06em;padding:3px 7px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.card-actions .similar{background:#F5B82E!important;color:#0B1F3A!important;border:1.5px solid #F5B82E!important;font-weight:800!important}
+.card-actions .similar:hover{background:#FFC94D!important;border-color:#FFC94D!important}
+@media(prefers-reduced-motion:reduce){iframe.live-frame{transition:none}}
+</style></head>
 <body>
 <nav class="nav" aria-label="Main navigation">
   <div class="nav-in">
@@ -562,7 +574,7 @@ footer{margin-top:56px!important}
     <div class="trust-grid">
       <div class="trust-card"><div class="tic" aria-hidden="true">✓</div><h3>No fake portfolios</h3><p>Every demo is labeled a concept demonstration. Client projects are only shown with permission — never invented.</p></div>
       <div class="trust-card"><div class="tic" aria-hidden="true">✓</div><h3>No fabricated testimonials</h3><p>No made-up reviews, ratings, licenses, or results. Sample content in concept demos is labeled illustrative.</p></div>
-      <div class="trust-card"><div class="tic" aria-hidden="true">✓</div><h3>Transparent pricing</h3><p>$249 one time, $0 hosting, domain about $10–15/year in your own account. Clear scope before you pay.</p></div>
+      <div class="trust-card"><div class="tic" aria-hidden="true">✓</div><h3>Transparent pricing</h3><p>$249 one time, $0 hosting, domain typically about $10–15/year (varies by extension/registrar) in your own account. Clear scope before you pay.</p></div>
       <div class="trust-card"><div class="tic" aria-hidden="true">✓</div><h3>You own everything</h3><p>Domain and code live in your accounts. Clear ownership and handover, and you can remove my access anytime.</p></div>
     </div>
   </section>
@@ -576,13 +588,13 @@ footer{margin-top:56px!important}
 <div class="featured-grid"><article class="card demo-card" data-cat="roofing" data-name="align roofing" data-industry="Roofing" data-index="37" data-search="align roofing jacksonville, fl · roofing roofing roofing">
 <a class="preview" href="/align-roofing/" aria-label="View live website demo for Align Roofing">
 <span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Align Roofing</span><span class="concept-badge">CONCEPT DEMO</span></span>
-<span class="preview-hero" style="background:linear-gradient(135deg,#27313F,#7C4A21)">
+<span class="live-preview"><span class="preview-hero" style="background:linear-gradient(135deg,#27313F,#7C4A21)">
 <span class="pv-nav"><span class="pv-logo"><i>A</i><b>Align Roofing</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">A roof that protects what matters most</span>
 <span class="pv-sub">Jacksonville, FL</span>
 <span class="pv-chips"><i>Roof Repair</i><i>Replacement</i><i>Inspections</i></span>
 <span class="pv-foot"><span class="pv-cta">Request a quote →</span><span class="pv-rating">★★★★★ 4.0 · 25 Google reviews</span></span>
-</span></a>
+</span><iframe class="live-frame" data-src="/align-roofing/" title="Live preview of Align Roofing demo website" loading="lazy" tabindex="-1" sandbox="allow-scripts allow-same-origin" aria-hidden="true"></iframe><span class="live-badge">CONCEPT DEMO</span></span></a>
 <div class="body">
 <div class="card-top"><h3>Align Roofing</h3><span class="tag">Roofing</span></div>
 <p class="city">Jacksonville, FL · Roofing</p>
@@ -592,13 +604,13 @@ footer{margin-top:56px!important}
 </div></article><article class="card demo-card" data-cat="hvac" data-name="trinity air conditioning, inc." data-industry="HVAC" data-index="41" data-search="trinity air conditioning, inc. wichita falls, tx · hvac hvac hvac">
 <a class="preview" href="/trinity-air-conditioning/" aria-label="View live website demo for Trinity Air Conditioning, Inc.">
 <span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Trinity Air Conditioning</span><span class="concept-badge">CONCEPT DEMO</span></span>
-<span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
+<span class="live-preview"><span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
 <span class="pv-nav"><span class="pv-logo"><i>T</i><b>Trinity Air Conditioning</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Wichita Falls, TX</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
 <span class="pv-foot"><span class="pv-cta">Request a quote →</span><span class="pv-rating">★★★★★ 5.0 · 855 Google reviews</span></span>
-</span></a>
+</span><iframe class="live-frame" data-src="/trinity-air-conditioning/" title="Live preview of Trinity Air Conditioning, Inc. demo website" loading="lazy" tabindex="-1" sandbox="allow-scripts allow-same-origin" aria-hidden="true"></iframe><span class="live-badge">CONCEPT DEMO</span></span></a>
 <div class="body">
 <div class="card-top"><h3>Trinity Air Conditioning, Inc.</h3><span class="tag">HVAC</span></div>
 <p class="city">Wichita Falls, TX · HVAC</p>
@@ -608,13 +620,13 @@ footer{margin-top:56px!important}
 </div></article><article class="card demo-card" data-cat="electrical" data-name="eon electric llc" data-industry="Electrical" data-index="42" data-search="eon electric llc mcallen, tx · electrical electrical electrical">
 <a class="preview" href="/eon-electric/" aria-label="View live website demo for Eon Electric LLC">
 <span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Eon Electric LLC</span><span class="concept-badge">CONCEPT DEMO</span></span>
-<span class="preview-hero" style="background:linear-gradient(135deg,#1E2A44,#92600A)">
+<span class="live-preview"><span class="preview-hero" style="background:linear-gradient(135deg,#1E2A44,#92600A)">
 <span class="pv-nav"><span class="pv-logo"><i>E</i><b>Eon Electric LLC</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Safe, licensed electrical work you can trust</span>
 <span class="pv-sub">McAllen, TX</span>
 <span class="pv-chips"><i>Panel Upgrades</i><i>Lighting</i><i>Repairs</i></span>
 <span class="pv-foot"><span class="pv-cta">Request a quote →</span><span class="pv-rating">★★★★★ 4.9 · 169 Google reviews</span></span>
-</span></a>
+</span><iframe class="live-frame" data-src="/eon-electric/" title="Live preview of Eon Electric LLC demo website" loading="lazy" tabindex="-1" sandbox="allow-scripts allow-same-origin" aria-hidden="true"></iframe><span class="live-badge">CONCEPT DEMO</span></span></a>
 <div class="body">
 <div class="card-top"><h3>Eon Electric LLC</h3><span class="tag">Electrical</span></div>
 <p class="city">McAllen, TX · Electrical</p>
@@ -624,13 +636,13 @@ footer{margin-top:56px!important}
 </div></article><article class="card demo-card" data-cat="septic concept" data-name="clearflow septic services" data-industry="Septic" data-index="48" data-search="clearflow septic services concept demo · septic septic septic concept">
 <a class="preview" href="/septic-services/" aria-label="View live website demo for ClearFlow Septic Services">
 <span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ClearFlow Septic</span><span class="concept-badge">CONCEPT DEMO</span></span>
-<span class="preview-hero" style="background:linear-gradient(135deg,#123B2A,#1F7A4D)">
+<span class="live-preview"><span class="preview-hero" style="background:linear-gradient(135deg,#123B2A,#1F7A4D)">
 <span class="pv-nav"><span class="pv-logo"><i>C</i><b>ClearFlow Septic</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Septic service without the stress</span>
 <span class="pv-sub">Concept demo · Septic</span>
 <span class="pv-chips"><i>Pumping</i><i>Inspections</i><i>Repairs</i></span>
 <span class="pv-foot"><span class="pv-cta">Request a quote →</span></span>
-</span></a>
+</span><iframe class="live-frame" data-src="/septic-services/" title="Live preview of ClearFlow Septic Services demo website" loading="lazy" tabindex="-1" sandbox="allow-scripts allow-same-origin" aria-hidden="true"></iframe><span class="live-badge">CONCEPT DEMO</span></span></a>
 <div class="body">
 <div class="card-top"><h3>ClearFlow Septic Services</h3><span class="tag">Septic</span></div>
 <p class="city">Concept demo · Septic</p>
@@ -693,7 +705,7 @@ footer{margin-top:56px!important}
           <li>Service-area section showing exactly where you work</li>
           <li>Reviews section that puts your reputation front and center</li>
           <li>Fast, secure hosting on Cloudflare Pages — <b>free ($0)</b></li>
-          <li>Your own domain in your name, about $10–15/year (the only yearly cost)</li>
+          <li>Your own domain in your name, typically about $10–15/year (varies by extension/registrar) (the only yearly cost)</li>
           <li>Delivered in 3–5 business days after payment, content &amp; access — 2 revision rounds included</li>
           <li><b>No monthly fee to Muhammad, ever</b></li>
         </ul>
@@ -720,7 +732,7 @@ footer{margin-top:56px!important}
     <div class="faq-grid" id="faqGrid">
       <div class="faq-item"><button class="faq-q" aria-expanded="false">How long does it take?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Your website is normally finished and live within 3–5 business days after payment, after you share your business details (services, area, phone, any logo or photos), and after the free GitHub/Cloudflare invites in the next-steps guide.</p></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">How do I pay? Is it secure?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Payment is handled by Polar, a secure checkout provider — you pay by card on Polar's checkout page. Your card details never touch this website and Muhammad never sees them.</p></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">What does hosting cost?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Hosting on Cloudflare Pages is free ($0). There are no monthly website-builder fees. The only yearly cost is your domain name, about $10–15/year.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What does hosting cost?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Hosting on Cloudflare Pages is free ($0). There are no monthly website-builder fees. The only yearly cost is your domain name, typically about $10–15/year (varies by extension/registrar).</p></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">Who owns the domain and website?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>You do. Your domain is registered in your name, in your own Cloudflare account, and the website code is stored in your own GitHub account. You are never locked in, and you can remove Muhammad's access anytime.</p></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">What if I want changes?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Two revision rounds are included for wording, colors, photos, and layout. Extra changes after that are quoted first — no surprise charges.</p></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">What support do I get afterwards?<span class="chev" aria-hidden="true">▾</span></button><div class="faq-a"><p>Email Muhammad at <a href="mailto:muhammadkhuhroedu@gmail.com">muhammadkhuhroedu@gmail.com</a> any time. Muhammad replies personally within 1 business day. Changes after launch are quoted first, so you always approve the price before any work.</p></div></div>
@@ -853,5 +865,22 @@ document.querySelectorAll('[data-jump-filter]').forEach(function(a){
 apply();
 })();
 </script>
-</body>
+
+<script id="live-preview-loader">
+(function(){
+var frames=Array.prototype.slice.call(document.querySelectorAll('iframe.live-frame[data-src]'));
+if(!frames.length)return;
+var queue=[],active=0,MAX=6;
+function scale(f){var box=f.parentElement;if(!box)return;var w=box.clientWidth;if(w>0)f.style.transform='scale('+(w/1280)+')';}
+frames.forEach(scale);
+if('ResizeObserver' in window){var ro=new ResizeObserver(function(es){es.forEach(function(e){var f=e.target.querySelector('iframe.live-frame');if(f)scale(f);});});frames.forEach(function(f){ro.observe(f.parentElement);});}
+else window.addEventListener('resize',function(){frames.forEach(scale);});
+function pump(){while(active<MAX&&queue.length){var f=queue.shift();if(f.dataset.state!=='queued')continue;var card=f.closest('.demo-card');if(card&&card.hidden){f.dataset.state='idle';continue;}f.dataset.state='loading';active++;(function(fr){var done=false;function fin(){if(done)return;done=true;active--;fr.dataset.state='loaded';pump();}fr.addEventListener('load',function(){fr.classList.add('loaded');fin();});setTimeout(fin,15000);fr.src=fr.getAttribute('data-src');})(f);}}
+function enqueue(f){if(f.dataset.state)return;f.dataset.state='queued';queue.push(f);pump();}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var card=e.target.closest('.demo-card');if(card&&card.hidden)return;enqueue(e.target);io.unobserve(e.target);}});},{rootMargin:'500px 0px'});frames.forEach(function(f){io.observe(f);});}
+else frames.forEach(enqueue);
+/* When filters reveal cards, load any now-visible previews */
+document.addEventListener('click',function(){setTimeout(function(){frames.forEach(function(f){if(f.dataset.state)return;var r=f.getBoundingClientRect();var card=f.closest('.demo-card');if(card&&card.hidden)return;if(r.bottom>-500&&r.top<window.innerHeight+500)enqueue(f);});},60);});
+})();
+</script></body>
 </html>
