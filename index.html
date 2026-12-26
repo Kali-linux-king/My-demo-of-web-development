@@ -479,6 +479,21 @@ footer{margin-top:56px!important}
 @media(max-width:920px){.mock-stack{min-height:0!important}.mock{width:94%!important}}
 @media(max-width:560px){.mock-stack{min-height:0!important;gap:14px}.mock{width:100%!important}.mock2{display:block!important}.mock .screen{padding:16px 18px}.mock .svc{padding:10px 18px 16px}}
 </style>
+
+<style id="fix3-preview-headers">
+/* Preview header: name never touches nav, no ellipsis truncation */
+.pv-nav{gap:12px}
+.pv-logo{flex:1 1 auto;min-width:0;margin-right:0}
+.pv-logo b{font-size:clamp(10px,1.05vw,11.5px);white-space:nowrap;overflow:visible;text-overflow:clip;max-width:none;letter-spacing:-.01em}
+.pv-nav>span{flex:0 0 auto}
+.pv-nav>span:nth-of-type(n+3){display:none}
+.burl{font-size:10px;letter-spacing:-.01em;padding:3px 8px;white-space:nowrap;overflow:visible;text-overflow:clip}
+.concept-badge{font-size:8.5px;padding:3px 6px;letter-spacing:.05em}
+.featured-grid .pv-nav{gap:12px}
+.featured-grid .pv-logo b{font-size:10.5px;overflow:visible;text-overflow:clip;max-width:none}
+.featured-grid .burl{font-size:9.5px;padding:3px 7px;overflow:visible;text-overflow:clip}
+@media(max-width:699px){.pv-logo b{font-size:10.5px}.burl{font-size:9.5px}}
+</style>
 </head>
 <body>
 <nav class="nav" aria-label="Main navigation">
@@ -576,9 +591,9 @@ footer{margin-top:56px!important}
 <div class="card-actions"><a class="open" href="/align-roofing/">View Live Website</a><a class="similar" href="/order/">Request Similar</a></div>
 </div></article><article class="card demo-card" data-cat="hvac" data-name="trinity air conditioning, inc." data-industry="HVAC" data-index="41" data-search="trinity air conditioning, inc. wichita falls, tx · hvac hvac hvac">
 <a class="preview" href="/trinity-air-conditioning/" aria-label="View live website demo for Trinity Air Conditioning, Inc.">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Trinity Air Conditioning, Inc.</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Trinity Air Conditioning</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>T</i><b>Trinity Air Conditioning, Inc.</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>T</i><b>Trinity Air Conditioning</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Wichita Falls, TX</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -608,9 +623,9 @@ footer{margin-top:56px!important}
 <div class="card-actions"><a class="open" href="/eon-electric/">View Live Website</a><a class="similar" href="/order/">Request Similar</a></div>
 </div></article><article class="card demo-card" data-cat="septic concept" data-name="clearflow septic services" data-industry="Septic" data-index="48" data-search="clearflow septic services concept demo · septic septic septic concept">
 <a class="preview" href="/septic-services/" aria-label="View live website demo for ClearFlow Septic Services">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ClearFlow Septic Services</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ClearFlow Septic</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#123B2A,#1F7A4D)">
-<span class="pv-nav"><span class="pv-logo"><i>C</i><b>ClearFlow Septic Services</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>C</i><b>ClearFlow Septic</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Septic service without the stress</span>
 <span class="pv-sub">Concept demo · Septic</span>
 <span class="pv-chips"><i>Pumping</i><i>Inspections</i><i>Repairs</i></span>

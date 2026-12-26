@@ -272,6 +272,21 @@ footer{margin-top:56px!important}
 .filter-btn{flex:0 0 auto}
 }
 </style>
+
+<style id="fix3-preview-headers">
+/* Preview header: name never touches nav, no ellipsis truncation */
+.pv-nav{gap:12px}
+.pv-logo{flex:1 1 auto;min-width:0;margin-right:0}
+.pv-logo b{font-size:clamp(10px,1.05vw,11.5px);white-space:nowrap;overflow:visible;text-overflow:clip;max-width:none;letter-spacing:-.01em}
+.pv-nav>span{flex:0 0 auto}
+.pv-nav>span:nth-of-type(n+3){display:none}
+.burl{font-size:10px;letter-spacing:-.01em;padding:3px 8px;white-space:nowrap;overflow:visible;text-overflow:clip}
+.concept-badge{font-size:8.5px;padding:3px 6px;letter-spacing:.05em}
+.featured-grid .pv-nav{gap:12px}
+.featured-grid .pv-logo b{font-size:10.5px;overflow:visible;text-overflow:clip;max-width:none}
+.featured-grid .burl{font-size:9.5px;padding:3px 7px;overflow:visible;text-overflow:clip}
+@media(max-width:699px){.pv-logo b{font-size:10.5px}.burl{font-size:9.5px}}
+</style>
 </head><body><nav class="nav" aria-label="Main navigation"><div class="nav-in">
 <a class="brand" href="/" aria-label="Muhammad — Websites for Local Businesses, home"><span class="logo" aria-hidden="true">M</span><span>Muhammad<small>Websites for Local Businesses</small></span></a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
@@ -322,9 +337,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="hvac" data-name="ponds heating and cooling" data-industry="HVAC" data-index="1" data-search="ponds heating and cooling ocala, fl · hvac hvac hvac">
 <a class="preview" href="/ponds-heating-cooling/" aria-label="View live website demo for Ponds Heating and Cooling">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Ponds Heating and Cooling</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Ponds Heating &amp; Cooling</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>P</i><b>Ponds Heating and Cooling</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>P</i><b>Ponds Heating &amp; Cooling</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Ocala, FL</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -458,9 +473,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="plumbing" data-name="h&amp;h plumbing contractors" data-industry="Plumbing" data-index="9" data-search="h&amp;h plumbing contractors melbourne, fl · plumbing plumbing plumbing">
 <a class="preview" href="/hh-plumbing/" aria-label="View live website demo for H&amp;H Plumbing Contractors">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">H&amp;H Plumbing Contractors</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">H&amp;H Plumbing Co.</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#2563EB)">
-<span class="pv-nav"><span class="pv-logo"><i>H</i><b>H&amp;H Plumbing Contractors</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>H</i><b>H&amp;H Plumbing Co.</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Fast, honest plumbing — done right the first time</span>
 <span class="pv-sub">Melbourne, FL</span>
 <span class="pv-chips"><i>Repairs</i><i>Water Heaters</i><i>Drain Cleaning</i></span>
@@ -526,9 +541,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="plumbing hvac" data-name="echols plumbing &amp; air conditioning" data-industry="Plumbing" data-index="13" data-search="echols plumbing &amp; air conditioning okeechobee, fl · plumbing + hvac plumbing plumbing hvac">
 <a class="preview" href="/echols-plumbing-ac/" aria-label="View live website demo for Echols Plumbing &amp; Air Conditioning">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Echols Plumbing &amp; Air Conditioning</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Echols Plumbing &amp; Air</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#2563EB)">
-<span class="pv-nav"><span class="pv-logo"><i>E</i><b>Echols Plumbing &amp; Air Conditioning</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>E</i><b>Echols Plumbing &amp; Air</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Fast, honest plumbing — done right the first time</span>
 <span class="pv-sub">Okeechobee, FL</span>
 <span class="pv-chips"><i>Repairs</i><i>Water Heaters</i><i>Drain Cleaning</i></span>
@@ -543,9 +558,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="hvac" data-name="fine-air cooling and heating" data-industry="HVAC" data-index="14" data-search="fine-air cooling and heating fort myers, fl · hvac hvac hvac">
 <a class="preview" href="/fine-air-cooling/" aria-label="View live website demo for Fine-Air Cooling and Heating">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Fine-Air Cooling and Heating</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Fine-Air Cooling &amp; Heat</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>F</i><b>Fine-Air Cooling and Heating</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>F</i><b>Fine-Air Cooling &amp; Heat</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Fort Myers, FL</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -594,9 +609,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="hvac" data-name="cool solutions of central florida" data-industry="HVAC" data-index="17" data-search="cool solutions of central florida sanford, fl · hvac hvac hvac">
 <a class="preview" href="/cool-solutions/" aria-label="View live website demo for Cool Solutions of Central Florida">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Cool Solutions of Central Florida</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Cool Solutions FL</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>C</i><b>Cool Solutions of Central Florida</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>C</i><b>Cool Solutions FL</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Sanford, FL</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -628,9 +643,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="hvac" data-name="rainbow lakes heating &amp; air" data-industry="HVAC" data-index="19" data-search="rainbow lakes heating &amp; air dunnellon, fl · hvac hvac hvac">
 <a class="preview" href="/rainbow-lakes-heating-air/" aria-label="View live website demo for Rainbow Lakes Heating &amp; Air">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Rainbow Lakes Heating &amp; Air</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Rainbow Lakes HVAC</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>R</i><b>Rainbow Lakes Heating &amp; Air</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>R</i><b>Rainbow Lakes HVAC</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Dunnellon, FL</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -645,9 +660,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="plumbing hvac" data-name="servicemax of indian river" data-industry="Plumbing" data-index="20" data-search="servicemax of indian river vero beach, fl · plumbing + hvac plumbing plumbing hvac">
 <a class="preview" href="/servicemax-indian-river/" aria-label="View live website demo for ServiceMax of Indian River">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ServiceMax of Indian River</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ServiceMax Indian River</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#2563EB)">
-<span class="pv-nav"><span class="pv-logo"><i>S</i><b>ServiceMax of Indian River</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>S</i><b>ServiceMax Indian River</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Fast, honest plumbing — done right the first time</span>
 <span class="pv-sub">Vero Beach, FL</span>
 <span class="pv-chips"><i>Repairs</i><i>Water Heaters</i><i>Drain Cleaning</i></span>
@@ -747,9 +762,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="hvac" data-name="dynamic heating &amp; cooling" data-industry="HVAC" data-index="26" data-search="dynamic heating &amp; cooling lutz, fl · hvac hvac hvac">
 <a class="preview" href="/dynamic-heating-cooling/" aria-label="View live website demo for Dynamic Heating &amp; Cooling">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Dynamic Heating &amp; Cooling</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Dynamic Heat &amp; Cooling</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>D</i><b>Dynamic Heating &amp; Cooling</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>D</i><b>Dynamic Heat &amp; Cooling</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Lutz, FL</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -815,9 +830,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="hvac" data-name="air &amp; electrical services" data-industry="HVAC" data-index="30" data-search="air &amp; electrical services sebring, fl · hvac hvac hvac">
 <a class="preview" href="/air-electrical-services/" aria-label="View live website demo for Air &amp; Electrical Services">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Air &amp; Electrical Services</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Air &amp; Electrical</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>A</i><b>Air &amp; Electrical Services</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>A</i><b>Air &amp; Electrical</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Sebring, FL</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -832,9 +847,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="hvac" data-name="southern air cooling &amp; heating" data-industry="HVAC" data-index="31" data-search="southern air cooling &amp; heating palatka, fl · hvac hvac hvac">
 <a class="preview" href="/southern-air/" aria-label="View live website demo for Southern Air Cooling &amp; Heating">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Southern Air Cooling &amp; Heating</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Southern Air HVAC</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>S</i><b>Southern Air Cooling &amp; Heating</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>S</i><b>Southern Air HVAC</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Palatka, FL</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -866,9 +881,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="plumbing" data-name="mac plumbing of central florida" data-industry="Plumbing" data-index="33" data-search="mac plumbing of central florida winter haven, fl · plumbing plumbing plumbing">
 <a class="preview" href="/mac-plumbing/" aria-label="View live website demo for Mac Plumbing of Central Florida">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Mac Plumbing of Central Florida</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Mac Plumbing FL</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#2563EB)">
-<span class="pv-nav"><span class="pv-logo"><i>M</i><b>Mac Plumbing of Central Florida</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>M</i><b>Mac Plumbing FL</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Fast, honest plumbing — done right the first time</span>
 <span class="pv-sub">Winter Haven, FL</span>
 <span class="pv-chips"><i>Repairs</i><i>Water Heaters</i><i>Drain Cleaning</i></span>
@@ -883,9 +898,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="hvac" data-name="greens air conditioning &amp; refrigeration" data-industry="HVAC" data-index="34" data-search="greens air conditioning &amp; refrigeration daytona beach, fl · hvac hvac hvac">
 <a class="preview" href="/greens-air-conditioning/" aria-label="View live website demo for Greens Air Conditioning &amp; Refrigeration">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Greens Air Conditioning &amp; Refrigeration</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Greens Air Conditioning</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>G</i><b>Greens Air Conditioning &amp; Refrigeration</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>G</i><b>Greens Air Conditioning</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Daytona Beach, FL</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -917,9 +932,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="roofing" data-name="alton roofing services, llc" data-industry="Roofing" data-index="36" data-search="alton roofing services, llc jacksonville, fl · roofing roofing roofing">
 <a class="preview" href="/alton-roofing/" aria-label="View live website demo for Alton Roofing Services, LLC">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Alton Roofing Services, LLC</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Alton Roofing</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#27313F,#7C4A21)">
-<span class="pv-nav"><span class="pv-logo"><i>A</i><b>Alton Roofing Services, LLC</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>A</i><b>Alton Roofing</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">A roof that protects what matters most</span>
 <span class="pv-sub">Jacksonville, FL</span>
 <span class="pv-chips"><i>Roof Repair</i><i>Replacement</i><i>Inspections</i></span>
@@ -951,9 +966,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="plumbing" data-name="day &amp; night plumbing, llc" data-industry="Plumbing" data-index="38" data-search="day &amp; night plumbing, llc corpus christi, tx · plumbing plumbing plumbing">
 <a class="preview" href="/day-night-plumbing/" aria-label="View live website demo for Day &amp; Night Plumbing, LLC">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Day &amp; Night Plumbing, LLC</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Day &amp; Night Plumbing</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#2563EB)">
-<span class="pv-nav"><span class="pv-logo"><i>D</i><b>Day &amp; Night Plumbing, LLC</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>D</i><b>Day &amp; Night Plumbing</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Fast, honest plumbing — done right the first time</span>
 <span class="pv-sub">Corpus Christi, TX</span>
 <span class="pv-chips"><i>Repairs</i><i>Water Heaters</i><i>Drain Cleaning</i></span>
@@ -985,9 +1000,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="plumbing" data-name="sykes plumbing and drain cleaning" data-industry="Plumbing" data-index="40" data-search="sykes plumbing and drain cleaning waco, tx · plumbing plumbing plumbing">
 <a class="preview" href="/sykes-plumbing/" aria-label="View live website demo for Sykes Plumbing and Drain Cleaning">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Sykes Plumbing and Drain Cleaning</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Sykes Plumbing &amp; Drain</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#2563EB)">
-<span class="pv-nav"><span class="pv-logo"><i>S</i><b>Sykes Plumbing and Drain Cleaning</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>S</i><b>Sykes Plumbing &amp; Drain</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Fast, honest plumbing — done right the first time</span>
 <span class="pv-sub">Waco, TX</span>
 <span class="pv-chips"><i>Repairs</i><i>Water Heaters</i><i>Drain Cleaning</i></span>
@@ -1002,9 +1017,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="hvac" data-name="trinity air conditioning, inc." data-industry="HVAC" data-index="41" data-search="trinity air conditioning, inc. wichita falls, tx · hvac hvac hvac">
 <a class="preview" href="/trinity-air-conditioning/" aria-label="View live website demo for Trinity Air Conditioning, Inc.">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Trinity Air Conditioning, Inc.</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Trinity Air Conditioning</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#0E7490)">
-<span class="pv-nav"><span class="pv-logo"><i>T</i><b>Trinity Air Conditioning, Inc.</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>T</i><b>Trinity Air Conditioning</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Stay cool in summer, warm in winter</span>
 <span class="pv-sub">Wichita Falls, TX</span>
 <span class="pv-chips"><i>AC Repair</i><i>Heating</i><i>Maintenance</i></span>
@@ -1070,9 +1085,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="concept" data-name="brightpath dental studio" data-industry="Concept" data-index="45" data-search="brightpath dental studio gainesville, fl · dental clinic (concept) concept concept">
 <a class="preview" href="/dental-demo/" aria-label="View live website demo for Brightpath Dental Studio">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Brightpath Dental Studio</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Brightpath Dental</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#26324A,#4A5D80)">
-<span class="pv-nav"><span class="pv-logo"><i>B</i><b>Brightpath Dental Studio</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>B</i><b>Brightpath Dental</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Professional service, presented beautifully</span>
 <span class="pv-sub">Gainesville, FL · Dental clinic (concept)</span>
 <span class="pv-chips"><i>Services</i><i>About</i><i>Contact</i></span>
@@ -1121,9 +1136,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="septic concept" data-name="clearflow septic services" data-industry="Septic" data-index="48" data-search="clearflow septic services concept demo · septic septic septic concept">
 <a class="preview" href="/septic-services/" aria-label="View live website demo for ClearFlow Septic Services">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ClearFlow Septic Services</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ClearFlow Septic</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#123B2A,#1F7A4D)">
-<span class="pv-nav"><span class="pv-logo"><i>C</i><b>ClearFlow Septic Services</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>C</i><b>ClearFlow Septic</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Septic service without the stress</span>
 <span class="pv-sub">Concept demo · Septic</span>
 <span class="pv-chips"><i>Pumping</i><i>Inspections</i><i>Repairs</i></span>
@@ -1138,9 +1153,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="landscaping concept" data-name="verdant edge landscaping" data-industry="Landscaping" data-index="49" data-search="verdant edge landscaping concept demo · landscaping landscaping landscaping concept">
 <a class="preview" href="/landscaping/" aria-label="View live website demo for Verdant Edge Landscaping">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Verdant Edge Landscaping</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">Verdant Edge</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#173B24,#2F7D46)">
-<span class="pv-nav"><span class="pv-logo"><i>V</i><b>Verdant Edge Landscaping</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>V</i><b>Verdant Edge</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Outdoor spaces designed to be lived in</span>
 <span class="pv-sub">Concept demo · Landscaping</span>
 <span class="pv-chips"><i>Design</i><i>Planting</i><i>Hardscapes</i></span>
@@ -1172,9 +1187,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="pest-control concept" data-name="shieldguard pest control" data-industry="Pest Control" data-index="51" data-search="shieldguard pest control concept demo · pest control pest control pest-control concept">
 <a class="preview" href="/pest-control/" aria-label="View live website demo for ShieldGuard Pest Control">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ShieldGuard Pest Control</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ShieldGuard Pest</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#2E3B16,#5B7A1E)">
-<span class="pv-nav"><span class="pv-logo"><i>S</i><b>ShieldGuard Pest Control</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>S</i><b>ShieldGuard Pest</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Pest-free living, guaranteed peace of mind</span>
 <span class="pv-sub">Concept demo · Pest Control</span>
 <span class="pv-chips"><i>Termites</i><i>Ants &amp; Roaches</i><i>Prevention</i></span>
@@ -1206,9 +1221,9 @@ footer{margin-top:56px!important}
 </div></article>
 <article class="card demo-card" data-cat="pressure-washing concept" data-name="purejet pressure washing" data-industry="Pressure Washing" data-index="53" data-search="purejet pressure washing concept demo · pressure washing pressure washing pressure-washing concept">
 <a class="preview" href="/pressure-washing/" aria-label="View live website demo for PureJet Pressure Washing">
-<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">PureJet Pressure Washing</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">PureJet Washing</span><span class="concept-badge">CONCEPT DEMO</span></span>
 <span class="preview-hero" style="background:linear-gradient(135deg,#0B3B6E,#1288B8)">
-<span class="pv-nav"><span class="pv-logo"><i>P</i><b>PureJet Pressure Washing</b></span><span>Services</span><span>About</span><span>Contact</span></span>
+<span class="pv-nav"><span class="pv-logo"><i>P</i><b>PureJet Washing</b></span><span>Services</span><span>About</span><span>Contact</span></span>
 <span class="pv-headline">Bring back the curb appeal</span>
 <span class="pv-sub">Concept demo · Pressure Washing</span>
 <span class="pv-chips"><i>Driveways</i><i>Siding</i><i>Decks</i></span>
