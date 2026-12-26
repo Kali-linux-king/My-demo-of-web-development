@@ -73,7 +73,18 @@ textarea{min-height:140px;resize:vertical}input:focus,select:focus,textarea:focu
 .status.err{display:block;background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
 button[type=submit]{font:inherit;cursor:pointer;border:none;width:100%;justify-content:center}
 button[type=submit]:disabled{opacity:.6;cursor:wait}
-.big-email{font-size:1.05rem;font-weight:800;word-break:break-all}</style></head><body>
+.big-email{font-size:1.05rem;font-weight:800;word-break:break-all}</style>
+<style>/* UI/UX redesign 2026-12-26 — design system */
+:root{--navy:#0B1F3A;--navy2:#102D50;--blue:#2563EB;--cyan:#12B8E8;--gold:#F5B82E;--bg:#F5F7FA;--ink:#172033;--muted:#64748B;--line:#E2E8F0}
+body{background:#F5F7FA;color:#172033}
+.nav{position:sticky;top:0;z-index:60;background:rgba(11,31,58,.97);backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(11,31,58,.18)}
+.nav-links a{font-size:15px;font-weight:500;padding:8px 2px;border-bottom:2px solid transparent}
+.nav-links a:hover{border-bottom-color:#12B8E8}
+.nav-links a[aria-current="page"]{color:#fff;border-bottom-color:#F5B82E}
+.nav-cta{background:#F5B82E!important;color:#172033!important;border-radius:10px;padding:10px 16px!important;font-weight:700;border-bottom:none!important}
+:focus-visible{outline:3px solid #12B8E8;outline-offset:2px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
 <nav class="nav" aria-label="Main navigation"><div class="nav-in">
 <a class="brand" href="/" aria-label="Muhammad — Websites for Local Businesses, home"><span class="logo" aria-hidden="true">M</span><span>Muhammad<small>Websites for Local Businesses</small></span></a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>

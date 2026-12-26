@@ -84,12 +84,94 @@ footer .brand{color:#fff}footer h4{color:#fff;font-family:Sora,sans-serif;margin
 footer ul{list-style:none;display:grid;gap:9px;font-size:.94rem}footer a:hover{color:var(--amber2)}
 .foot-bottom{border-top:1px solid rgba(255,255,255,.14);max-width:1240px;margin:0 auto;padding:22px;font-size:.87rem;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style><style>
+/* ===== UI/UX redesign 2026-12-26 ===== */
+:root{--navy:#0B1F3A;--navy2:#102D50;--blue:#2563EB;--cyan:#12B8E8;--gold:#F5B82E;--bg:#F5F7FA;--card:#FFFFFF;--ink:#172033;--muted:#64748B;--line:#E2E8F0}
+body{background:var(--bg);color:var(--ink)}
+.nav{position:sticky;top:0;z-index:60;background:rgba(11,31,58,.97);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(255,255,255,.08),0 8px 24px rgba(11,31,58,.18)}
+.nav-in{max-width:1240px;margin:0 auto;padding:0 20px;min-height:64px;display:flex;align-items:center;gap:28px}
+.nav-links a{font-size:15px;font-weight:500;letter-spacing:.01em;padding:8px 2px;border-bottom:2px solid transparent}
+.nav-links a:hover{border-bottom-color:var(--cyan)}
+.nav-links a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold)}
+.nav-cta{background:var(--gold)!important;color:#172033!important;border-radius:10px;padding:10px 16px!important;font-weight:700;border-bottom:none!important}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:6px}
+/* showcase toolbar */
+.showcase-tools{max-width:1240px;margin:0 auto;padding:0 20px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 14px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.filter-btn{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px/1 Inter,system-ui,sans-serif;cursor:pointer;transition:all .18s ease;white-space:nowrap}
+.filter-btn .cnt{display:inline-block;background:#EEF2F7;color:var(--muted);border-radius:999px;padding:2px 8px;margin-left:7px;font-size:12px;font-weight:700}
+.filter-btn:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-1px)}
+.filter-btn.active{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 6px 16px rgba(11,31,58,.25)}
+.filter-btn.active .cnt{background:var(--gold);color:#172033}
+.tools-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:4px 0 8px}
+.search-wrap{position:relative;flex:1 1 320px;max-width:560px}
+.search-wrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.search-wrap input{width:100%;box-sizing:border-box;padding:13px 42px 13px 44px;border:1px solid var(--line);border-radius:12px;background:#fff;font:500 15px Inter,system-ui,sans-serif;color:var(--ink);box-shadow:0 1px 3px rgba(23,32,51,.05)}
+.search-wrap input:focus{border-color:var(--blue);outline:3px solid rgba(37,99,235,.18)}
+.search-clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:none;background:#EEF2F7;width:28px;height:28px;border-radius:50%;cursor:pointer;color:var(--muted);font-size:15px;display:none}
+.search-wrap.has-q .search-clear{display:block}
+.sort-wrap{display:flex;align-items:center;gap:8px;font:600 14px Inter,system-ui,sans-serif;color:var(--muted)}
+.sort-wrap select{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;font:600 14px Inter,system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.reset-btn{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 16px;font:600 14px Inter,system-ui,sans-serif;color:var(--blue);cursor:pointer;display:none}
+.reset-btn.show{display:inline-block}
+.reset-btn:hover{border-color:var(--blue)}
+#resultCount{color:var(--muted);font-size:14px;font-weight:500;margin:6px 0 16px}
+/* grid + cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1240px;margin:0 auto;padding:0 20px 8px;align-items:stretch}
+@media(max-width:1180px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.grid{grid-template-columns:1fr;gap:18px;padding:0 16px 8px}.showcase-tools{padding:0 16px}}
+.demo-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(23,32,51,.05);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;height:100%}
+.demo-card:hover{transform:translateY(-4px);border-color:#C7D6EA;box-shadow:0 16px 36px rgba(11,31,58,.14)}
+.demo-card[hidden]{display:none!important}
+.preview{display:block;text-decoration:none;border-bottom:1px solid var(--line)}
+.browser-bar{display:flex;align-items:center;gap:6px;background:#EEF2F7;padding:9px 12px}
+.bdot{width:10px;height:10px;border-radius:50%;flex:0 0 auto}
+.burl{flex:1;background:#fff;border:1px solid var(--line);border-radius:7px;font:500 11.5px Inter,system-ui,sans-serif;color:var(--muted);padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.concept-badge{flex:0 0 auto;background:var(--navy);color:var(--gold);font:800 9.5px Inter,system-ui,sans-serif;letter-spacing:.08em;padding:4px 8px;border-radius:6px}
+.preview-hero{display:block;aspect-ratio:16/10;padding:18px 20px;color:#fff;position:relative;overflow:hidden;transition:transform .35s ease}
+.demo-card:hover .preview-hero{transform:scale(1.025)}
+.pv-nav{display:flex;gap:14px;align-items:center;font:600 11px Inter,system-ui,sans-serif;opacity:.95}
+.pv-nav b{margin-right:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.pv-nav i{font-style:normal;opacity:.85}
+.pv-title{display:block;font:800 clamp(19px,2vw,24px)/1.15 "Plus Jakarta Sans",Inter,system-ui,sans-serif;margin:22px 0 6px;letter-spacing:-.01em}
+.pv-sub{display:block;font:500 13px Inter,system-ui,sans-serif;opacity:.92}
+.pv-rating{display:inline-block;margin-top:10px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 11px;font:700 11.5px Inter,system-ui,sans-serif}
+.pv-cta{display:inline-block;margin-top:14px;background:var(--gold);color:#172033;font:800 12.5px Inter,system-ui,sans-serif;padding:9px 16px;border-radius:9px}
+.pv-rows{display:block;margin-top:16px}
+.pv-rows i{display:block;height:7px;border-radius:4px;background:rgba(255,255,255,.35);margin-bottom:7px}
+.pv-rows i.short{width:55%}
+.demo-card .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.demo-card .card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.demo-card h3{font:800 18px/1.25 "Plus Jakarta Sans",Inter,system-ui,sans-serif;color:var(--ink);margin:0;letter-spacing:-.01em}
+.demo-card .tag{flex:0 0 auto;background:#EFF6FF;color:var(--blue);font:700 11px Inter,system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.demo-card .city{color:var(--muted);font-size:13.5px;font-weight:600;margin:7px 0 0}
+.demo-card .angle{color:#3D4A61;font-size:14.5px;line-height:1.55;margin:10px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.feat-tags{list-style:none;display:flex;flex-wrap:wrap;gap:7px;padding:0;margin:14px 0 0}
+.feat-tags li{background:#F5F7FA;border:1px solid var(--line);color:#3D4A61;font:600 11.5px Inter,system-ui,sans-serif;padding:5px 10px;border-radius:999px}
+.classification{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.02em;margin:12px 0 0}
+.card-actions{display:flex;gap:10px;margin-top:auto;padding-top:18px}
+.card-actions .open{flex:1;text-align:center;background:var(--blue);color:#fff;text-decoration:none;font:700 14px Inter,system-ui,sans-serif;padding:12px 10px;border-radius:11px;transition:background .18s ease}
+.card-actions .open:hover{background:var(--navy2)}
+.card-actions .similar{flex:1;text-align:center;background:#fff;color:var(--navy);border:1.5px solid var(--line);text-decoration:none;font:700 14px Inter,system-ui,sans-serif;padding:11px 10px;border-radius:11px;transition:all .18s ease}
+.card-actions .similar:hover{border-color:var(--gold);background:#FFF8E6}
+.empty-state{max-width:640px;margin:28px auto;text-align:center;background:#fff;border:1.5px dashed #C7D6EA;border-radius:16px;padding:40px 28px}
+.empty-state h3{font:800 20px "Plus Jakarta Sans",Inter,sans-serif;margin:0 0 8px}
+.empty-state p{color:var(--muted);margin:0 0 18px;line-height:1.6}
+.empty-state button{background:var(--navy);color:#fff;border:none;border-radius:11px;padding:12px 22px;font:700 14px Inter,sans-serif;cursor:pointer}
+.showcase-stats{display:flex;gap:14px;flex-wrap:wrap;margin:22px 0 6px}
+.showcase-stats .sstat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 20px;color:#fff}
+.showcase-stats .sstat b{font:800 24px "Plus Jakarta Sans",Inter,sans-serif;color:var(--gold)}
+.showcase-stats .sstat span{display:block;font-size:12.5px;opacity:.85;font-weight:600;margin-top:2px}
+.featured-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;max-width:1240px;margin:0 auto;padding:0 20px}
+@media(max-width:1180px){.featured-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.featured-grid{grid-template-columns:1fr;padding:0 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.demo-card:hover,.preview-hero{transform:none!important}}
 </style></head><body><nav class="nav" aria-label="Main navigation"><div class="nav-in">
 <a class="brand" href="/" aria-label="Muhammad — Websites for Local Businesses, home"><span class="logo" aria-hidden="true">M</span><span>Muhammad<small>Websites for Local Businesses</small></span></a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
 <div class="nav-links" id="navLinks"><a href="/demos/" aria-current="page">Demos</a><a href="/services/">Services</a><a href="/process/">Process</a><a href="/pricing/">Pricing</a><a href="/about/">About</a><a href="/contact/">Contact</a><a class="nav-cta" href="/order/">Order — $249</a></div></div></nav><header class="hero"><div class="hero-in"><span class="eyebrow">Demo Showcase · 54 Live Demonstrations</span>
-<h1>Live Website <span class="grad">Demonstrations</span></h1>
-<p class="lead">Open any demo and judge the standard yourself: fast, mobile-first websites for US local businesses with click-to-call, clear services, service areas, and quote forms — the same standard included in the $249 website.</p>
+<h1>Explore What Your Business Could Look Like Online.</h1>
+<p class="lead">Explore fully functional website demonstrations designed for different local business industries. Each concept showcases how a professional website can present your services and help customers contact your business.</p>
 <div class="hero-ctas"><a class="btn-primary" href="/order/">Request a similar website — $249 →</a><a class="btn-ghost" href="/contact/">Ask a question first</a></div></div></header>
 <main>
 <section aria-labelledby="classification"><span class="kicker">How to read this page</span><h2 id="classification">Client projects vs. concept demonstrations</h2>
@@ -98,337 +180,1048 @@ footer ul{list-style:none;display:grid;gap:9px;font-size:.94rem}footer a:hover{c
 <div class="class-card client"><h3>A. Client Projects</h3><div class="empty-state"><p>No commissioned client projects are showcased yet. When a client gives permission, their project will appear here with my contribution and technologies used. Everything below is concept work.</p></div></div>
 <div class="class-card concept"><h3>B. Concept Demonstrations</h3><p>The 54 demonstrations below were <strong>independently created to showcase capabilities</strong> — they are <strong>not client engagements</strong> and not official websites for the businesses named. Personalized demos use a real business's name, city, and public details to show what their website could look like; demos labeled <strong>CONCEPT</strong> use fictional or generic identities.</p></div>
 </div></section>
-<section aria-labelledby="all-demos"><span class="kicker">Concept Demonstrations</span><h2 id="all-demos">Browse all 54 demos</h2>
+<section aria-labelledby="all-demos"><span class="kicker">Concept Demonstrations</span><h2 id="all-demos">Browse all <span data-total-demos>54</span> demos</h2>
 <p class="muted">Filter by industry or search by business name or city. Every card opens the live demo, or lets you request a similar website for your own business.</p>
-<div class="filters" role="group" aria-label="Filter demos by industry"><button class="filter-btn active" data-filter="all" aria-pressed="true">All (54)</button><button class="filter-btn" data-filter="plumbing" aria-pressed="false">Plumbing (23)</button><button class="filter-btn" data-filter="hvac" aria-pressed="false">HVAC (19)</button><button class="filter-btn" data-filter="roofing" aria-pressed="false">Roofing (3)</button><button class="filter-btn" data-filter="electrical" aria-pressed="false">Electrical (2)</button><button class="filter-btn" data-filter="septic" aria-pressed="false">Septic (1)</button><button class="filter-btn" data-filter="landscaping" aria-pressed="false">Landscaping (1)</button><button class="filter-btn" data-filter="cleaning" aria-pressed="false">Cleaning (1)</button><button class="filter-btn" data-filter="pest-control" aria-pressed="false">Pest Control (1)</button><button class="filter-btn" data-filter="lawn-care" aria-pressed="false">Lawn Care (1)</button><button class="filter-btn" data-filter="pressure-washing" aria-pressed="false">Pressure Washing (1)</button><button class="filter-btn" data-filter="concept" aria-pressed="false">Concept (10)</button>
-<label class="search"><span style="position:absolute;left:-9999px">Search demos</span><input type="search" id="demoSearch" placeholder="Search name or city…" aria-label="Search demos by name or city"></label></div>
-<p class="result-count" id="resultCount" aria-live="polite">Showing all 54 demos</p>
-<div class="grid" id="demoGrid"><article class="card" data-cat="plumbing" data-search="cds plumbing services leesburg, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">★★★★★ 5.0 · 64 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>CDS Plumbing Services</h3><span class="tag">Plumbing</span></div>
-<p class="city">Leesburg, FL · Plumbing</p><p class="angle">Perfect five-star reputation, but their website is literally a parked “Coming Soon” page. This demo is the working website they&#x27;re missing.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Site: Coming Soon page</span><span class="chip">Phone only</span></div>
-<div class="card-actions"><a class="open" href="/cds-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="ponds heating and cooling ocala, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">★★★★★ 4.9 · 193 reviews</span></div>
-<div class="body"><div class="card-top"><h3>Ponds Heating and Cooling</h3><span class="tag">HVAC</span></div>
-<p class="city">Ocala, FL · HVAC</p><p class="angle">193 reviews at 4.9 stars, yet their thin website can&#x27;t even take a quote request. Demo adds a thermostat-style hero and a working quote form layout.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Site: thin one-pager</span><span class="chip">Phone only</span></div>
-<div class="card-actions"><a class="open" href="/ponds-heating-cooling/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="charlie&#x27;s plumbing leesburg, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Locally owned · Leesburg, FL</span></div>
-<div class="body"><div class="card-top"><h3>Charlie&#x27;s Plumbing</h3><span class="tag">Plumbing</span></div>
-<p class="city">Leesburg, FL · Plumbing</p><p class="angle">Their listed website belongs to a different company in Illinois. This heritage-style demo gives them the correct, proud local presence. No rating claimed — unverified.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Site: wrong company</span><span class="chip">Phone only</span></div>
-<div class="card-actions"><a class="open" href="/charlies-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="don&#x27;s plumbing lecanto, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">★★★★★ 4.7 · 46 Angi reviews</span></div>
-<div class="body"><div class="card-top"><h3>Don&#x27;s Plumbing</h3><span class="tag">Plumbing</span></div>
-<p class="city">Lecanto, FL · Plumbing</p><p class="angle">Warm local business stuck with a dated template site — and a verified email address, making this the easiest first outreach from Pakistan.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Site: dated template</span><span class="chip">Email verified ✓</span></div>
-<div class="card-actions"><a class="open" href="/dons-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="aces drain ocala, fl · drain &amp; sewer drain &amp; sewer">
-<div class="thumb plumbing"><span class="badge">★★★★★ 4.9 · 90 Angi reviews</span></div>
-<div class="body"><div class="card-top"><h3>Aces Drain</h3><span class="tag">Drain &amp; Sewer</span></div>
-<p class="city">Ocala, FL · Drain &amp; Sewer</p><p class="angle">Drain specialists with a 4.9 Angi reputation and a broken old website. Dark, bold ace-themed demo built for urgent calls.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Site: broken / thin</span><span class="chip">Phone only</span></div>
-<div class="card-actions"><a class="open" href="/aces-drain/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="all brevard air &amp; heat cocoa, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Cocoa, FL · HVAC</span></div>
-<div class="body"><div class="card-top"><h3>All Brevard Air &amp; Heat</h3><span class="tag">HVAC</span></div>
-<p class="city">Cocoa, FL · HVAC</p><p class="angle">Space Coast comfort with a dark, modern identity — AC repair, installation, and maintenance with an easy quote path.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/all-brevard-air-heat/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="avalon air &amp; heating spring hill, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Spring Hill, FL · HVAC</span></div>
-<div class="body"><div class="card-top"><h3>Avalon Air &amp; Heating</h3><span class="tag">HVAC</span></div>
-<p class="city">Spring Hill, FL · HVAC</p><p class="angle">A calmer kind of home comfort — premium Nature Coast design with clear services and a simple quote form.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/avalon-air-heating/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="peace of mind plumbing bradenton, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Bradenton, FL · Plumbing</span></div>
-<div class="body"><div class="card-top"><h3>Peace of Mind Plumbing</h3><span class="tag">Plumbing</span></div>
-<p class="city">Bradenton, FL · Plumbing</p><p class="angle">Plumbing help without the worry — calm coastal design built around a clear, step-by-step process.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/peace-of-mind-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="cj bass plumbing fernandina beach, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Fernandina Beach, FL · Plumbing</span></div>
-<div class="body"><div class="card-top"><h3>CJ Bass Plumbing</h3><span class="tag">Plumbing</span></div>
-<p class="city">Fernandina Beach, FL · Plumbing</p><p class="angle">Amelia Island coastal identity with local service areas, clear services, and click-to-call throughout.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/cj-bass-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="h&amp;h plumbing contractors melbourne, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Family owned since 1987 · 130 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>H&amp;H Plumbing Contractors</h3><span class="tag">Plumbing</span></div>
-<p class="city">Melbourne, FL · Plumbing</p><p class="angle">Heritage design for a family business serving Melbourne since 1987 — trust first, quote form ready.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/hh-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="platinum air solutions dunnellon, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Dunnellon, FL · HVAC</span></div>
-<div class="body"><div class="card-top"><h3>Platinum Air Solutions</h3><span class="tag">HVAC</span></div>
-<p class="city">Dunnellon, FL · HVAC</p><p class="angle">Sleek platinum-standard HVAC design with a thermostat-style hero and fast quote requests.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/platinum-air-solutions/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="fresh air a/c services riverview, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Riverview, FL · HVAC</span></div>
-<div class="body"><div class="card-top"><h3>Fresh Air A/C Services</h3><span class="tag">HVAC</span></div>
-<p class="city">Riverview, FL · HVAC</p><p class="angle">Breezy Tampa Bay identity — fresh, friendly design with clear services and one-tap calling.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/fresh-air-ac/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="naples plumbing llc naples, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Naples, FL · Plumbing</span></div>
-<div class="body"><div class="card-top"><h3>Naples Plumbing LLC</h3><span class="tag">Plumbing</span></div>
-<p class="city">Naples, FL · Plumbing</p><p class="angle">Upscale coastal-luxury design for an owner-led plumbing company serving Naples homes.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/naples-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing hvac" data-search="echols plumbing &amp; air conditioning okeechobee, fl · plumbing + hvac plumbing + hvac">
-<div class="thumb plumbing"><span class="badge">Family since 1975 · Plumbing + AC</span></div>
-<div class="body"><div class="card-top"><h3>Echols Plumbing &amp; Air Conditioning</h3><span class="tag">Plumbing + HVAC</span></div>
-<p class="city">Okeechobee, FL · Plumbing + HVAC</p><p class="angle">Two trades, one trusted family name since 1975 — heritage design covering plumbing and air conditioning.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/echols-plumbing-ac/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="fine-air cooling and heating fort myers, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">BBB A+ · HVAC</span></div>
-<div class="body"><div class="card-top"><h3>Fine-Air Cooling and Heating</h3><span class="tag">HVAC</span></div>
-<p class="city">Fort Myers, FL · HVAC</p><p class="angle">Strong credentials finally matched by a premium site with online quote requests.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/fine-air-cooling/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="my personal plumber deltona, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Family since 1989 · Plumbing</span></div>
-<div class="body"><div class="card-top"><h3>My Personal Plumber</h3><span class="tag">Plumbing</span></div>
-<p class="city">Deltona, FL · Plumbing</p><p class="angle">The owner answers himself — personal-trust design built around that promise.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/my-personal-plumber/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="plumbing response team st. cloud, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Since 2014 · Emergency plumbing</span></div>
-<div class="body"><div class="card-top"><h3>Plumbing Response Team</h3><span class="tag">Plumbing</span></div>
-<p class="city">St. Cloud, FL · Plumbing</p><p class="angle">Fast-response identity with a clear emergency quote path for urgent jobs.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/plumbing-response-team/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="cool solutions of central florida sanford, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">BBB A+ · Owner-led HVAC</span></div>
-<div class="body"><div class="card-top"><h3>Cool Solutions of Central Florida</h3><span class="tag">HVAC</span></div>
-<p class="city">Sanford, FL · HVAC</p><p class="angle">One number, owner&#x27;s face, simple booking — clean Central Florida comfort design.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/cool-solutions/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="efg plumbing &amp; backflow crestview, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Plumbing + Backflow</span></div>
-<div class="body"><div class="card-top"><h3>EFG Plumbing &amp; Backflow</h3><span class="tag">Plumbing</span></div>
-<p class="city">Crestview, FL · Plumbing</p><p class="angle">Backflow specialty front and center with quote requests for homes and businesses.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/efg-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="rainbow lakes heating &amp; air dunnellon, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Family since 1978 · HVAC</span></div>
-<div class="body"><div class="card-top"><h3>Rainbow Lakes Heating &amp; Air</h3><span class="tag">HVAC</span></div>
-<p class="city">Dunnellon, FL · HVAC</p><p class="angle">45+ years of family heritage with a warm, modern comfort design.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/rainbow-lakes-heating-air/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing hvac" data-search="servicemax of indian river vero beach, fl · plumbing + hvac plumbing + hvac">
-<div class="thumb plumbing"><span class="badge">Plumbing + HVAC</span></div>
-<div class="body"><div class="card-top"><h3>ServiceMax of Indian River</h3><span class="tag">Plumbing + HVAC</span></div>
-<p class="city">Vero Beach, FL · Plumbing + HVAC</p><p class="angle">Two trades, one call — bold dual-service design for the whole house.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/servicemax-indian-river/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="alpha comfort design altamonte springs, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Comfort by design · HVAC</span></div>
-<div class="body"><div class="card-top"><h3>Alpha Comfort Design</h3><span class="tag">HVAC</span></div>
-<p class="city">Altamonte Springs, FL · HVAC</p><p class="angle">Design-led comfort for Altamonte Springs and Lake Mary homeowners.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/alpha-comfort-design/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="assurance aire titusville, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Space Coast HVAC</span></div>
-<div class="body"><div class="card-top"><h3>Assurance Aire</h3><span class="tag">HVAC</span></div>
-<p class="city">Titusville, FL · HVAC</p><p class="angle">Same-day quote path with a calm, assured Space Coast identity.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/assurance-aire/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="griggs plumbing co bradenton, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Since 1924 · BBB A+</span></div>
-<div class="body"><div class="card-top"><h3>Griggs Plumbing Co</h3><span class="tag">Plumbing</span></div>
-<p class="city">Bradenton, FL · Plumbing</p><p class="angle">A century of Bradenton trust, finally with a website that honors it.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/griggs-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="devil dogs plumbing hudson, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Veteran-owned</span></div>
-<div class="body"><div class="card-top"><h3>Devil Dogs Plumbing</h3><span class="tag">Plumbing</span></div>
-<p class="city">Hudson, FL · Plumbing</p><p class="angle">A veteran-owned story front and center, not buried in generic pages.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/devil-dogs-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="beach front air clearwater, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Open till midnight</span></div>
-<div class="body"><div class="card-top"><h3>Beach Front Air</h3><span class="tag">HVAC</span></div>
-<p class="city">Clearwater, FL · HVAC</p><p class="angle">Late hours finally impossible to miss.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/beach-front-air/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="dynamic heating &amp; cooling lutz, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Lutz, FL</span></div>
-<div class="body"><div class="card-top"><h3>Dynamic Heating &amp; Cooling</h3><span class="tag">HVAC</span></div>
-<p class="city">Lutz, FL · HVAC</p><p class="angle">Clear hours, clear options, one-tap quote.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/dynamic-heating-cooling/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="gomez plumbing inc sanford, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Family since 1985</span></div>
-<div class="body"><div class="card-top"><h3>Gomez Plumbing Inc</h3><span class="tag">Plumbing</span></div>
-<p class="city">Sanford, FL · Plumbing</p><p class="angle">Heritage trust with a quote form that converts.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/gomez-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="central fl plumbers kissimmee, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Kissimmee, FL</span></div>
-<div class="body"><div class="card-top"><h3>Central FL Plumbers</h3><span class="tag">Plumbing</span></div>
-<p class="city">Kissimmee, FL · Plumbing</p><p class="angle">One clean site, one number, instant quote path.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/central-fl-plumbers/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="c &amp; c plumbing &amp; repair lake placid, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">Lake Placid, FL</span></div>
-<div class="body"><div class="card-top"><h3>C &amp; C Plumbing &amp; Repair</h3><span class="tag">Plumbing</span></div>
-<p class="city">Lake Placid, FL · Plumbing</p><p class="angle">Multi-generational local trust, easy to contact.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/cc-plumbing-repair/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="air &amp; electrical services sebring, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Owner-operated since 2006</span></div>
-<div class="body"><div class="card-top"><h3>Air &amp; Electrical Services</h3><span class="tag">HVAC</span></div>
-<p class="city">Sebring, FL · HVAC</p><p class="angle">Owner-operated credibility with a real quote form.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/air-electrical-services/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="southern air cooling &amp; heating palatka, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Family since 1980</span></div>
-<div class="body"><div class="card-top"><h3>Southern Air Cooling &amp; Heating</h3><span class="tag">HVAC</span></div>
-<p class="city">Palatka, FL · HVAC</p><p class="angle">Heritage refresh with replacement quote flow.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/southern-air/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="gator air &amp; energy gainesville, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">Gainesville, FL</span></div>
-<div class="body"><div class="card-top"><h3>Gator Air &amp; Energy</h3><span class="tag">HVAC</span></div>
-<p class="city">Gainesville, FL · HVAC</p><p class="angle">Emergency click-to-call energy.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/gator-air-energy/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="mac plumbing of central florida winter haven, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">45 years</span></div>
-<div class="body"><div class="card-top"><h3>Mac Plumbing of Central Florida</h3><span class="tag">Plumbing</span></div>
-<p class="city">Winter Haven, FL · Plumbing</p><p class="angle">45 years of experience, finally easy to book.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/mac-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="greens air conditioning &amp; refrigeration daytona beach, fl · hvac hvac">
-<div class="thumb hvac"><span class="badge">★★★★★ 4.1 · 27 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>Greens Air Conditioning &amp; Refrigeration</h3><span class="tag">HVAC</span></div>
-<p class="city">Daytona Beach, FL · HVAC</p><p class="angle">Since 1985, but the old one-page site has no quote form. This demo finally takes leads online.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/greens-air-conditioning/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="plumb better panama city, fl · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">★★★★★ 4.0 · 67 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>Plumb Better</h3><span class="tag">Plumbing</span></div>
-<p class="city">Panama City, FL · Plumbing</p><p class="angle">Since 1997 with 67 reviews, yet the contact page cannot take a lead. Demo adds a working quote path.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/plumb-better/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="roofing" data-search="alton roofing services, llc jacksonville, fl · roofing roofing">
-<div class="thumb roofing"><span class="badge">★★★★★ 4.6 · 67 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>Alton Roofing Services, LLC</h3><span class="tag">Roofing</span></div>
-<p class="city">Jacksonville, FL · Roofing</p><p class="angle">4.6 stars, but website clicks land on a parked domain-sale page. This demo is the real site they are missing.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/alton-roofing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="roofing" data-search="align roofing jacksonville, fl · roofing roofing">
-<div class="thumb roofing"><span class="badge">★★★★★ 4.0 · 25 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>Align Roofing</h3><span class="tag">Roofing</span></div>
-<p class="city">Jacksonville, FL · Roofing</p><p class="angle">Their site is only a coming-soon page. This finished demo shows what customers should find instead.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/align-roofing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="day &amp; night plumbing, llc corpus christi, tx · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">★★★★★ 4.9 · 121 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>Day &amp; Night Plumbing, LLC</h3><span class="tag">Plumbing</span></div>
-<p class="city">Corpus Christi, TX · Plumbing</p><p class="angle">24/7 emergency plumber rated 4.9 stars, but no online booking path for after-hours customers.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/day-night-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="a.v. plumbing, llc pharr, tx · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">★★★★★ 4.8 · 131 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>A.V. Plumbing, LLC</h3><span class="tag">Plumbing</span></div>
-<p class="city">Pharr, TX · Plumbing</p><p class="angle">40 years and 131 reviews at 4.8 stars; the dated one-pager does not convert mobile searches.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/av-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="plumbing" data-search="sykes plumbing and drain cleaning waco, tx · plumbing plumbing">
-<div class="thumb plumbing"><span class="badge">★★★★★ 4.9 · 158 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>Sykes Plumbing and Drain Cleaning</h3><span class="tag">Plumbing</span></div>
-<p class="city">Waco, TX · Plumbing</p><p class="angle">158 reviews at 4.9 stars, but visitors cannot request service online. Demo fixes that.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/sykes-plumbing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="hvac" data-search="trinity air conditioning, inc. wichita falls, tx · hvac hvac">
-<div class="thumb hvac"><span class="badge">★★★★★ 5.0 · 855 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>Trinity Air Conditioning, Inc.</h3><span class="tag">HVAC</span></div>
-<p class="city">Wichita Falls, TX · HVAC</p><p class="angle">855 reviews at 5.0 stars behind a generic dealer-template site. This demo matches the reputation.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/trinity-air-conditioning/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="electrical" data-search="eon electric llc mcallen, tx · electrical electrical">
-<div class="thumb electrical"><span class="badge">★★★★★ 4.9 · 169 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>Eon Electric LLC</h3><span class="tag">Electrical</span></div>
-<p class="city">McAllen, TX · Electrical</p><p class="angle">169 reviews at 4.9 stars and no website at all — only Facebook. Demo gives them a real home online.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/eon-electric/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="electrical" data-search="hot shock electric, llc corpus christi, tx · electrical electrical">
-<div class="thumb electrical"><span class="badge">★★★★★ 4.8 · 26 Google reviews</span></div>
-<div class="body"><div class="card-top"><h3>Hot Shock Electric, LLC</h3><span class="tag">Electrical</span></div>
-<p class="city">Corpus Christi, TX · Electrical</p><p class="angle">Advertising free quotes on Facebook with no website to send people to. Demo closes that gap.</p>
-<p class="features">Key features: click-to-call · quote form · services · service area · mobile-first</p><div class="meta"><span class="chip">Personalized demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/hot-shock-electric/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="roofing concept" data-search="summit ridge roofing ocala, fl · roofing (concept) roofing (concept)">
-<div class="thumb roofing"><span class="concept-label">CONCEPT</span><span class="badge">Concept demo · Roofing</span></div>
-<div class="body"><div class="card-top"><h3>Summit Ridge Roofing</h3><span class="tag">Roofing (concept)</span></div>
-<p class="city">Ocala, FL · Roofing (concept)</p><p class="angle">Bold charcoal-and-orange roofing site with a before/after roof visual, storm-damage guidance, financing section, and free-inspection form.</p>
-<p class="features">Key features: free-inspection form · before/after visual · storm guidance · financing</p><div class="meta"><span class="chip">Desktop-first</span><span class="chip">Before / after</span></div>
-<div class="card-actions"><a class="open" href="/roofing-demo/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="concept" data-search="brightpath dental studio gainesville, fl · dental clinic (concept) dental clinic (concept)">
-<div class="thumb concept"><span class="concept-label">CONCEPT</span><span class="badge">Concept demo · Dental</span></div>
-<div class="body"><div class="card-top"><h3>Brightpath Dental Studio</h3><span class="tag">Dental clinic (concept)</span></div>
-<p class="city">Gainesville, FL · Dental clinic (concept)</p><p class="angle">Clean, calming medical design with services, smile gallery, comfort features, and an online appointment-booking form.</p>
-<p class="features">Key features: services · smile gallery · appointment-booking form · mobile-first</p><div class="meta"><span class="chip">Desktop-first</span><span class="chip">Booking form</span></div>
-<div class="card-actions"><a class="open" href="/dental-demo/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="concept" data-search="harlan &amp; reed law orlando, fl · law firm (concept) law firm (concept)">
-<div class="thumb concept"><span class="concept-label">CONCEPT</span><span class="badge">Concept demo · Law firm</span></div>
-<div class="body"><div class="card-top"><h3>Harlan &amp; Reed Law</h3><span class="tag">Law firm (concept)</span></div>
-<p class="city">Orlando, FL · Law firm (concept)</p><p class="angle">Elegant navy-and-gold serif design with practice areas, attorney profiles, a clear process, and a confidential consultation form.</p>
-<p class="features">Key features: practice areas · attorney profiles · process · consultation form</p><div class="meta"><span class="chip">Desktop-first</span><span class="chip">Consultation form</span></div>
-<div class="card-actions"><a class="open" href="/law-firm-demo/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="concept" data-search="ember &amp; oak kitchen winter park, fl · restaurant (concept) restaurant (concept)">
-<div class="thumb concept"><span class="concept-label">CONCEPT</span><span class="badge">Concept demo · Restaurant</span></div>
-<div class="body"><div class="card-top"><h3>Ember &amp; Oak Kitchen</h3><span class="tag">Restaurant (concept)</span></div>
-<p class="city">Winter Park, FL · Restaurant (concept)</p><p class="angle">Warm editorial restaurant site with signature dishes, a tabbed sample menu with prices, gallery, hours, and reservations form.</p>
-<p class="features">Key features: signature dishes · tabbed menu · gallery · reservations form</p><div class="meta"><span class="chip">Desktop-first</span><span class="chip">Menu + reservations</span></div>
-<div class="card-actions"><a class="open" href="/restaurant-demo/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="septic concept" data-search="septic services concept concept demo · septic septic">
-<div class="thumb septic"><span class="concept-label">CONCEPT</span><span class="badge">CONCEPT DEMO · Septic</span></div>
-<div class="body"><div class="card-top"><h3>ClearFlow Septic Services</h3><span class="tag">Septic</span></div>
-<p class="city">Concept demo · Septic</p><p class="angle">Concept demonstration for a septic services business — pumping, inspections, repairs, and emergency service presented with a clear quote-request path.</p>
-<p class="features">Key features: services · click-to-call · quote form · service area · mobile-first</p><div class="meta"><span class="chip">Concept demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/septic-services/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="landscaping concept" data-search="landscaping concept concept demo · landscaping landscaping">
-<div class="thumb landscaping"><span class="concept-label">CONCEPT</span><span class="badge">CONCEPT DEMO · Landscaping</span></div>
-<div class="body"><div class="card-top"><h3>Verdant Edge Landscaping</h3><span class="tag">Landscaping</span></div>
-<p class="city">Concept demo · Landscaping</p><p class="angle">Concept demonstration for a landscaping business — design, installation, and maintenance services with project-focused presentation and quote requests.</p>
-<p class="features">Key features: services · click-to-call · quote form · service area · mobile-first</p><div class="meta"><span class="chip">Concept demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/landscaping/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="cleaning concept" data-search="cleaning services concept concept demo · cleaning cleaning">
-<div class="thumb cleaning"><span class="concept-label">CONCEPT</span><span class="badge">CONCEPT DEMO · Cleaning</span></div>
-<div class="body"><div class="card-top"><h3>BrightNest Cleaning Co.</h3><span class="tag">Cleaning</span></div>
-<p class="city">Concept demo · Cleaning</p><p class="angle">Concept demonstration for a cleaning services business — recurring, deep, and move-in/move-out cleaning with simple booking and quote requests.</p>
-<p class="features">Key features: services · click-to-call · quote form · service area · mobile-first</p><div class="meta"><span class="chip">Concept demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/cleaning-services/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="pest-control concept" data-search="pest control concept concept demo · pest control pest control">
-<div class="thumb pest-control"><span class="concept-label">CONCEPT</span><span class="badge">CONCEPT DEMO · Pest Control</span></div>
-<div class="body"><div class="card-top"><h3>ShieldGuard Pest Control</h3><span class="tag">Pest Control</span></div>
-<p class="city">Concept demo · Pest Control</p><p class="angle">Concept demonstration for a pest control business — inspections, treatments, and recurring protection plans with a fast quote-request path.</p>
-<p class="features">Key features: services · click-to-call · quote form · service area · mobile-first</p><div class="meta"><span class="chip">Concept demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/pest-control/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="lawn-care concept" data-search="lawn care concept concept demo · lawn care lawn care">
-<div class="thumb lawn-care"><span class="concept-label">CONCEPT</span><span class="badge">CONCEPT DEMO · Lawn Care</span></div>
-<div class="body"><div class="card-top"><h3>FreshCut Lawn Care</h3><span class="tag">Lawn Care</span></div>
-<p class="city">Concept demo · Lawn Care</p><p class="angle">Concept demonstration for a lawn care business — mowing, fertilization, and seasonal services with clear plans and quote requests.</p>
-<p class="features">Key features: services · click-to-call · quote form · service area · mobile-first</p><div class="meta"><span class="chip">Concept demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/lawn-care/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article><article class="card" data-cat="pressure-washing concept" data-search="pressure washing concept concept demo · pressure washing pressure washing">
-<div class="thumb pressure-washing"><span class="concept-label">CONCEPT</span><span class="badge">CONCEPT DEMO · Pressure Washing</span></div>
-<div class="body"><div class="card-top"><h3>PureJet Pressure Washing</h3><span class="tag">Pressure Washing</span></div>
-<p class="city">Concept demo · Pressure Washing</p><p class="angle">Concept demonstration for a pressure washing business — house, driveway, and roof washing with before/after-focused presentation and quote requests.</p>
-<p class="features">Key features: services · click-to-call · quote form · service area · mobile-first</p><div class="meta"><span class="chip">Concept demo</span><span class="chip">Quote form</span></div>
-<div class="card-actions"><a class="open" href="/pressure-washing/">View Live Demo</a><a class="similar" href="/order/">Request Similar Website</a></div>
-</div></article></div>
-<div class="empty" id="emptyState">No demos match that filter or search. Try a different industry or clear the search.</div>
+<div class="showcase-tools">
+<div class="tools-row">
+<label class="search-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span style="position:absolute;left:-9999px">Search demos</span><input type="search" id="demoSearch" placeholder="Search demos, businesses or locations..." aria-label="Search demos by name, industry or location"><button type="button" class="search-clear" id="searchClear" aria-label="Clear search">✕</button></label>
+<label class="sort-wrap">Sort <select id="demoSort" aria-label="Sort demos"><option value="recent">Recently Added</option><option value="name">Business Name</option><option value="industry">Industry</option></select></label>
+<button type="button" class="reset-btn" id="resetFilters">Reset Filters</button>
+</div>
+<div class="filters" role="group" aria-label="Filter demos by industry"><button class="filter-btn active" data-filter="all" aria-pressed="true">All Demos<span class="cnt"></span></button><button class="filter-btn" data-filter="plumbing" aria-pressed="false">Plumbing<span class="cnt"></span></button><button class="filter-btn" data-filter="hvac" aria-pressed="false">HVAC<span class="cnt"></span></button><button class="filter-btn" data-filter="roofing" aria-pressed="false">Roofing<span class="cnt"></span></button><button class="filter-btn" data-filter="electrical" aria-pressed="false">Electrical<span class="cnt"></span></button><button class="filter-btn" data-filter="septic" aria-pressed="false">Septic<span class="cnt"></span></button><button class="filter-btn" data-filter="landscaping" aria-pressed="false">Landscaping<span class="cnt"></span></button><button class="filter-btn" data-filter="cleaning" aria-pressed="false">Cleaning<span class="cnt"></span></button><button class="filter-btn" data-filter="pest-control" aria-pressed="false">Pest Control<span class="cnt"></span></button><button class="filter-btn" data-filter="lawn-care" aria-pressed="false">Lawn Care<span class="cnt"></span></button><button class="filter-btn" data-filter="pressure-washing" aria-pressed="false">Pressure Washing<span class="cnt"></span></button><button class="filter-btn" data-filter="concept" aria-pressed="false">Concept<span class="cnt"></span></button></div>
+<p id="resultCount" role="status"></p>
+</div></div>
+<p class="result-count" 
+<div class="grid" id="demoGrid">
+<article class="card demo-card" data-cat="plumbing" data-name="cds plumbing services" data-industry="Plumbing" data-index="0" data-search="cds plumbing services leesburg, fl · plumbing plumbing plumbing">
+<a class="preview" href="/cds-plumbing/" aria-label="View live website demo for CDS Plumbing Services">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">cds-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>CDS Plumbing Services</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">CDS Plumbing Services</span>
+<span class="pv-sub">Leesburg, FL · Plumbing</span>
+<span class="pv-rating">★★★★★ 5.0 · 64 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>CDS Plumbing Services</h3><span class="tag">Plumbing</span></div>
+<p class="city">Leesburg, FL · Plumbing</p>
+<p class="angle">Perfect five-star reputation, but their website is literally a parked “Coming Soon” page. This demo is the working website they&#x27;re missing.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/cds-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="ponds heating and cooling" data-industry="HVAC" data-index="1" data-search="ponds heating and cooling ocala, fl · hvac hvac hvac">
+<a class="preview" href="/ponds-heating-cooling/" aria-label="View live website demo for Ponds Heating and Cooling">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">ponds-heating-cooling demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Ponds Heating and Cooling</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Ponds Heating and Cooling</span>
+<span class="pv-sub">Ocala, FL · HVAC</span>
+<span class="pv-rating">★★★★★ 4.9 · 193 reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Ponds Heating and Cooling</h3><span class="tag">HVAC</span></div>
+<p class="city">Ocala, FL · HVAC</p>
+<p class="angle">193 reviews at 4.9 stars, yet their thin website can&#x27;t even take a quote request. Demo adds a thermostat-style hero and a working quote form layout.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/ponds-heating-cooling/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="charlie&#x27;s plumbing" data-industry="Plumbing" data-index="2" data-search="charlie&#x27;s plumbing leesburg, fl · plumbing plumbing plumbing">
+<a class="preview" href="/charlies-plumbing/" aria-label="View live website demo for Charlie&#x27;s Plumbing">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">charlies-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Charlie&#x27;s Plumbing</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Charlie&#x27;s Plumbing</span>
+<span class="pv-sub">Leesburg, FL · Plumbing</span>
+<span class="pv-rating">Locally owned · Leesburg, FL</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Charlie&#x27;s Plumbing</h3><span class="tag">Plumbing</span></div>
+<p class="city">Leesburg, FL · Plumbing</p>
+<p class="angle">Their listed website belongs to a different company in Illinois. This heritage-style demo gives them the correct, proud local presence. No rating claimed — unverified.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/charlies-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="don&#x27;s plumbing" data-industry="Plumbing" data-index="3" data-search="don&#x27;s plumbing lecanto, fl · plumbing plumbing plumbing">
+<a class="preview" href="/dons-plumbing/" aria-label="View live website demo for Don&#x27;s Plumbing">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">dons-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Don&#x27;s Plumbing</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Don&#x27;s Plumbing</span>
+<span class="pv-sub">Lecanto, FL · Plumbing</span>
+<span class="pv-rating">★★★★★ 4.7 · 46 Angi reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Don&#x27;s Plumbing</h3><span class="tag">Plumbing</span></div>
+<p class="city">Lecanto, FL · Plumbing</p>
+<p class="angle">Warm local business stuck with a dated template site — and a verified email address, making this the easiest first outreach from Pakistan.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/dons-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="aces drain" data-industry="Plumbing" data-index="4" data-search="aces drain ocala, fl · drain &amp; sewer plumbing plumbing">
+<a class="preview" href="/aces-drain/" aria-label="View live website demo for Aces Drain">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">aces-drain demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Aces Drain</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Aces Drain</span>
+<span class="pv-sub">Ocala, FL · Plumbing</span>
+<span class="pv-rating">★★★★★ 4.9 · 90 Angi reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Aces Drain</h3><span class="tag">Drain &amp; Sewer</span></div>
+<p class="city">Ocala, FL · Drain &amp; Sewer</p>
+<p class="angle">Drain specialists with a 4.9 Angi reputation and a broken old website. Dark, bold ace-themed demo built for urgent calls.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/aces-drain/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="all brevard air &amp; heat" data-industry="HVAC" data-index="5" data-search="all brevard air &amp; heat cocoa, fl · hvac hvac hvac">
+<a class="preview" href="/all-brevard-air-heat/" aria-label="View live website demo for All Brevard Air &amp; Heat">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">all-brevard-air-heat demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>All Brevard Air &amp; Heat</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">All Brevard Air &amp; Heat</span>
+<span class="pv-sub">Cocoa, FL · HVAC</span>
+<span class="pv-rating">Cocoa, FL · HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>All Brevard Air &amp; Heat</h3><span class="tag">HVAC</span></div>
+<p class="city">Cocoa, FL · HVAC</p>
+<p class="angle">Space Coast comfort with a dark, modern identity — AC repair, installation, and maintenance with an easy quote path.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/all-brevard-air-heat/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="avalon air &amp; heating" data-industry="HVAC" data-index="6" data-search="avalon air &amp; heating spring hill, fl · hvac hvac hvac">
+<a class="preview" href="/avalon-air-heating/" aria-label="View live website demo for Avalon Air &amp; Heating">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">avalon-air-heating demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Avalon Air &amp; Heating</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Avalon Air &amp; Heating</span>
+<span class="pv-sub">Spring Hill, FL · HVAC</span>
+<span class="pv-rating">Spring Hill, FL · HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Avalon Air &amp; Heating</h3><span class="tag">HVAC</span></div>
+<p class="city">Spring Hill, FL · HVAC</p>
+<p class="angle">A calmer kind of home comfort — premium Nature Coast design with clear services and a simple quote form.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/avalon-air-heating/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="peace of mind plumbing" data-industry="Plumbing" data-index="7" data-search="peace of mind plumbing bradenton, fl · plumbing plumbing plumbing">
+<a class="preview" href="/peace-of-mind-plumbing/" aria-label="View live website demo for Peace of Mind Plumbing">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">peace-of-mind-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Peace of Mind Plumbing</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Peace of Mind Plumbing</span>
+<span class="pv-sub">Bradenton, FL · Plumbing</span>
+<span class="pv-rating">Bradenton, FL · Plumbing</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Peace of Mind Plumbing</h3><span class="tag">Plumbing</span></div>
+<p class="city">Bradenton, FL · Plumbing</p>
+<p class="angle">Plumbing help without the worry — calm coastal design built around a clear, step-by-step process.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/peace-of-mind-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="cj bass plumbing" data-industry="Plumbing" data-index="8" data-search="cj bass plumbing fernandina beach, fl · plumbing plumbing plumbing">
+<a class="preview" href="/cj-bass-plumbing/" aria-label="View live website demo for CJ Bass Plumbing">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">cj-bass-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>CJ Bass Plumbing</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">CJ Bass Plumbing</span>
+<span class="pv-sub">Fernandina Beach, FL · Plumbing</span>
+<span class="pv-rating">Fernandina Beach, FL · Plumbing</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>CJ Bass Plumbing</h3><span class="tag">Plumbing</span></div>
+<p class="city">Fernandina Beach, FL · Plumbing</p>
+<p class="angle">Amelia Island coastal identity with local service areas, clear services, and click-to-call throughout.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/cj-bass-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="h&amp;h plumbing contractors" data-industry="Plumbing" data-index="9" data-search="h&amp;h plumbing contractors melbourne, fl · plumbing plumbing plumbing">
+<a class="preview" href="/hh-plumbing/" aria-label="View live website demo for H&amp;H Plumbing Contractors">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">hh-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>H&amp;H Plumbing Contractors</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">H&amp;H Plumbing Contractors</span>
+<span class="pv-sub">Melbourne, FL · Plumbing</span>
+<span class="pv-rating">Family owned since 1987 · 130 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>H&amp;H Plumbing Contractors</h3><span class="tag">Plumbing</span></div>
+<p class="city">Melbourne, FL · Plumbing</p>
+<p class="angle">Heritage design for a family business serving Melbourne since 1987 — trust first, quote form ready.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/hh-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="platinum air solutions" data-industry="HVAC" data-index="10" data-search="platinum air solutions dunnellon, fl · hvac hvac hvac">
+<a class="preview" href="/platinum-air-solutions/" aria-label="View live website demo for Platinum Air Solutions">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">platinum-air-solutions demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Platinum Air Solutions</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Platinum Air Solutions</span>
+<span class="pv-sub">Dunnellon, FL · HVAC</span>
+<span class="pv-rating">Dunnellon, FL · HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Platinum Air Solutions</h3><span class="tag">HVAC</span></div>
+<p class="city">Dunnellon, FL · HVAC</p>
+<p class="angle">Sleek platinum-standard HVAC design with a thermostat-style hero and fast quote requests.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/platinum-air-solutions/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="fresh air a/c services" data-industry="HVAC" data-index="11" data-search="fresh air a/c services riverview, fl · hvac hvac hvac">
+<a class="preview" href="/fresh-air-ac/" aria-label="View live website demo for Fresh Air A/C Services">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">fresh-air-ac demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Fresh Air A/C Services</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Fresh Air A/C Services</span>
+<span class="pv-sub">Riverview, FL · HVAC</span>
+<span class="pv-rating">Riverview, FL · HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Fresh Air A/C Services</h3><span class="tag">HVAC</span></div>
+<p class="city">Riverview, FL · HVAC</p>
+<p class="angle">Breezy Tampa Bay identity — fresh, friendly design with clear services and one-tap calling.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/fresh-air-ac/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="naples plumbing llc" data-industry="Plumbing" data-index="12" data-search="naples plumbing llc naples, fl · plumbing plumbing plumbing">
+<a class="preview" href="/naples-plumbing/" aria-label="View live website demo for Naples Plumbing LLC">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">naples-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Naples Plumbing LLC</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Naples Plumbing LLC</span>
+<span class="pv-sub">Naples, FL · Plumbing</span>
+<span class="pv-rating">Naples, FL · Plumbing</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Naples Plumbing LLC</h3><span class="tag">Plumbing</span></div>
+<p class="city">Naples, FL · Plumbing</p>
+<p class="angle">Upscale coastal-luxury design for an owner-led plumbing company serving Naples homes.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/naples-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing hvac" data-name="echols plumbing &amp; air conditioning" data-industry="Plumbing" data-index="13" data-search="echols plumbing &amp; air conditioning okeechobee, fl · plumbing + hvac plumbing plumbing hvac">
+<a class="preview" href="/echols-plumbing-ac/" aria-label="View live website demo for Echols Plumbing &amp; Air Conditioning">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">echols-plumbing-ac demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Echols Plumbing &amp; Air Conditioning</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Echols Plumbing &amp; Air Conditioning</span>
+<span class="pv-sub">Okeechobee, FL · Plumbing</span>
+<span class="pv-rating">Family since 1975 · Plumbing + AC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Echols Plumbing &amp; Air Conditioning</h3><span class="tag">Plumbing + HVAC</span></div>
+<p class="city">Okeechobee, FL · Plumbing + HVAC</p>
+<p class="angle">Two trades, one trusted family name since 1975 — heritage design covering plumbing and air conditioning.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/echols-plumbing-ac/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="fine-air cooling and heating" data-industry="HVAC" data-index="14" data-search="fine-air cooling and heating fort myers, fl · hvac hvac hvac">
+<a class="preview" href="/fine-air-cooling/" aria-label="View live website demo for Fine-Air Cooling and Heating">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">fine-air-cooling demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Fine-Air Cooling and Heating</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Fine-Air Cooling and Heating</span>
+<span class="pv-sub">Fort Myers, FL · HVAC</span>
+<span class="pv-rating">BBB A+ · HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Fine-Air Cooling and Heating</h3><span class="tag">HVAC</span></div>
+<p class="city">Fort Myers, FL · HVAC</p>
+<p class="angle">Strong credentials finally matched by a premium site with online quote requests.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/fine-air-cooling/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="my personal plumber" data-industry="Plumbing" data-index="15" data-search="my personal plumber deltona, fl · plumbing plumbing plumbing">
+<a class="preview" href="/my-personal-plumber/" aria-label="View live website demo for My Personal Plumber">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">my-personal-plumber demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>My Personal Plumber</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">My Personal Plumber</span>
+<span class="pv-sub">Deltona, FL · Plumbing</span>
+<span class="pv-rating">Family since 1989 · Plumbing</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>My Personal Plumber</h3><span class="tag">Plumbing</span></div>
+<p class="city">Deltona, FL · Plumbing</p>
+<p class="angle">The owner answers himself — personal-trust design built around that promise.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/my-personal-plumber/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="plumbing response team" data-industry="Plumbing" data-index="16" data-search="plumbing response team st. cloud, fl · plumbing plumbing plumbing">
+<a class="preview" href="/plumbing-response-team/" aria-label="View live website demo for Plumbing Response Team">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">plumbing-response-team demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Plumbing Response Team</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Plumbing Response Team</span>
+<span class="pv-sub">St. Cloud, FL · Plumbing</span>
+<span class="pv-rating">Since 2014 · Emergency plumbing</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Plumbing Response Team</h3><span class="tag">Plumbing</span></div>
+<p class="city">St. Cloud, FL · Plumbing</p>
+<p class="angle">Fast-response identity with a clear emergency quote path for urgent jobs.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/plumbing-response-team/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="cool solutions of central florida" data-industry="HVAC" data-index="17" data-search="cool solutions of central florida sanford, fl · hvac hvac hvac">
+<a class="preview" href="/cool-solutions/" aria-label="View live website demo for Cool Solutions of Central Florida">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">cool-solutions demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Cool Solutions of Central Florida</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Cool Solutions of Central Florida</span>
+<span class="pv-sub">Sanford, FL · HVAC</span>
+<span class="pv-rating">BBB A+ · Owner-led HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Cool Solutions of Central Florida</h3><span class="tag">HVAC</span></div>
+<p class="city">Sanford, FL · HVAC</p>
+<p class="angle">One number, owner&#x27;s face, simple booking — clean Central Florida comfort design.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/cool-solutions/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="efg plumbing &amp; backflow" data-industry="Plumbing" data-index="18" data-search="efg plumbing &amp; backflow crestview, fl · plumbing plumbing plumbing">
+<a class="preview" href="/efg-plumbing/" aria-label="View live website demo for EFG Plumbing &amp; Backflow">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">efg-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>EFG Plumbing &amp; Backflow</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">EFG Plumbing &amp; Backflow</span>
+<span class="pv-sub">Crestview, FL · Plumbing</span>
+<span class="pv-rating">Plumbing + Backflow</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>EFG Plumbing &amp; Backflow</h3><span class="tag">Plumbing</span></div>
+<p class="city">Crestview, FL · Plumbing</p>
+<p class="angle">Backflow specialty front and center with quote requests for homes and businesses.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/efg-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="rainbow lakes heating &amp; air" data-industry="HVAC" data-index="19" data-search="rainbow lakes heating &amp; air dunnellon, fl · hvac hvac hvac">
+<a class="preview" href="/rainbow-lakes-heating-air/" aria-label="View live website demo for Rainbow Lakes Heating &amp; Air">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">rainbow-lakes-heating-air demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Rainbow Lakes Heating &amp; Air</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Rainbow Lakes Heating &amp; Air</span>
+<span class="pv-sub">Dunnellon, FL · HVAC</span>
+<span class="pv-rating">Family since 1978 · HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Rainbow Lakes Heating &amp; Air</h3><span class="tag">HVAC</span></div>
+<p class="city">Dunnellon, FL · HVAC</p>
+<p class="angle">45+ years of family heritage with a warm, modern comfort design.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/rainbow-lakes-heating-air/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing hvac" data-name="servicemax of indian river" data-industry="Plumbing" data-index="20" data-search="servicemax of indian river vero beach, fl · plumbing + hvac plumbing plumbing hvac">
+<a class="preview" href="/servicemax-indian-river/" aria-label="View live website demo for ServiceMax of Indian River">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">servicemax-indian-river demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>ServiceMax of Indian River</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">ServiceMax of Indian River</span>
+<span class="pv-sub">Vero Beach, FL · Plumbing</span>
+<span class="pv-rating">Plumbing + HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>ServiceMax of Indian River</h3><span class="tag">Plumbing + HVAC</span></div>
+<p class="city">Vero Beach, FL · Plumbing + HVAC</p>
+<p class="angle">Two trades, one call — bold dual-service design for the whole house.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/servicemax-indian-river/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="alpha comfort design" data-industry="HVAC" data-index="21" data-search="alpha comfort design altamonte springs, fl · hvac hvac hvac">
+<a class="preview" href="/alpha-comfort-design/" aria-label="View live website demo for Alpha Comfort Design">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">alpha-comfort-design demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Alpha Comfort Design</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Alpha Comfort Design</span>
+<span class="pv-sub">Altamonte Springs, FL · HVAC</span>
+<span class="pv-rating">Comfort by design · HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Alpha Comfort Design</h3><span class="tag">HVAC</span></div>
+<p class="city">Altamonte Springs, FL · HVAC</p>
+<p class="angle">Design-led comfort for Altamonte Springs and Lake Mary homeowners.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/alpha-comfort-design/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="assurance aire" data-industry="HVAC" data-index="22" data-search="assurance aire titusville, fl · hvac hvac hvac">
+<a class="preview" href="/assurance-aire/" aria-label="View live website demo for Assurance Aire">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">assurance-aire demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Assurance Aire</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Assurance Aire</span>
+<span class="pv-sub">Titusville, FL · HVAC</span>
+<span class="pv-rating">Space Coast HVAC</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Assurance Aire</h3><span class="tag">HVAC</span></div>
+<p class="city">Titusville, FL · HVAC</p>
+<p class="angle">Same-day quote path with a calm, assured Space Coast identity.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/assurance-aire/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="griggs plumbing co" data-industry="Plumbing" data-index="23" data-search="griggs plumbing co bradenton, fl · plumbing plumbing plumbing">
+<a class="preview" href="/griggs-plumbing/" aria-label="View live website demo for Griggs Plumbing Co">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">griggs-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Griggs Plumbing Co</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Griggs Plumbing Co</span>
+<span class="pv-sub">Bradenton, FL · Plumbing</span>
+<span class="pv-rating">Since 1924 · BBB A+</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Griggs Plumbing Co</h3><span class="tag">Plumbing</span></div>
+<p class="city">Bradenton, FL · Plumbing</p>
+<p class="angle">A century of Bradenton trust, finally with a website that honors it.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/griggs-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="devil dogs plumbing" data-industry="Plumbing" data-index="24" data-search="devil dogs plumbing hudson, fl · plumbing plumbing plumbing">
+<a class="preview" href="/devil-dogs-plumbing/" aria-label="View live website demo for Devil Dogs Plumbing">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">devil-dogs-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Devil Dogs Plumbing</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Devil Dogs Plumbing</span>
+<span class="pv-sub">Hudson, FL · Plumbing</span>
+<span class="pv-rating">Veteran-owned</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Devil Dogs Plumbing</h3><span class="tag">Plumbing</span></div>
+<p class="city">Hudson, FL · Plumbing</p>
+<p class="angle">A veteran-owned story front and center, not buried in generic pages.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/devil-dogs-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="beach front air" data-industry="HVAC" data-index="25" data-search="beach front air clearwater, fl · hvac hvac hvac">
+<a class="preview" href="/beach-front-air/" aria-label="View live website demo for Beach Front Air">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">beach-front-air demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Beach Front Air</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Beach Front Air</span>
+<span class="pv-sub">Clearwater, FL · HVAC</span>
+<span class="pv-rating">Open till midnight</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Beach Front Air</h3><span class="tag">HVAC</span></div>
+<p class="city">Clearwater, FL · HVAC</p>
+<p class="angle">Late hours finally impossible to miss.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/beach-front-air/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="dynamic heating &amp; cooling" data-industry="HVAC" data-index="26" data-search="dynamic heating &amp; cooling lutz, fl · hvac hvac hvac">
+<a class="preview" href="/dynamic-heating-cooling/" aria-label="View live website demo for Dynamic Heating &amp; Cooling">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">dynamic-heating-cooling demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Dynamic Heating &amp; Cooling</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Dynamic Heating &amp; Cooling</span>
+<span class="pv-sub">Lutz, FL · HVAC</span>
+<span class="pv-rating">Lutz, FL</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Dynamic Heating &amp; Cooling</h3><span class="tag">HVAC</span></div>
+<p class="city">Lutz, FL · HVAC</p>
+<p class="angle">Clear hours, clear options, one-tap quote.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/dynamic-heating-cooling/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="gomez plumbing inc" data-industry="Plumbing" data-index="27" data-search="gomez plumbing inc sanford, fl · plumbing plumbing plumbing">
+<a class="preview" href="/gomez-plumbing/" aria-label="View live website demo for Gomez Plumbing Inc">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">gomez-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Gomez Plumbing Inc</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Gomez Plumbing Inc</span>
+<span class="pv-sub">Sanford, FL · Plumbing</span>
+<span class="pv-rating">Family since 1985</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Gomez Plumbing Inc</h3><span class="tag">Plumbing</span></div>
+<p class="city">Sanford, FL · Plumbing</p>
+<p class="angle">Heritage trust with a quote form that converts.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/gomez-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="central fl plumbers" data-industry="Plumbing" data-index="28" data-search="central fl plumbers kissimmee, fl · plumbing plumbing plumbing">
+<a class="preview" href="/central-fl-plumbers/" aria-label="View live website demo for Central FL Plumbers">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">central-fl-plumbers demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Central FL Plumbers</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Central FL Plumbers</span>
+<span class="pv-sub">Kissimmee, FL · Plumbing</span>
+<span class="pv-rating">Kissimmee, FL</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Central FL Plumbers</h3><span class="tag">Plumbing</span></div>
+<p class="city">Kissimmee, FL · Plumbing</p>
+<p class="angle">One clean site, one number, instant quote path.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/central-fl-plumbers/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="c &amp; c plumbing &amp; repair" data-industry="Plumbing" data-index="29" data-search="c &amp; c plumbing &amp; repair lake placid, fl · plumbing plumbing plumbing">
+<a class="preview" href="/cc-plumbing-repair/" aria-label="View live website demo for C &amp; C Plumbing &amp; Repair">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">cc-plumbing-repair demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>C &amp; C Plumbing &amp; Repair</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">C &amp; C Plumbing &amp; Repair</span>
+<span class="pv-sub">Lake Placid, FL · Plumbing</span>
+<span class="pv-rating">Lake Placid, FL</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>C &amp; C Plumbing &amp; Repair</h3><span class="tag">Plumbing</span></div>
+<p class="city">Lake Placid, FL · Plumbing</p>
+<p class="angle">Multi-generational local trust, easy to contact.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/cc-plumbing-repair/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="air &amp; electrical services" data-industry="HVAC" data-index="30" data-search="air &amp; electrical services sebring, fl · hvac hvac hvac">
+<a class="preview" href="/air-electrical-services/" aria-label="View live website demo for Air &amp; Electrical Services">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">air-electrical-services demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Air &amp; Electrical Services</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Air &amp; Electrical Services</span>
+<span class="pv-sub">Sebring, FL · HVAC</span>
+<span class="pv-rating">Owner-operated since 2006</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Air &amp; Electrical Services</h3><span class="tag">HVAC</span></div>
+<p class="city">Sebring, FL · HVAC</p>
+<p class="angle">Owner-operated credibility with a real quote form.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/air-electrical-services/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="southern air cooling &amp; heating" data-industry="HVAC" data-index="31" data-search="southern air cooling &amp; heating palatka, fl · hvac hvac hvac">
+<a class="preview" href="/southern-air/" aria-label="View live website demo for Southern Air Cooling &amp; Heating">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">southern-air demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Southern Air Cooling &amp; Heating</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Southern Air Cooling &amp; Heating</span>
+<span class="pv-sub">Palatka, FL · HVAC</span>
+<span class="pv-rating">Family since 1980</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Southern Air Cooling &amp; Heating</h3><span class="tag">HVAC</span></div>
+<p class="city">Palatka, FL · HVAC</p>
+<p class="angle">Heritage refresh with replacement quote flow.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/southern-air/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="gator air &amp; energy" data-industry="HVAC" data-index="32" data-search="gator air &amp; energy gainesville, fl · hvac hvac hvac">
+<a class="preview" href="/gator-air-energy/" aria-label="View live website demo for Gator Air &amp; Energy">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">gator-air-energy demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Gator Air &amp; Energy</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Gator Air &amp; Energy</span>
+<span class="pv-sub">Gainesville, FL · HVAC</span>
+<span class="pv-rating">Gainesville, FL</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Gator Air &amp; Energy</h3><span class="tag">HVAC</span></div>
+<p class="city">Gainesville, FL · HVAC</p>
+<p class="angle">Emergency click-to-call energy.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/gator-air-energy/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="mac plumbing of central florida" data-industry="Plumbing" data-index="33" data-search="mac plumbing of central florida winter haven, fl · plumbing plumbing plumbing">
+<a class="preview" href="/mac-plumbing/" aria-label="View live website demo for Mac Plumbing of Central Florida">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">mac-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Mac Plumbing of Central Florida</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Mac Plumbing of Central Florida</span>
+<span class="pv-sub">Winter Haven, FL · Plumbing</span>
+<span class="pv-rating">45 years</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Mac Plumbing of Central Florida</h3><span class="tag">Plumbing</span></div>
+<p class="city">Winter Haven, FL · Plumbing</p>
+<p class="angle">45 years of experience, finally easy to book.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/mac-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="greens air conditioning &amp; refrigeration" data-industry="HVAC" data-index="34" data-search="greens air conditioning &amp; refrigeration daytona beach, fl · hvac hvac hvac">
+<a class="preview" href="/greens-air-conditioning/" aria-label="View live website demo for Greens Air Conditioning &amp; Refrigeration">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">greens-air-conditioning demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Greens Air Conditioning &amp; Refrigeration</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Greens Air Conditioning &amp; Refrigeration</span>
+<span class="pv-sub">Daytona Beach, FL · HVAC</span>
+<span class="pv-rating">★★★★★ 4.1 · 27 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Greens Air Conditioning &amp; Refrigeration</h3><span class="tag">HVAC</span></div>
+<p class="city">Daytona Beach, FL · HVAC</p>
+<p class="angle">Since 1985, but the old one-page site has no quote form. This demo finally takes leads online.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/greens-air-conditioning/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="plumb better" data-industry="Plumbing" data-index="35" data-search="plumb better panama city, fl · plumbing plumbing plumbing">
+<a class="preview" href="/plumb-better/" aria-label="View live website demo for Plumb Better">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">plumb-better demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Plumb Better</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Plumb Better</span>
+<span class="pv-sub">Panama City, FL · Plumbing</span>
+<span class="pv-rating">★★★★★ 4.0 · 67 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Plumb Better</h3><span class="tag">Plumbing</span></div>
+<p class="city">Panama City, FL · Plumbing</p>
+<p class="angle">Since 1997 with 67 reviews, yet the contact page cannot take a lead. Demo adds a working quote path.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/plumb-better/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="roofing" data-name="alton roofing services, llc" data-industry="Roofing" data-index="36" data-search="alton roofing services, llc jacksonville, fl · roofing roofing roofing">
+<a class="preview" href="/alton-roofing/" aria-label="View live website demo for Alton Roofing Services, LLC">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">alton-roofing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#3f3f46,#b91c1c)">
+<span class="pv-nav"><b>Alton Roofing Services, LLC</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Alton Roofing Services, LLC</span>
+<span class="pv-sub">Jacksonville, FL · Roofing</span>
+<span class="pv-rating">★★★★★ 4.6 · 67 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Alton Roofing Services, LLC</h3><span class="tag">Roofing</span></div>
+<p class="city">Jacksonville, FL · Roofing</p>
+<p class="angle">4.6 stars, but website clicks land on a parked domain-sale page. This demo is the real site they are missing.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/alton-roofing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="roofing" data-name="align roofing" data-industry="Roofing" data-index="37" data-search="align roofing jacksonville, fl · roofing roofing roofing">
+<a class="preview" href="/align-roofing/" aria-label="View live website demo for Align Roofing">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">align-roofing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#3f3f46,#b91c1c)">
+<span class="pv-nav"><b>Align Roofing</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Align Roofing</span>
+<span class="pv-sub">Jacksonville, FL · Roofing</span>
+<span class="pv-rating">★★★★★ 4.0 · 25 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Align Roofing</h3><span class="tag">Roofing</span></div>
+<p class="city">Jacksonville, FL · Roofing</p>
+<p class="angle">Their site is only a coming-soon page. This finished demo shows what customers should find instead.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/align-roofing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="day &amp; night plumbing, llc" data-industry="Plumbing" data-index="38" data-search="day &amp; night plumbing, llc corpus christi, tx · plumbing plumbing plumbing">
+<a class="preview" href="/day-night-plumbing/" aria-label="View live website demo for Day &amp; Night Plumbing, LLC">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">day-night-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Day &amp; Night Plumbing, LLC</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Day &amp; Night Plumbing, LLC</span>
+<span class="pv-sub">Corpus Christi, TX · Plumbing</span>
+<span class="pv-rating">★★★★★ 4.9 · 121 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Day &amp; Night Plumbing, LLC</h3><span class="tag">Plumbing</span></div>
+<p class="city">Corpus Christi, TX · Plumbing</p>
+<p class="angle">24/7 emergency plumber rated 4.9 stars, but no online booking path for after-hours customers.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/day-night-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="a.v. plumbing, llc" data-industry="Plumbing" data-index="39" data-search="a.v. plumbing, llc pharr, tx · plumbing plumbing plumbing">
+<a class="preview" href="/av-plumbing/" aria-label="View live website demo for A.V. Plumbing, LLC">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">av-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>A.V. Plumbing, LLC</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">A.V. Plumbing, LLC</span>
+<span class="pv-sub">Pharr, TX · Plumbing</span>
+<span class="pv-rating">★★★★★ 4.8 · 131 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>A.V. Plumbing, LLC</h3><span class="tag">Plumbing</span></div>
+<p class="city">Pharr, TX · Plumbing</p>
+<p class="angle">40 years and 131 reviews at 4.8 stars; the dated one-pager does not convert mobile searches.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/av-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="plumbing" data-name="sykes plumbing and drain cleaning" data-industry="Plumbing" data-index="40" data-search="sykes plumbing and drain cleaning waco, tx · plumbing plumbing plumbing">
+<a class="preview" href="/sykes-plumbing/" aria-label="View live website demo for Sykes Plumbing and Drain Cleaning">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">sykes-plumbing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0e4d92,#12B8E8)">
+<span class="pv-nav"><b>Sykes Plumbing and Drain Cleaning</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Sykes Plumbing and Drain Cleaning</span>
+<span class="pv-sub">Waco, TX · Plumbing</span>
+<span class="pv-rating">★★★★★ 4.9 · 158 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Sykes Plumbing and Drain Cleaning</h3><span class="tag">Plumbing</span></div>
+<p class="city">Waco, TX · Plumbing</p>
+<p class="angle">158 reviews at 4.9 stars, but visitors cannot request service online. Demo fixes that.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/sykes-plumbing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="hvac" data-name="trinity air conditioning, inc." data-industry="HVAC" data-index="41" data-search="trinity air conditioning, inc. wichita falls, tx · hvac hvac hvac">
+<a class="preview" href="/trinity-air-conditioning/" aria-label="View live website demo for Trinity Air Conditioning, Inc.">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">trinity-air-conditioning demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#7c2d12,#F5B82E)">
+<span class="pv-nav"><b>Trinity Air Conditioning, Inc.</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Trinity Air Conditioning, Inc.</span>
+<span class="pv-sub">Wichita Falls, TX · HVAC</span>
+<span class="pv-rating">★★★★★ 5.0 · 855 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Trinity Air Conditioning, Inc.</h3><span class="tag">HVAC</span></div>
+<p class="city">Wichita Falls, TX · HVAC</p>
+<p class="angle">855 reviews at 5.0 stars behind a generic dealer-template site. This demo matches the reputation.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/trinity-air-conditioning/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="electrical" data-name="eon electric llc" data-industry="Electrical" data-index="42" data-search="eon electric llc mcallen, tx · electrical electrical electrical">
+<a class="preview" href="/eon-electric/" aria-label="View live website demo for Eon Electric LLC">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">eon-electric demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#713f12,#F5B82E)">
+<span class="pv-nav"><b>Eon Electric LLC</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Eon Electric LLC</span>
+<span class="pv-sub">McAllen, TX · Electrical</span>
+<span class="pv-rating">★★★★★ 4.9 · 169 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Eon Electric LLC</h3><span class="tag">Electrical</span></div>
+<p class="city">McAllen, TX · Electrical</p>
+<p class="angle">169 reviews at 4.9 stars and no website at all — only Facebook. Demo gives them a real home online.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/eon-electric/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="electrical" data-name="hot shock electric, llc" data-industry="Electrical" data-index="43" data-search="hot shock electric, llc corpus christi, tx · electrical electrical electrical">
+<a class="preview" href="/hot-shock-electric/" aria-label="View live website demo for Hot Shock Electric, LLC">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">hot-shock-electric demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#713f12,#F5B82E)">
+<span class="pv-nav"><b>Hot Shock Electric, LLC</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Hot Shock Electric, LLC</span>
+<span class="pv-sub">Corpus Christi, TX · Electrical</span>
+<span class="pv-rating">★★★★★ 4.8 · 26 Google reviews</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Hot Shock Electric, LLC</h3><span class="tag">Electrical</span></div>
+<p class="city">Corpus Christi, TX · Electrical</p>
+<p class="angle">Advertising free quotes on Facebook with no website to send people to. Demo closes that gap.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Click-to-Call</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/hot-shock-electric/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="roofing concept" data-name="summit ridge roofing" data-industry="Roofing" data-index="44" data-search="summit ridge roofing ocala, fl · roofing (concept) roofing roofing concept">
+<a class="preview" href="/roofing-demo/" aria-label="View live website demo for Summit Ridge Roofing">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">roofing-demo demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#3f3f46,#b91c1c)">
+<span class="pv-nav"><b>Summit Ridge Roofing</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Summit Ridge Roofing</span>
+<span class="pv-sub">Ocala, FL · Roofing</span>
+<span class="pv-rating">Concept demo · Roofing</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Summit Ridge Roofing</h3><span class="tag">Roofing (concept)</span></div>
+<p class="city">Ocala, FL · Roofing (concept)</p>
+<p class="angle">Bold charcoal-and-orange roofing site with a before/after roof visual, storm-damage guidance, financing section, and free-inspection form.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/roofing-demo/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="concept" data-name="brightpath dental studio" data-industry="Concept" data-index="45" data-search="brightpath dental studio gainesville, fl · dental clinic (concept) concept concept">
+<a class="preview" href="/dental-demo/" aria-label="View live website demo for Brightpath Dental Studio">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">dental-demo demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#102D50,#2563EB)">
+<span class="pv-nav"><b>Brightpath Dental Studio</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Brightpath Dental Studio</span>
+<span class="pv-sub">Gainesville, FL · Concept</span>
+<span class="pv-rating">Concept demo · Dental</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Brightpath Dental Studio</h3><span class="tag">Dental clinic (concept)</span></div>
+<p class="city">Gainesville, FL · Dental clinic (concept)</p>
+<p class="angle">Clean, calming medical design with services, smile gallery, comfort features, and an online appointment-booking form.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/dental-demo/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="concept" data-name="harlan &amp; reed law" data-industry="Concept" data-index="46" data-search="harlan &amp; reed law orlando, fl · law firm (concept) concept concept">
+<a class="preview" href="/law-firm-demo/" aria-label="View live website demo for Harlan &amp; Reed Law">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">law-firm-demo demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#102D50,#2563EB)">
+<span class="pv-nav"><b>Harlan &amp; Reed Law</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Harlan &amp; Reed Law</span>
+<span class="pv-sub">Orlando, FL · Concept</span>
+<span class="pv-rating">Concept demo · Law firm</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Harlan &amp; Reed Law</h3><span class="tag">Law firm (concept)</span></div>
+<p class="city">Orlando, FL · Law firm (concept)</p>
+<p class="angle">Elegant navy-and-gold serif design with practice areas, attorney profiles, a clear process, and a confidential consultation form.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/law-firm-demo/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="concept" data-name="ember &amp; oak kitchen" data-industry="Concept" data-index="47" data-search="ember &amp; oak kitchen winter park, fl · restaurant (concept) concept concept">
+<a class="preview" href="/restaurant-demo/" aria-label="View live website demo for Ember &amp; Oak Kitchen">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">restaurant-demo demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#102D50,#2563EB)">
+<span class="pv-nav"><b>Ember &amp; Oak Kitchen</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Ember &amp; Oak Kitchen</span>
+<span class="pv-sub">Winter Park, FL · Concept</span>
+<span class="pv-rating">Concept demo · Restaurant</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Ember &amp; Oak Kitchen</h3><span class="tag">Restaurant (concept)</span></div>
+<p class="city">Winter Park, FL · Restaurant (concept)</p>
+<p class="angle">Warm editorial restaurant site with signature dishes, a tabbed sample menu with prices, gallery, hours, and reservations form.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/restaurant-demo/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="septic concept" data-name="clearflow septic services" data-industry="Septic" data-index="48" data-search="clearflow septic services concept demo · septic septic septic concept">
+<a class="preview" href="/septic-services/" aria-label="View live website demo for ClearFlow Septic Services">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">septic-services demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#14532d,#22c55e)">
+<span class="pv-nav"><b>ClearFlow Septic Services</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">ClearFlow Septic Services</span>
+<span class="pv-sub">Concept demo · Septic</span>
+<span class="pv-rating">CONCEPT DEMO · Septic</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>ClearFlow Septic Services</h3><span class="tag">Septic</span></div>
+<p class="city">Concept demo · Septic</p>
+<p class="angle">Concept demonstration for a septic services business — pumping, inspections, repairs, and emergency service presented with a clear quote-request path.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/septic-services/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="landscaping concept" data-name="verdant edge landscaping" data-industry="Landscaping" data-index="49" data-search="verdant edge landscaping concept demo · landscaping landscaping landscaping concept">
+<a class="preview" href="/landscaping/" aria-label="View live website demo for Verdant Edge Landscaping">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">landscaping demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#166534,#84cc16)">
+<span class="pv-nav"><b>Verdant Edge Landscaping</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">Verdant Edge Landscaping</span>
+<span class="pv-sub">Concept demo · Landscaping</span>
+<span class="pv-rating">CONCEPT DEMO · Landscaping</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>Verdant Edge Landscaping</h3><span class="tag">Landscaping</span></div>
+<p class="city">Concept demo · Landscaping</p>
+<p class="angle">Concept demonstration for a landscaping business — design, installation, and maintenance services with project-focused presentation and quote requests.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/landscaping/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="cleaning concept" data-name="brightnest cleaning co." data-industry="Cleaning" data-index="50" data-search="brightnest cleaning co. concept demo · cleaning cleaning cleaning concept">
+<a class="preview" href="/cleaning-services/" aria-label="View live website demo for BrightNest Cleaning Co.">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">cleaning-services demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#155e75,#22d3ee)">
+<span class="pv-nav"><b>BrightNest Cleaning Co.</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">BrightNest Cleaning Co.</span>
+<span class="pv-sub">Concept demo · Cleaning</span>
+<span class="pv-rating">CONCEPT DEMO · Cleaning</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>BrightNest Cleaning Co.</h3><span class="tag">Cleaning</span></div>
+<p class="city">Concept demo · Cleaning</p>
+<p class="angle">Concept demonstration for a cleaning services business — recurring, deep, and move-in/move-out cleaning with simple booking and quote requests.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/cleaning-services/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="pest-control concept" data-name="shieldguard pest control" data-industry="Pest Control" data-index="51" data-search="shieldguard pest control concept demo · pest control pest control pest-control concept">
+<a class="preview" href="/pest-control/" aria-label="View live website demo for ShieldGuard Pest Control">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">pest-control demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#581c87,#a855f7)">
+<span class="pv-nav"><b>ShieldGuard Pest Control</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">ShieldGuard Pest Control</span>
+<span class="pv-sub">Concept demo · Pest Control</span>
+<span class="pv-rating">CONCEPT DEMO · Pest Control</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>ShieldGuard Pest Control</h3><span class="tag">Pest Control</span></div>
+<p class="city">Concept demo · Pest Control</p>
+<p class="angle">Concept demonstration for a pest control business — inspections, treatments, and recurring protection plans with a fast quote-request path.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/pest-control/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="lawn-care concept" data-name="freshcut lawn care" data-industry="Lawn Care" data-index="52" data-search="freshcut lawn care concept demo · lawn care lawn care lawn-care concept">
+<a class="preview" href="/lawn-care/" aria-label="View live website demo for FreshCut Lawn Care">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">lawn-care demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#15803d,#a3e635)">
+<span class="pv-nav"><b>FreshCut Lawn Care</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">FreshCut Lawn Care</span>
+<span class="pv-sub">Concept demo · Lawn Care</span>
+<span class="pv-rating">CONCEPT DEMO · Lawn Care</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>FreshCut Lawn Care</h3><span class="tag">Lawn Care</span></div>
+<p class="city">Concept demo · Lawn Care</p>
+<p class="angle">Concept demonstration for a lawn care business — mowing, fertilization, and seasonal services with clear plans and quote requests.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/lawn-care/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+<article class="card demo-card" data-cat="pressure-washing concept" data-name="purejet pressure washing" data-industry="Pressure Washing" data-index="53" data-search="purejet pressure washing concept demo · pressure washing pressure washing pressure-washing concept">
+<a class="preview" href="/pressure-washing/" aria-label="View live website demo for PureJet Pressure Washing">
+<span class="browser-bar"><span class="bdot" style="background:#f87171"></span><span class="bdot" style="background:#F5B82E"></span><span class="bdot" style="background:#34d399"></span><span class="burl">pressure-washing demo</span><span class="concept-badge">CONCEPT DEMO</span></span>
+<span class="preview-hero" style="background:linear-gradient(135deg,#0c4a6e,#38bdf8)">
+<span class="pv-nav"><b>PureJet Pressure Washing</b><i>Services</i><i>About</i><i>Contact</i></span>
+<span class="pv-title">PureJet Pressure Washing</span>
+<span class="pv-sub">Concept demo · Pressure Washing</span>
+<span class="pv-rating">CONCEPT DEMO · Pressure Washing</span>
+<span class="pv-cta">Request a quote →</span>
+<span class="pv-rows"><i></i><i class="short"></i></span>
+</span></a>
+<div class="body">
+<div class="card-top"><h3>PureJet Pressure Washing</h3><span class="tag">Pressure Washing</span></div>
+<p class="city">Concept demo · Pressure Washing</p>
+<p class="angle">Concept demonstration for a pressure washing business — house, driveway, and roof washing with before/after-focused presentation and quote requests.</p>
+<ul class="feat-tags"><li>Quote Form</li><li>Mobile Responsive</li><li>Service Pages</li></ul>
+<p class="classification">Concept demonstration — not a client site</p>
+<div class="card-actions"><a class="open" href="/pressure-washing/">View Live Website</a><a class="similar" href="/order/">Request Similar Website</a></div>
+</div></article>
+</div>
+<div class="empty-state" id="emptyState" style="display:none"><h3>No demos match your search</h3><p>Try a different business name, industry, or city — or reset the filters to browse every demonstration.</p><button type="button" id="emptyReset">Reset Filters</button></div>
+
 </section><section class="cta"><h2>Want a website like these?</h2>
 <p>$249 one time, $0 hosting, live in 3–5 business days — and you own your domain and code. Questions first? I reply personally within 1 business day.</p>
 <div class="hero-ctas"><a class="btn-primary" href="/order/">Order your website — $249 →</a><a class="btn-ghost" href="/contact/">Contact Muhammad</a></div></section></main><footer><div class="foot-in">
@@ -441,18 +1234,51 @@ footer ul{list-style:none;display:grid;gap:9px;font-size:.94rem}footer a:hover{c
 <div class="wrap" style="padding-bottom:30px;font-size:.85rem">Disclaimer: Demos on this site are design concepts independently created to showcase capabilities — not official websites, not commissioned client work, and the businesses named in personalized demos are not clients. Concept demos use fictional or generic business identities. Ratings shown on demo cards belong to the businesses named.</div></footer><script>
 var burger=document.getElementById('burger'),navLinks=document.getElementById('navLinks');
 burger.addEventListener('click',function(){var open=navLinks.classList.toggle('open');burger.setAttribute('aria-expanded',open?'true':'false');burger.setAttribute('aria-label',open?'Close menu':'Open menu');});
-</script><script>
+</script>
+<script>
 (function(){
-var btns=document.querySelectorAll('.filter-btn'),cards=document.querySelectorAll('#demoGrid .card'),
-search=document.getElementById('demoSearch'),count=document.getElementById('resultCount'),empty=document.getElementById('emptyState'),active='all';
-function apply(){var q=search.value.trim().toLowerCase(),shown=0;
-cards.forEach(function(card){var cats=card.getAttribute('data-cat').split(' ');
-var ok=(active==='all'||cats.indexOf(active)!==-1)&&(!q||card.getAttribute('data-search').indexOf(q)!==-1);
-card.hidden=!ok;if(ok)shown++;});
-count.textContent='Showing '+shown+' of '+cards.length+' demos';
-empty.style.display=shown?'none':'block';}
-btns.forEach(function(btn){btn.addEventListener('click',function(){active=btn.getAttribute('data-filter');
-btns.forEach(function(b){var on=b===btn;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false');});apply();});});
-search.addEventListener('input',apply);apply();
+var grid=document.getElementById('demoGrid'); if(!grid) return;
+var cards=Array.prototype.slice.call(grid.querySelectorAll('.demo-card'));
+var btns=Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+var search=document.getElementById('demoSearch'),wrap=document.querySelector('.search-wrap');
+var clearBtn=document.getElementById('searchClear'),sortSel=document.getElementById('demoSort');
+var resetBtn=document.getElementById('resetFilters'),count=document.getElementById('resultCount');
+var empty=document.getElementById('emptyState'),active='all';
+/* dynamic counts from data */
+btns.forEach(function(b){var f=b.getAttribute('data-filter');
+ var n=f==='all'?cards.length:cards.filter(function(c){return c.getAttribute('data-cat').split(' ').indexOf(f)>-1}).length;
+ var el=b.querySelector('.cnt'); if(el)el.textContent=n;});
+var totalEls=document.querySelectorAll('[data-total-demos]');
+totalEls.forEach(function(e){e.textContent=cards.length});
+var inds={};cards.forEach(function(c){inds[c.getAttribute('data-industry')]=1});
+document.querySelectorAll('[data-total-industries]').forEach(function(e){e.textContent=Object.keys(inds).length});
+function apply(){
+ var q=(search.value||'').trim().toLowerCase(),shown=0;
+ cards.forEach(function(c){
+  var ok=(active==='all'||c.getAttribute('data-cat').split(' ').indexOf(active)>-1)&&(!q||c.getAttribute('data-search').indexOf(q)>-1);
+  c.hidden=!ok; if(ok)shown++;});
+ if(empty)empty.style.display=shown?'none':'block';
+ if(count)count.textContent=shown===cards.length?'Showing all '+cards.length+' demos':'Showing '+shown+' of '+cards.length+' demos';
+ if(wrap)wrap.classList.toggle('has-q',!!q);
+ if(resetBtn)resetBtn.classList.toggle('show',active!=='all'||!!q||(sortSel&&sortSel.value!=='recent'));
+}
+function setFilter(f){active=f;btns.forEach(function(b){var on=b.getAttribute('data-filter')===f;
+ b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false')});apply();}
+btns.forEach(function(b){b.addEventListener('click',function(){setFilter(b.getAttribute('data-filter'))})});
+if(search)search.addEventListener('input',apply);
+if(clearBtn)clearBtn.addEventListener('click',function(){search.value='';apply();search.focus()});
+function doSort(mode){var sorted=cards.slice();
+ if(mode==='name')sorted.sort(function(a,b){return a.getAttribute('data-name').localeCompare(b.getAttribute('data-name'))});
+ else if(mode==='industry')sorted.sort(function(a,b){return a.getAttribute('data-industry').localeCompare(b.getAttribute('data-industry'))||a.getAttribute('data-name').localeCompare(b.getAttribute('data-name'))});
+ else sorted.sort(function(a,b){return (+b.getAttribute('data-index'))-(+a.getAttribute('data-index'))});
+ sorted.forEach(function(c){grid.appendChild(c)});apply();}
+if(sortSel)sortSel.addEventListener('change',function(){doSort(sortSel.value)});
+function reset(){if(search)search.value='';if(sortSel)sortSel.value='recent';doSort('recent');setFilter('all');}
+if(resetBtn)resetBtn.addEventListener('click',reset);
+var emptyReset=document.getElementById('emptyReset'); if(emptyReset)emptyReset.addEventListener('click',reset);
+document.querySelectorAll('[data-jump-filter]').forEach(function(a){
+ a.addEventListener('click',function(){setFilter(a.getAttribute('data-jump-filter'))})});
+apply();
 })();
-</script></body></html>
+</script>
+</body></html>
