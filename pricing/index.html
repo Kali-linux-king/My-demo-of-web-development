@@ -75,7 +75,103 @@ body{background:#F5F7FA;color:#172033}
 .nav-cta{background:#F5B82E!important;color:#172033!important;border-radius:10px;padding:10px 16px!important;font-weight:700;border-bottom:none!important}
 :focus-visible{outline:3px solid #12B8E8;outline-offset:2px;border-radius:6px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style></head><body>
+</style>
+<style id="fix-2026-12-26">
+/* ===== Defect-fix pass 2026-12-26 ===== */
+:root{--navy:#0B1F3A;--navy2:#102D50;--blue:#2563EB;--cyan:#12B8E8;--gold:#F5B82E;--bg:#F5F7FA;--ink:#172033;--muted:#64748B;--line:#E2E8F0}
+/* 1 NAV contrast + single active */
+.nav{background:rgba(11,31,58,.98)!important}
+.nav .brand{color:#fff!important}
+.nav .brand small{color:#A9BED6!important}
+.nav .brand .logo{background:linear-gradient(135deg,#2563EB,#12B8E8)!important;color:#fff!important}
+.nav-links a{color:#D7E3F2!important;border-bottom:2px solid transparent!important;text-decoration:none}
+.nav-links a:hover{color:#fff!important;border-bottom-color:rgba(245,184,46,.55)!important}
+.nav-links a[aria-current="page"]{color:#fff!important;border-bottom-color:#F5B82E!important}
+.nav-links a.nav-cta{background:#F5B82E!important;color:#172033!important;border-bottom:none!important}
+.burger{color:#fff!important;border-color:rgba(255,255,255,.35)!important}
+@media(max-width:920px){
+ .nav-links{background:#0B1F3A!important;border-bottom:1px solid rgba(255,255,255,.14)!important}
+ .nav-links a{color:#D7E3F2!important;border-bottom:1px solid rgba(255,255,255,.1)!important}
+ .nav-links a[aria-current="page"]{color:#fff!important;border-bottom:2px solid #F5B82E!important}
+}
+/* 11 alignment: one container edge */
+main{max-width:1240px;margin:0 auto;padding-left:20px;padding-right:20px;box-sizing:border-box}
+.wrap,.showcase-tools,.grid,.featured-grid,.section-head{max-width:1240px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+.showcase-tools,.grid,.featured-grid{padding-left:0!important;padding-right:0!important}
+.featured-section .wrap{padding-left:0!important;padding-right:0!important}
+main .showcase-tools,main .grid{max-width:none}
+@media(max-width:700px){main{padding-left:16px;padding-right:16px}}
+/* 5 grid breakpoints */
+.grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:24px;align-items:stretch}
+.featured-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:22px;align-items:stretch}
+@media(max-width:1099px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:699px){.grid,.featured-grid{grid-template-columns:minmax(0,1fr)!important;gap:18px}.demo-card{max-width:560px;width:100%;margin:0 auto}}
+.tools-row{flex-wrap:wrap}
+.filters{flex-wrap:nowrap;overflow-x:auto;max-width:100%}
+body{overflow-x:hidden}
+/* 4/9/10 cards + previews */
+.demo-card{display:flex;flex-direction:column;height:100%;background:#fff}
+.preview{display:block;text-decoration:none}
+.browser-bar{display:flex;align-items:center;gap:6px;background:#EEF2F7;padding:8px 12px}
+.burl{flex:1;min-width:0}
+.preview-hero{display:flex!important;flex-direction:column;aspect-ratio:16/10;padding:14px 18px 16px;color:#fff;position:relative;overflow:hidden}
+.preview-hero::after{content:"";position:absolute;right:-46px;top:-46px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.14);pointer-events:none}
+.pv-nav{display:flex;gap:12px;align-items:center;font:600 10.5px Inter,system-ui,sans-serif;position:relative;z-index:1}
+.pv-logo{display:inline-flex;align-items:center;gap:7px;margin-right:auto;min-width:0}
+.pv-logo i{width:20px;height:20px;flex:0 0 auto;border-radius:6px;background:rgba(255,255,255,.92);color:#0B1F3A;display:grid;place-items:center;font:800 11px Inter,sans-serif;font-style:normal}
+.pv-logo b{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+.pv-nav>span{opacity:.88;white-space:nowrap}
+.pv-headline{display:block;font:800 clamp(18px,1.7vw,22px)/1.18 "Plus Jakarta Sans",Inter,system-ui,sans-serif;margin:16px 0 5px;letter-spacing:-.01em;max-width:92%;position:relative;z-index:1}
+.pv-sub{display:block;font:500 12.5px Inter,system-ui,sans-serif;opacity:.94;position:relative;z-index:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pv-foot{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:12px;position:relative;z-index:1;flex-wrap:wrap}
+.pv-cta{display:inline-block;background:#F5B82E;color:#172033;font:800 12px Inter,system-ui,sans-serif;padding:8px 14px;border-radius:8px;margin:0!important}
+.pv-rating{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:4px 10px;font:700 11px Inter,system-ui,sans-serif;margin:0!important;white-space:nowrap}
+.pv-chips{display:flex;gap:6px;margin-top:10px;position:relative;z-index:1;flex-wrap:nowrap;overflow:hidden}
+.pv-chips i{font-style:normal;font:600 10px Inter,sans-serif;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:3px 8px;border-radius:999px;white-space:nowrap}
+.pv-rows{display:none!important}
+.demo-card .body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.demo-card h3{font-size:17px;line-height:1.3;min-height:2.6em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.demo-card .city{margin-top:4px}
+.demo-card .angle{min-height:4.65em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.feat-tags{min-height:26px;align-content:flex-start}
+.feat-tags li{opacity:.85}
+.classification{display:none!important}
+.card-actions{margin-top:auto;padding-top:16px;display:flex;gap:10px}
+.card-actions a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-actions .open{flex:1.25}
+.card-actions .similar{flex:1}
+/* 3 search single clear */
+.search-wrap input[type="text"]{width:100%;box-sizing:border-box;padding:13px 42px 13px 44px;border:1px solid var(--line);border-radius:12px;background:#fff;font:500 15px Inter,system-ui,sans-serif;color:var(--ink)}
+/* 6 hero mockups */
+.mock-stack{position:relative;min-height:400px}
+.mock{width:82%}
+.mock1{top:0;left:0;transform:none;z-index:2}
+.mock2{bottom:0;right:0;transform:none;z-index:1}
+.mock .screen h4{white-space:normal;overflow:visible}
+.mock .rows{display:none!important}
+.mock .svc{display:flex;gap:7px;flex-wrap:wrap;padding:14px 24px 20px}
+.mock .svc span{font:600 11.5px Inter,sans-serif;background:#EEF4FC;color:#102D50;border:1px solid #D9E6F5;padding:5px 10px;border-radius:999px}
+@media(max-width:920px){.mock-stack{min-height:380px}.mock{width:88%}}
+@media(max-width:560px){.mock-stack{min-height:340px}.mock{width:94%}.mock2{display:none}}
+h1 .grad{background:none!important;-webkit-background-clip:initial;background-clip:initial;color:#F5B82E!important}
+/* 7 demos hero balance */
+.hero-side{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:24px}
+.hero-side h2{font:800 19px "Plus Jakarta Sans",Inter,sans-serif;color:#fff;margin:0 0 14px}
+.hero-side .hstat{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid rgba(255,255,255,.13);color:#D7E3F2;font-size:14.5px}
+.hero-side .hstat b{color:#F5B82E;font-size:17px}
+.hero-side p{color:#B9CBE2;font-size:13.5px;line-height:1.6;margin:14px 0 0}
+/* 8 classification compact strip */
+.classify{display:grid;grid-template-columns:1fr 1.6fr;gap:16px;margin:22px 0 6px;align-items:stretch}
+.class-card{padding:20px 22px!important;border-radius:16px!important}
+.class-card .empty-state{margin:0!important;padding:0!important;background:none!important;border:none!important;text-align:left!important;max-width:none!important}
+.class-card h3{margin-bottom:6px!important}
+@media(max-width:820px){.classify{grid-template-columns:1fr}}
+/* 13/14 polish */
+footer{margin-top:56px!important}
+.trust-card,.clear,.price-card,.pricing-card{height:auto}
+.about-grid{align-items:start}
+</style>
+</head><body>
 <nav class="nav" aria-label="Main navigation"><div class="nav-in">
 <a class="brand" href="/" aria-label="Muhammad — Websites for Local Businesses, home"><span class="logo" aria-hidden="true">M</span><span>Muhammad<small>Websites for Local Businesses</small></span></a>
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
