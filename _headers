@@ -1,3 +1,3 @@
 /*
-  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self' https://buildlayers.pages.dev
   Referrer-Policy: strict-origin-when-cross-origin
